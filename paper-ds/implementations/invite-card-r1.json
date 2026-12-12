@@ -1,7 +1,7 @@
 {
   "subject": "InviteCard",
   "revision": 1,
-  "at": "2026-12-12T04:38:00.000Z",
+  "at": "2026-12-12T05:13:00.000Z",
   "method": "paper-to-code",
   "verified": true,
   "paper": {
@@ -16,25 +16,41 @@
   },
   "composedFrom": ["Card", "Avatar", "Badge", "Button"],
   "customChanges": [
-    "4px primary accent rail (absolute, does not steal Card gap/py)",
+    "4px primary accent rail in-flow (flex-row)",
     "actions in muted CardFooter band"
   ],
   "spacingMap": [
+    {
+      "region": "Card root",
+      "paperNode": "6IC-1",
+      "paperPadding": "flex row; no own padding",
+      "stockOwner": "Card py + gap",
+      "replacement": "py-0 gap-0 flex-row — rhythm remapped onto slots + in-flow rail",
+      "verified": "matches Paper row shell"
+    },
+    {
+      "region": "Accent rail",
+      "paperNode": "6ID-1",
+      "paperPadding": { "width": "4px" },
+      "stockOwner": "custom",
+      "replacement": "w-1 shrink-0 self-stretch bg-primary (in-flow)",
+      "verified": "match"
+    },
     {
       "region": "CardHeader",
       "paperNode": "6IF-1",
       "paperPadding": { "top": "16px", "inline": "16px", "bottom": "0" },
       "stockOwner": "Card py + Header px",
-      "replacement": "none — Card keeps py/gap; Header only px",
-      "verified": "match within 1px (Card py 16 + Header px 16)"
+      "replacement": "pt-4 + Header px (Card py disabled)",
+      "verified": "match Paper pt/px 16"
     },
     {
       "region": "CardContent",
       "paperNode": "6IO-1",
       "paperPadding": { "top": "12px", "bottom": "16px", "inline": "16px" },
-      "stockOwner": "Content px; vertical from Card gap",
-      "replacement": "none — Card gap 16 between slots",
-      "verified": "accepted divergence: Paper content pt 12 vs Card gap 16 (4px)"
+      "stockOwner": "Content px; Card gap",
+      "replacement": "pt-3 pb-4 + Content px (tightened vs prior Card gap-16)",
+      "verified": "match Paper pt 12 / pb 16"
     },
     {
       "region": "CardFooter",
@@ -42,21 +58,16 @@
       "paperPadding": { "all": "16px" },
       "stockOwner": "Footer p",
       "replacement": "none",
-      "verified": "match (Footer p-4)"
-    },
-    {
-      "region": "Accent rail",
-      "paperNode": "6ID-1",
-      "paperPadding": { "width": "4px" },
-      "stockOwner": "custom absolute overlay",
-      "replacement": "absolute inset-y-0 left-0 w-1; Card stays flex-col",
-      "verified": "visual overlay; content not shifted (accepted vs Paper inset rail)"
+      "verified": "match Footer p-4"
     }
   ],
   "divergences": [
-    "Card gap 16px vs Paper CardContent paddingTop 12px (4px)",
-    "Absolute rail overlays left edge; Paper rail is an in-flow 4px column",
-    "Avatar rounded-lg override; default Avatar is rounded-full"
+    "Avatar rounded-lg override; default Avatar is rounded-full",
+    "Stock artboard 6HR-1 kept for comparison only"
   ],
-  "checks": ["typecheck ui", "typecheck web", "spacing map", "paper computed styles"]
+  "checks": [
+    "typecheck ui",
+    "typecheck web",
+    "spacing map vs Paper get_computed_styles 6IF/6IO/6IQ/6ID"
+  ]
 }

@@ -2492,10 +2492,8 @@
               "spacing map",
               "paper computed styles"
             ],
-            "method": "get_jsx + get_computed_styles; absolute accent rail so Card keeps column/py/gap; not shadcn add",
+            "method": "get_jsx + get_computed_styles; in-flow accent rail; Card py/gap remapped to Header pt-4 + Content pt-3 pb-4",
             "divergences": [
-              "Card gap 16px vs Paper CardContent paddingTop 12px (4px)",
-              "Absolute rail overlays left edge; Paper rail is in-flow 4px column",
               "Avatar rounded-lg override; default Avatar is rounded-full",
               "Stock artboard 6HR-1 kept for comparison only"
             ]

@@ -27,9 +27,8 @@ export type InviteCardProps = React.ComponentProps<"div"> & {
 }
 
 /**
- * Custom composition from Paper InviteCard r1.
- * Card / Avatar / Badge / Button with a primary accent rail.
- * Accent is absolute so Card keeps column + py + gap ownership.
+ * Custom composition from Paper InviteCard r1 (6HS-1).
+ * In-flow 4px accent rail. Card py/gap overridden — spacing remapped on slots.
  */
 function InviteCard({
   className,
@@ -47,39 +46,44 @@ function InviteCard({
   return (
     <Card
       data-slot="invite-card"
-      className={cn("relative overflow-hidden", className)}
+      className={cn(
+        "flex-row gap-0 overflow-hidden py-0 has-data-[slot=card-footer]:pb-0",
+        className
+      )}
       {...props}
     >
       <div
         data-slot="invite-card-accent"
         aria-hidden
-        className="pointer-events-none absolute inset-y-0 left-0 w-1 bg-primary"
+        className="w-1 shrink-0 self-stretch bg-primary"
       />
-      <CardHeader>
-        <div className="flex min-w-0 items-center gap-3">
-          <Avatar size="lg" className="rounded-lg after:rounded-lg">
-            <AvatarFallback className="rounded-lg">{initials}</AvatarFallback>
-          </Avatar>
-          <div className="flex min-w-0 flex-col gap-0.5">
-            <CardTitle>{name}</CardTitle>
-            <CardDescription className="truncate">{email}</CardDescription>
+      <div className="flex min-w-0 flex-1 flex-col">
+        <CardHeader className="pt-4">
+          <div className="flex min-w-0 items-center gap-3">
+            <Avatar size="lg" className="rounded-lg after:rounded-lg">
+              <AvatarFallback className="rounded-lg">{initials}</AvatarFallback>
+            </Avatar>
+            <div className="flex min-w-0 flex-col gap-0.5">
+              <CardTitle>{name}</CardTitle>
+              <CardDescription className="truncate">{email}</CardDescription>
+            </div>
           </div>
-        </div>
-        <CardAction>
-          <Badge variant="outline">{status}</Badge>
-        </CardAction>
-      </CardHeader>
-      <CardContent>
-        <p className="text-sm text-muted-foreground">{description}</p>
-      </CardContent>
-      <CardFooter className="justify-end gap-2">
-        <Button type="button" variant="outline" size="sm" onClick={onDecline}>
-          {declineLabel}
-        </Button>
-        <Button type="button" size="sm" onClick={onInvite}>
-          {inviteLabel}
-        </Button>
-      </CardFooter>
+          <CardAction>
+            <Badge variant="outline">{status}</Badge>
+          </CardAction>
+        </CardHeader>
+        <CardContent className="pt-3 pb-4">
+          <p className="text-sm text-muted-foreground">{description}</p>
+        </CardContent>
+        <CardFooter className="justify-end gap-2">
+          <Button type="button" variant="outline" size="sm" onClick={onDecline}>
+            {declineLabel}
+          </Button>
+          <Button type="button" size="sm" onClick={onInvite}>
+            {inviteLabel}
+          </Button>
+        </CardFooter>
+      </div>
     </Card>
   )
 }
