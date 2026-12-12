@@ -1,0 +1,112 @@
+{
+  "job": "majorsA",
+  "fileId": "01M928JBPQQ80D10PRN3PRFE4C",
+  "model": "grok-4.7-high",
+  "at": "2026-12-05T17:40:00+11:00",
+  "components": [
+    {
+      "name": "Accordion",
+      "page": "p-B-0",
+      "light": "CE-1",
+      "dark": "CT-1",
+      "specimen": { "light": "3GF-1", "dark": "42X-1" },
+      "status": "redrawn",
+      "fixes": [
+        "Dropped the outer card, radius, and clip. Items are full-width rows with a bottom border on every item except the last.",
+        "Open trigger uses a 16px muted ChevronUp. Closed triggers use ChevronDown."
+      ]
+    },
+    {
+      "name": "AlertDialog",
+      "page": "p-C-0",
+      "light": "D8-1",
+      "dark": "DP-1",
+      "specimen": { "light": "3H1-1", "dark": "43E-1" },
+      "status": "redrawn",
+      "fixes": [
+        "Continue is the default primary button. Cancel is outline, with dark border-input and bg-input/30.",
+        "Footer is a full-bleed muted/50 band with a top border, its own padding, and end-aligned actions.",
+        "Title is font-medium. The card is ring-foreground/10 only, with no shadow.",
+        "Notes no longer claim a structural match they do not have. Overlay, size sm, and media stay undrawn."
+      ]
+    },
+    {
+      "name": "Avatar",
+      "page": "p-F-1",
+      "light": "FY-1",
+      "dark": "GB-1",
+      "specimen": { "light": "3JE-1", "dark": "43O-1" },
+      "status": "redrawn",
+      "fixes": [
+        "Labeled sm 24, default 32, and lg 40. Initials sit on muted with muted-foreground and a border ring.",
+        "The default slot is a neutral portrait placeholder with a primary badge, not a primary disc.",
+        "An overlapping group ends in a +2 count, each face ringed in the background color."
+      ]
+    },
+    {
+      "name": "ButtonGroup",
+      "page": "p-I-1",
+      "light": "IG-1",
+      "dark": "IW-1",
+      "specimen": { "light": "3L2-1", "dark": "45I-1" },
+      "status": "redrawn",
+      "fixes": [
+        "Removed the muted track and the raised selected pill.",
+        "Horizontal and vertical groups are flush outline buttons with shared inner borders removed.",
+        "A third group adds ButtonGroupText (muted, bordered) and a 1px input separator. Dark outline uses border-input and bg-input/30."
+      ]
+    },
+    {
+      "name": "Calendar",
+      "page": "p-J-1",
+      "light": "JC-1",
+      "dark": "JT-1",
+      "specimen": { "light": "3SM-1", "dark": "47L-1" },
+      "status": "redrawn",
+      "fixes": [
+        "Month navigation uses ChevronLeft and ChevronRight in 28px ghost slots.",
+        "5 December 2026 is a rounded-lg primary day, not a circle. 1 December 2026 stays on Tuesday.",
+        "Outside days (29–30 Nov, 1–2 Jan) are muted-foreground. The root is background with 8px padding and no ring or shadow."
+      ]
+    },
+    {
+      "name": "Checkbox",
+      "page": "p-N-1",
+      "light": "MO-1",
+      "dark": "N0-1",
+      "specimen": { "light": "3M6-1", "dark": "46C-1" },
+      "status": "redrawn",
+      "fixes": [
+        "Checked is a 16px primary square with a 14px CheckIcon in primary-foreground.",
+        "Unchecked is border-input with no fill. Dark adds bg-input/30."
+      ]
+    },
+    {
+      "name": "Command",
+      "page": "p-R-1",
+      "light": "Q0-1",
+      "dark": "QH-1",
+      "specimen": { "light": "3VF-1", "dark": "4AE-1" },
+      "status": "redrawn",
+      "fixes": [
+        "Shell is rounded-xl popover with padding, and no shadow or ring.",
+        "Search is an inset 32px input group: rounded-lg, border-input/30, bg-input/30, search icon at 50% opacity.",
+        "The selected row uses muted. Groups, separator, and shortcuts remain."
+      ]
+    },
+    {
+      "name": "Dialog",
+      "page": "p-T-1",
+      "light": "RW-1",
+      "dark": "SD-1",
+      "specimen": { "light": "3W9-1", "dark": "4B8-1" },
+      "status": "redrawn",
+      "fixes": [
+        "Footer is a full-bleed muted/50 band with a top border and end-aligned actions.",
+        "Title is font-medium. Cancel is outline, with the dark input fill. Save is primary.",
+        "Close is a 28px ghost button with XIcon. The card is ring-only, with no shadow. The scrim is not shown."
+      ]
+    }
+  ],
+  "errors": []
+}

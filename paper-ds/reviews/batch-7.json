@@ -1,0 +1,157 @@
+{
+  "batch": 7,
+  "reviewedAt": "2026-12-05T16:53:16+11:00",
+  "fileId": "01M928JBPQQ80D10PRN3PRFE4C",
+  "tokensHash": "c53f4870",
+  "limits": "Static light/dark screenshots cannot prove keyboard, focus-visible, aria, hover, disabled, invalid, or motion.",
+  "components": [
+    {
+      "name": "Table",
+      "source": "packages/ui/src/components/table.tsx",
+      "page": "p-1S-1",
+      "light": "1KI-1",
+      "dark": "1KY-1",
+      "paperImport": "baseline",
+      "severity": "major",
+      "findings": [
+        {
+          "severity": "major",
+          "themes": ["light", "dark"],
+          "check": "shape",
+          "location": "Specimen",
+          "problem": "Drawn as a bordered, radius-lg card. Header is a muted bar with text-xs muted-foreground (padding 8px 12px). Source table has no outer border or radius: header cells are h-10, px-2, text-sm, font-medium, text-foreground, with only a bottom border on the row. Body cells are p-2 and foreground; the Status cell is muted-foreground.",
+          "fix": "Drop the card chrome. Use a foreground header row and foreground body cells. Keep the muted fill for the footer, not the header."
+        },
+        {
+          "severity": "minor",
+          "themes": ["light", "dark"],
+          "check": "variants",
+          "location": "Specimen",
+          "problem": "Footer (border-t, bg-muted/50, font-medium) and caption (mt-4, text-sm, muted-foreground) are not shown.",
+          "fix": "Add one footer row and a caption under the table."
+        }
+      ],
+      "notTested": ["row hover", "selected row", "horizontal overflow", "checkbox column padding"]
+    },
+    {
+      "name": "Tabs",
+      "source": "packages/ui/src/components/tabs.tsx",
+      "page": "p-1T-1",
+      "light": "1LE-1",
+      "dark": "1LU-1",
+      "paperImport": "baseline",
+      "severity": "major",
+      "findings": [
+        {
+          "severity": "major",
+          "themes": ["dark"],
+          "check": "theme",
+          "location": "Active tab",
+          "problem": "Dark active tab is solid --color-dark-background with no border. Source dark active is bg-input/30 plus border-input (and default-variant shadow-sm). Light active bg-background on a muted track matches the default variant.",
+          "fix": "Paint the dark active trigger with input at 30% and an input border, and add the small default-variant shadow."
+        },
+        {
+          "severity": "minor",
+          "themes": ["light", "dark"],
+          "check": "shape",
+          "location": "Tab list",
+          "problem": "List stretches full width with 4px padding and 6px/12px triggers. Source list is w-fit, h-8, p-[3px]. No tab panel. Line variant and vertical orientation are not drawn.",
+          "fix": "Hug the list to the triggers at h-8. Show a text-sm panel under the list. Line variant can stay noted as undrawn."
+        }
+      ],
+      "notTested": ["focus-visible ring", "disabled trigger", "keyboard roving tabindex", "line indicator"]
+    },
+    {
+      "name": "Textarea",
+      "source": "packages/ui/src/components/textarea.tsx",
+      "page": "p-1U-1",
+      "light": "1MA-1",
+      "dark": "1MN-1",
+      "paperImport": "baseline",
+      "severity": "blocker",
+      "findings": [
+        {
+          "severity": "blocker",
+          "themes": ["light", "dark"],
+          "check": "shape",
+          "location": "Specimen",
+          "problem": "Drawn as a 36px single-line field labeled Email with placeholder you@example.com. Source is a multiline textarea: min-h-16, w-full, rounded-lg, border-input, px-2.5 py-2, text-base, no label. Dark fill input/30 matches; the control shape does not.",
+          "fix": "Replace the field with a multiline box at least 64px tall, drop the Email label, and use border-input."
+        }
+      ],
+      "notTested": ["focus ring", "disabled", "aria-invalid", "field-sizing-content"]
+    },
+    {
+      "name": "Toggle",
+      "source": "packages/ui/src/components/toggle.tsx",
+      "page": "p-1V-1",
+      "light": "1N0-1",
+      "dark": "1NC-1",
+      "paperImport": "baseline",
+      "severity": "blocker",
+      "findings": [
+        {
+          "severity": "blocker",
+          "themes": ["light", "dark"],
+          "check": "shape",
+          "location": "Specimen",
+          "problem": "Drawn as a 16×16 primary-filled circle plus the label Enabled. Source is a text button: h-8, min-w-8, rounded-lg, text-sm, font-medium. Default is transparent, outline is border-input, pressed/on is bg-muted. Sizes are sm (h-7), default (h-8), and lg (h-9). Primary fill is the wrong token in both themes.",
+          "fix": "Redraw as rounded-lg toggle buttons in default and outline, with one on-state using muted, at least at the default size."
+        }
+      ],
+      "notTested": ["focus-visible ring", "disabled", "aria-invalid", "sm and lg sizes", "pressed keyboard"]
+    },
+    {
+      "name": "ToggleGroup",
+      "source": "packages/ui/src/components/toggle-group.tsx",
+      "page": "p-1W-1",
+      "light": "1NO-1",
+      "dark": "1O4-1",
+      "paperImport": "baseline",
+      "severity": "major",
+      "findings": [
+        {
+          "severity": "major",
+          "themes": ["light", "dark"],
+          "check": "shape",
+          "location": "Specimen",
+          "problem": "Same muted segmented track as Tabs: padding 4px, gap spacing-1, selected chip uses background (dark: solid dark-background). Source group has no track fill. Default spacing is 2, items are toggle buttons, and the on state is bg-muted. Outline with spacing 0 (shared borders, square joins) is not shown.",
+          "fix": "Draw separate rounded-lg toggles with a real gap and a muted on-state. Add the outline spacing-0 row if a second state fits."
+        }
+      ],
+      "notTested": ["single vs multiple selection", "vertical orientation", "sm and lg", "keyboard"]
+    },
+    {
+      "name": "Tooltip",
+      "source": "packages/ui/src/components/tooltip.tsx",
+      "page": "p-1X-1",
+      "light": "1OK-1",
+      "dark": "1P1-1",
+      "paperImport": "redrawn-open-state",
+      "severity": "ok",
+      "findings": [],
+      "notes": "Open state matches: bg-foreground, text-background, text-xs, rounded-md, padding 6px 12px, 10px arrow rotated 45°. Light bubble is dark ink; dark bubble is light ink. No box-shadow, so no dark glow.",
+      "notTested": ["hover delay", "focus open", "keyboard", "portal placement", "sideOffset", "kbd slot", "enter/exit motion"]
+    },
+    {
+      "name": "Trace",
+      "source": "packages/ui/src/components/trace.tsx",
+      "page": "p-1Y-1",
+      "light": "1PI-1",
+      "dark": "1PY-1",
+      "paperImport": "baseline",
+      "severity": "blocker",
+      "findings": [
+        {
+          "severity": "blocker",
+          "themes": ["light", "dark"],
+          "check": "stub",
+          "location": "Specimen",
+          "problem": "Generic button row labeled Default, Outline, and Secondary (h-32, primary / border / secondary). Source is a vertical trace: muted text-sm lines with a 16px icon, title, and muted description; status error is destructive, pending is opacity 60, running shimmers the title; a collapsible trigger uses a chevron and the content has a left border.",
+          "fix": "Replace the buttons with a short column of trace lines covering default, error, and an expanded collapsible."
+        }
+      ],
+      "notTested": ["shimmer motion", "pending opacity", "focus-visible ring", "chevron rotation", "keyboard"]
+    }
+  ]
+}

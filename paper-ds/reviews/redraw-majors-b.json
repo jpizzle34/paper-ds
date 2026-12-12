@@ -1,0 +1,154 @@
+{
+  "job": "majorsB",
+  "fileId": "01M928JBPQQ80D10PRN3PRFE4C",
+  "model": "grok-4.7-high",
+  "reviewedAt": "2026-12-05T17:40:00+11:00",
+  "tokensHash": "c53f4870",
+  "rules": [
+    "Light specimens use --color-* only. Dark specimens use --color-dark-* only.",
+    "Elevation shadows are black. Drawer source sets no shadow, so the panel has none.",
+    "Lucide glyphs come from paper-ds/icons/lucide-used.json."
+  ],
+  "components": [
+    {
+      "name": "Drawer",
+      "page": "p-V-1",
+      "light": "TQ-1",
+      "dark": "U7-1",
+      "specimen": { "light": "2JB-1", "dark": "2JN-1" },
+      "source": "packages/ui/src/components/drawer.tsx",
+      "status": "redrawn",
+      "fixes": [
+        "Footer is a column with 8px gap. Submit and Cancel are full width.",
+        "Drag handle is 100×4, muted, centered.",
+        "Stage above the sheet is black at 10% over the theme background, not a solid muted fill.",
+        "Panel is popover, border-top, rounded-t-xl. No box-shadow and no foreground ring."
+      ],
+      "screenshot": "Both themes show a bottom sheet with a short handle, centered title, and stacked Submit then Cancel. On dark the scrim is darker than the sheet. No upward shadow.",
+      "residual": [
+        "Drag, side directions, and backdrop blur are not drawn.",
+        "Light muted handle is faint on a white popover because --color-muted is oklch(97% 0 0)."
+      ]
+    },
+    {
+      "name": "Empty",
+      "page": "p-X-1",
+      "light": "VM-1",
+      "dark": "VY-1",
+      "specimen": { "light": "2JZ-1", "dark": "2KC-1" },
+      "source": "packages/ui/src/components/empty.tsx",
+      "status": "redrawn",
+      "fixes": [
+        "Centered column, dashed border, radius-xl, 24px padding, 16px gap.",
+        "32px muted icon media, text-sm medium title, muted description, outline action."
+      ],
+      "screenshot": "Both themes are a dashed centered empty state with a search icon, “No results”, description, and Clear filters. Dark uses dark tokens.",
+      "residual": [
+        "Source sets border-dashed without a width utility. The specimen uses a 1px dashed border so the style is visible."
+      ]
+    },
+    {
+      "name": "Field",
+      "page": "p-Y-1",
+      "light": "WA-1",
+      "dark": "WN-1",
+      "specimen": { "light": "2KP-1", "dark": "2MH-1" },
+      "source": "packages/ui/src/components/field.tsx",
+      "status": "redrawn",
+      "fixes": [
+        "Vertical field: label, 32px border-input control, muted description.",
+        "Invalid field: destructive label, destructive border and ring, error text.",
+        "Separator with “Or”, then a horizontal checkbox field."
+      ],
+      "screenshot": "Light control is transparent. Dark control is input/30. Error ring is destructive, not a foreground glow. Checkbox and label share a row.",
+      "residual": [
+        "Responsive orientation matches vertical below the container breakpoint, so it is not a third layout.",
+        "Focus-visible ring on a valid field is not drawn."
+      ]
+    },
+    {
+      "name": "Item",
+      "page": "p-13-1",
+      "light": "106-1",
+      "dark": "10I-1",
+      "specimen": { "light": "2O9-1", "dark": "2PG-1" },
+      "source": "packages/ui/src/components/item.tsx",
+      "status": "redrawn",
+      "fixes": [
+        "Horizontal rows with media, title, description, and an action.",
+        "Default is border-transparent. Outline uses the border token. Muted is muted at 50%.",
+        "xs uses tighter padding and a 12px description. Source default and sm padding are the same, so sm is not a separate row."
+      ],
+      "screenshot": "Four rows. Icons and Open actions line up. Muted fill is faint on light and visible on dark. No card stub.",
+      "residual": [
+        "Focus ring and link hover are not drawn."
+      ]
+    },
+    {
+      "name": "Kbd",
+      "page": "p-14-1",
+      "light": "10U-1",
+      "dark": "118-1",
+      "specimen": { "light": "2QN-1", "dark": "2R1-1" },
+      "source": "packages/ui/src/components/kbd.tsx",
+      "status": "redrawn",
+      "fixes": [
+        "Keycaps are 20px tall, min-width 20px, radius-sm (6px), muted fill, muted-foreground text, text-xs medium.",
+        "Two KbdGroups with 4px gap: ⌘ K and Ctrl Shift P. Not primary pills."
+      ],
+      "screenshot": "Both themes show gray keycaps on the theme ground. Single letters are rounded squares, not stadium pills, and not primary.",
+      "residual": []
+    },
+    {
+      "name": "Label",
+      "page": "p-15-1",
+      "light": "11M-1",
+      "dark": "11Z-1",
+      "specimen": { "light": "2RF-1", "dark": "2RO-1" },
+      "source": "packages/ui/src/components/label.tsx",
+      "status": "redrawn",
+      "fixes": [
+        "Text only: text-sm, font-medium, 14px line height. No input.",
+        "Second label uses gap-2 for an optional hint. Disabled label is 50% opacity."
+      ],
+      "screenshot": "Email, Display name with Optional, and a faded Notifications label. No field chrome. Dark text is the dark foreground.",
+      "residual": [
+        "Peer-disabled behavior needs a real control, which this component does not render."
+      ]
+    },
+    {
+      "name": "Marker",
+      "page": "p-16-1",
+      "light": "12C-1",
+      "dark": "12Q-1",
+      "specimen": { "light": "2RX-1", "dark": "2SW-1" },
+      "source": "packages/ui/src/components/marker.tsx",
+      "status": "redrawn",
+      "fixes": [
+        "Full-width muted rows, text-sm, muted-foreground.",
+        "Default has an info icon. Separator has hairlines on both sides. Border has a bottom rule and 8px padding."
+      ],
+      "screenshot": "Three muted rows. Today sits between full-width rules. Section has a bottom border. Not badge pills.",
+      "residual": []
+    },
+    {
+      "name": "NativeSelect",
+      "page": "p-1A-1",
+      "light": "15S-1",
+      "dark": "165-1",
+      "specimen": { "light": "2TV-1", "dark": "2U5-1" },
+      "source": "packages/ui/src/components/native-select.tsx",
+      "status": "redrawn",
+      "fixes": [
+        "Default is 32px, radius-lg, border-input, foreground option text.",
+        "Small is 28px, radius-md.",
+        "Trailing ChevronDownIcon is the 16px lucide chevron-down path. Dark fill is input/30. Light fill is transparent."
+      ],
+      "screenshot": "Apple and Banana selects with a muted chevron on the right. Small control is 28px. Dark controls use the dark input fill. Not an email field.",
+      "residual": [
+        "Disabled opacity and the invalid ring are not drawn.",
+        "The closed control does not show the native menu."
+      ]
+    }
+  ]
+}

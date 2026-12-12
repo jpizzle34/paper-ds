@@ -1,0 +1,525 @@
+{
+  "fileId": "01M928JBPQQ80D10PRN3PRFE4C",
+  "chunks": [
+    [
+      {
+        "name": "Accordion",
+        "page": "p-B-0",
+        "light": "CE-1",
+        "dark": "CT-1",
+        "source": "packages/ui/src/components/accordion.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Alert",
+        "page": "p-9-0",
+        "light": "9W-0",
+        "dark": "9X-0",
+        "source": "packages/ui/src/components/alert.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "AlertDialog",
+        "page": "p-C-0",
+        "light": "D8-1",
+        "dark": "DP-1",
+        "source": "packages/ui/src/components/alert-dialog.tsx",
+        "paperImport": "redrawn-open-state"
+      },
+      {
+        "name": "AspectRatio",
+        "page": "p-D-0",
+        "light": "E6-1",
+        "dark": "EM-1",
+        "source": "packages/ui/src/components/aspect-ratio.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Attachment",
+        "page": "p-E-0",
+        "light": "F2-1",
+        "dark": "FI-1",
+        "source": "packages/ui/src/components/attachment.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Avatar",
+        "page": "p-F-1",
+        "light": "FY-1",
+        "dark": "GB-1",
+        "source": "packages/ui/src/components/avatar.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Badge",
+        "page": "p-A-0",
+        "light": "9Y-0",
+        "dark": "9Z-0",
+        "source": "packages/ui/src/components/badge.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Breadcrumb",
+        "page": "p-G-1",
+        "light": "GO-1",
+        "dark": "H4-1",
+        "source": "packages/ui/src/components/breadcrumb.tsx",
+        "paperImport": "baseline"
+      }
+    ],
+    [
+      {
+        "name": "Bubble",
+        "page": "p-H-1",
+        "light": "HK-1",
+        "dark": "I0-1",
+        "source": "packages/ui/src/components/bubble.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Button",
+        "page": "p-8-0",
+        "light": "7Y-0",
+        "dark": "7Z-0",
+        "source": "packages/ui/src/components/button.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "ButtonGroup",
+        "page": "p-I-1",
+        "light": "IG-1",
+        "dark": "IW-1",
+        "source": "packages/ui/src/components/button-group.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Calendar",
+        "page": "p-J-1",
+        "light": "JC-1",
+        "dark": "JT-1",
+        "source": "packages/ui/src/components/calendar.tsx",
+        "paperImport": "redrawn-open-state"
+      },
+      {
+        "name": "Card",
+        "page": "p-K-1",
+        "light": "KA-1",
+        "dark": "KM-1",
+        "source": "packages/ui/src/components/card.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Carousel",
+        "page": "p-L-1",
+        "light": "KY-1",
+        "dark": "LE-1",
+        "source": "packages/ui/src/components/carousel.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Chart",
+        "page": "p-M-1",
+        "light": "LU-1",
+        "dark": "M9-1",
+        "source": "packages/ui/src/components/chart.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Checkbox",
+        "page": "p-N-1",
+        "light": "MO-1",
+        "dark": "N0-1",
+        "source": "packages/ui/src/components/checkbox.tsx",
+        "paperImport": "baseline"
+      }
+    ],
+    [
+      {
+        "name": "CodeBlock",
+        "page": "p-O-1",
+        "light": "NC-1",
+        "dark": "NS-1",
+        "source": "packages/ui/src/components/code-block.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Collapsible",
+        "page": "p-P-1",
+        "light": "O8-1",
+        "dark": "ON-1",
+        "source": "packages/ui/src/components/collapsible.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Combobox",
+        "page": "p-Q-1",
+        "light": "P2-1",
+        "dark": "PJ-1",
+        "source": "packages/ui/src/components/combobox.tsx",
+        "paperImport": "redrawn-open-state"
+      },
+      {
+        "name": "Command",
+        "page": "p-R-1",
+        "light": "Q0-1",
+        "dark": "QH-1",
+        "source": "packages/ui/src/components/command.tsx",
+        "paperImport": "redrawn-open-state"
+      },
+      {
+        "name": "ContextMenu",
+        "page": "p-S-1",
+        "light": "QY-1",
+        "dark": "RF-1",
+        "source": "packages/ui/src/components/context-menu.tsx",
+        "paperImport": "redrawn-open-state"
+      },
+      {
+        "name": "Dialog",
+        "page": "p-T-1",
+        "light": "RW-1",
+        "dark": "SD-1",
+        "source": "packages/ui/src/components/dialog.tsx",
+        "paperImport": "redrawn-open-state"
+      },
+      {
+        "name": "Direction",
+        "page": "p-U-1",
+        "light": "SU-1",
+        "dark": "TA-1",
+        "source": "packages/ui/src/components/direction.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Drawer",
+        "page": "p-V-1",
+        "light": "TQ-1",
+        "dark": "U7-1",
+        "source": "packages/ui/src/components/drawer.tsx",
+        "paperImport": "redrawn-open-state"
+      }
+    ],
+    [
+      {
+        "name": "DropdownMenu",
+        "page": "p-W-1",
+        "light": "UO-1",
+        "dark": "V5-1",
+        "source": "packages/ui/src/components/dropdown-menu.tsx",
+        "paperImport": "redrawn-open-state"
+      },
+      {
+        "name": "Empty",
+        "page": "p-X-1",
+        "light": "VM-1",
+        "dark": "VY-1",
+        "source": "packages/ui/src/components/empty.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Field",
+        "page": "p-Y-1",
+        "light": "WA-1",
+        "dark": "WN-1",
+        "source": "packages/ui/src/components/field.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "HoverCard",
+        "page": "p-Z-1",
+        "light": "X0-1",
+        "dark": "XC-1",
+        "source": "packages/ui/src/components/hover-card.tsx",
+        "paperImport": "redrawn-open-state"
+      },
+      {
+        "name": "Input",
+        "page": "p-10-1",
+        "light": "XO-1",
+        "dark": "Y1-1",
+        "source": "packages/ui/src/components/input.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "InputGroup",
+        "page": "p-11-1",
+        "light": "YE-1",
+        "dark": "YU-1",
+        "source": "packages/ui/src/components/input-group.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "InputOtp",
+        "page": "p-12-1",
+        "light": "ZA-1",
+        "dark": "ZQ-1",
+        "source": "packages/ui/src/components/input-otp.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Item",
+        "page": "p-13-1",
+        "light": "106-1",
+        "dark": "10I-1",
+        "source": "packages/ui/src/components/item.tsx",
+        "paperImport": "baseline"
+      }
+    ],
+    [
+      {
+        "name": "Kbd",
+        "page": "p-14-1",
+        "light": "10U-1",
+        "dark": "118-1",
+        "source": "packages/ui/src/components/kbd.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Label",
+        "page": "p-15-1",
+        "light": "11M-1",
+        "dark": "11Z-1",
+        "source": "packages/ui/src/components/label.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Marker",
+        "page": "p-16-1",
+        "light": "12C-1",
+        "dark": "12Q-1",
+        "source": "packages/ui/src/components/marker.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Menubar",
+        "page": "p-17-1",
+        "light": "134-1",
+        "dark": "13K-1",
+        "source": "packages/ui/src/components/menubar.tsx",
+        "paperImport": "redrawn-open-state"
+      },
+      {
+        "name": "Message",
+        "page": "p-18-1",
+        "light": "140-1",
+        "dark": "14G-1",
+        "source": "packages/ui/src/components/message.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "MessageScroller",
+        "page": "p-19-1",
+        "light": "14W-1",
+        "dark": "15C-1",
+        "source": "packages/ui/src/components/message-scroller.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "NativeSelect",
+        "page": "p-1A-1",
+        "light": "15S-1",
+        "dark": "165-1",
+        "source": "packages/ui/src/components/native-select.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "NavigationMenu",
+        "page": "p-1B-1",
+        "light": "16I-1",
+        "dark": "16Y-1",
+        "source": "packages/ui/src/components/navigation-menu.tsx",
+        "paperImport": "baseline"
+      }
+    ],
+    [
+      {
+        "name": "Pagination",
+        "page": "p-1C-1",
+        "light": "17E-1",
+        "dark": "17U-1",
+        "source": "packages/ui/src/components/pagination.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Popover",
+        "page": "p-1D-1",
+        "light": "18A-1",
+        "dark": "18R-1",
+        "source": "packages/ui/src/components/popover.tsx",
+        "paperImport": "redrawn-open-state"
+      },
+      {
+        "name": "Progress",
+        "page": "p-1E-1",
+        "light": "198-1",
+        "dark": "19L-1",
+        "source": "packages/ui/src/components/progress.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Questionnaire",
+        "page": "p-1F-1",
+        "light": "19Y-1",
+        "dark": "1AE-1",
+        "source": "packages/ui/src/components/questionnaire.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "RadioGroup",
+        "page": "p-1G-1",
+        "light": "1AU-1",
+        "dark": "1B6-1",
+        "source": "packages/ui/src/components/radio-group.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Resizable",
+        "page": "p-1H-1",
+        "light": "1BI-1",
+        "dark": "1BY-1",
+        "source": "packages/ui/src/components/resizable.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "ScrollArea",
+        "page": "p-1I-1",
+        "light": "1CE-1",
+        "dark": "1CU-1",
+        "source": "packages/ui/src/components/scroll-area.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Select",
+        "page": "p-1J-1",
+        "light": "1DA-1",
+        "dark": "1DR-1",
+        "source": "packages/ui/src/components/select.tsx",
+        "paperImport": "redrawn-open-state"
+      }
+    ],
+    [
+      {
+        "name": "Separator",
+        "page": "p-1K-1",
+        "light": "1E8-1",
+        "dark": "1EL-1",
+        "source": "packages/ui/src/components/separator.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Sheet",
+        "page": "p-1L-1",
+        "light": "1EY-1",
+        "dark": "1FF-1",
+        "source": "packages/ui/src/components/sheet.tsx",
+        "paperImport": "redrawn-open-state"
+      },
+      {
+        "name": "Sidebar",
+        "page": "p-1M-1",
+        "light": "1FW-1",
+        "dark": "1GD-1",
+        "source": "packages/ui/src/components/sidebar.tsx",
+        "paperImport": "redrawn-open-state"
+      },
+      {
+        "name": "Skeleton",
+        "page": "p-1N-1",
+        "light": "1GU-1",
+        "dark": "1H7-1",
+        "source": "packages/ui/src/components/skeleton.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Slider",
+        "page": "p-1O-1",
+        "light": "1HK-1",
+        "dark": "1HW-1",
+        "source": "packages/ui/src/components/slider.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Sonner",
+        "page": "p-1P-1",
+        "light": "1I8-1",
+        "dark": "1IO-1",
+        "source": "packages/ui/src/components/sonner.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Spinner",
+        "page": "p-1Q-1",
+        "light": "1J4-1",
+        "dark": "1JH-1",
+        "source": "packages/ui/src/components/spinner.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Switch",
+        "page": "p-1R-1",
+        "light": "1JU-1",
+        "dark": "1K6-1",
+        "source": "packages/ui/src/components/switch.tsx",
+        "paperImport": "baseline"
+      }
+    ],
+    [
+      {
+        "name": "Table",
+        "page": "p-1S-1",
+        "light": "1KI-1",
+        "dark": "1KY-1",
+        "source": "packages/ui/src/components/table.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Tabs",
+        "page": "p-1T-1",
+        "light": "1LE-1",
+        "dark": "1LU-1",
+        "source": "packages/ui/src/components/tabs.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Textarea",
+        "page": "p-1U-1",
+        "light": "1MA-1",
+        "dark": "1MN-1",
+        "source": "packages/ui/src/components/textarea.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Toggle",
+        "page": "p-1V-1",
+        "light": "1N0-1",
+        "dark": "1NC-1",
+        "source": "packages/ui/src/components/toggle.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "ToggleGroup",
+        "page": "p-1W-1",
+        "light": "1NO-1",
+        "dark": "1O4-1",
+        "source": "packages/ui/src/components/toggle-group.tsx",
+        "paperImport": "baseline"
+      },
+      {
+        "name": "Tooltip",
+        "page": "p-1X-1",
+        "light": "1OK-1",
+        "dark": "1P1-1",
+        "source": "packages/ui/src/components/tooltip.tsx",
+        "paperImport": "redrawn-open-state"
+      },
+      {
+        "name": "Trace",
+        "page": "p-1Y-1",
+        "light": "1PI-1",
+        "dark": "1PY-1",
+        "source": "packages/ui/src/components/trace.tsx",
+        "paperImport": "baseline"
+      }
+    ]
+  ]
+}

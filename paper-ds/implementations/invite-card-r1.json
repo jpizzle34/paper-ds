@@ -1,0 +1,73 @@
+{
+  "subject": "InviteCard",
+  "revision": 1,
+  "at": "2026-12-12T05:13:00.000Z",
+  "method": "paper-to-code",
+  "verified": true,
+  "paper": {
+    "page": "p-2A-1",
+    "stockLight": "6HR-1",
+    "customLight": "6HS-1",
+    "customDark": "6HT-1"
+  },
+  "code": {
+    "component": "packages/ui/src/components/invite-card.tsx",
+    "demo": "apps/web/app/invite-card/page.tsx"
+  },
+  "composedFrom": ["Card", "Avatar", "Badge", "Button"],
+  "customChanges": [
+    "4px primary accent rail in-flow (flex-row)",
+    "actions in muted CardFooter band"
+  ],
+  "spacingMap": [
+    {
+      "region": "Card root",
+      "paperNode": "6IC-1",
+      "paperPadding": "flex row; no own padding",
+      "stockOwner": "Card py + gap",
+      "replacement": "py-0 gap-0 flex-row — rhythm remapped onto slots + in-flow rail",
+      "verified": "matches Paper row shell"
+    },
+    {
+      "region": "Accent rail",
+      "paperNode": "6ID-1",
+      "paperPadding": { "width": "4px" },
+      "stockOwner": "custom",
+      "replacement": "w-1 shrink-0 self-stretch bg-primary (in-flow)",
+      "verified": "match"
+    },
+    {
+      "region": "CardHeader",
+      "paperNode": "6IF-1",
+      "paperPadding": { "top": "16px", "inline": "16px", "bottom": "0" },
+      "stockOwner": "Card py + Header px",
+      "replacement": "pt-4 + Header px (Card py disabled)",
+      "verified": "match Paper pt/px 16"
+    },
+    {
+      "region": "CardContent",
+      "paperNode": "6IO-1",
+      "paperPadding": { "top": "12px", "bottom": "16px", "inline": "16px" },
+      "stockOwner": "Content px; Card gap",
+      "replacement": "pt-3 pb-4 + Content px (tightened vs prior Card gap-16)",
+      "verified": "match Paper pt 12 / pb 16"
+    },
+    {
+      "region": "CardFooter",
+      "paperNode": "6IQ-1",
+      "paperPadding": { "all": "16px" },
+      "stockOwner": "Footer p",
+      "replacement": "none",
+      "verified": "match Footer p-4"
+    }
+  ],
+  "divergences": [
+    "Avatar rounded-lg override; default Avatar is rounded-full",
+    "Stock artboard 6HR-1 kept for comparison only"
+  ],
+  "checks": [
+    "typecheck ui",
+    "typecheck web",
+    "spacing map vs Paper get_computed_styles 6IF/6IO/6IQ/6ID"
+  ]
+}

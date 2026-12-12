@@ -1,0 +1,215 @@
+{
+  "batch": 0,
+  "reviewedAt": "2026-12-05T16:54:19+11:00",
+  "fileId": "01M928JBPQQ80D10PRN3PRFE4C",
+  "tokensHash": "c53f4870",
+  "counts": {
+    "ok": 1,
+    "minor": 1,
+    "major": 3,
+    "blocker": 3
+  },
+  "components": [
+    {
+      "name": "Accordion",
+      "verdict": "major",
+      "source": "packages/ui/src/components/accordion.tsx",
+      "page": "p-B-0",
+      "light": "CE-1",
+      "dark": "CT-1",
+      "paperImport": "baseline",
+      "findings": [
+        {
+          "severity": "major",
+          "location": "Accordion light and dark specimen",
+          "problem": "The specimen is one rounded card with a full border and a divider under the header. Source items only draw a bottom border between rows (not-last:border-b). There is no outer card and no border around the open panel.",
+          "fix": "Draw two or more full-width rows separated by a bottom border. Drop the wrapping border, radius, and overflow clip."
+        },
+        {
+          "severity": "major",
+          "location": "Accordion trigger, light and dark",
+          "problem": "The open row shows a muted text “v” pointing down beside “Section”. Source uses a 16px muted-foreground ChevronUp while the item is expanded and ChevronDown while it is closed.",
+          "fix": "Replace the letter with a Lucide chevron. Point it up on the expanded row and down on a collapsed sibling."
+        }
+      ],
+      "untested": [
+        "hover underline",
+        "focus-visible ring",
+        "disabled opacity",
+        "expand/collapse animation",
+        "single vs multiple type"
+      ]
+    },
+    {
+      "name": "Alert",
+      "verdict": "ok",
+      "source": "packages/ui/src/components/alert.tsx",
+      "page": "p-9-0",
+      "light": "9W-0",
+      "dark": "9X-0",
+      "paperImport": "baseline",
+      "findings": [],
+      "untested": [
+        "focus-visible ring",
+        "link hover inside title and description",
+        "Retry hover",
+        "wrapped title against the absolute action (flex stand-in for the source grid)"
+      ]
+    },
+    {
+      "name": "AlertDialog",
+      "verdict": "major",
+      "source": "packages/ui/src/components/alert-dialog.tsx",
+      "page": "p-C-0",
+      "light": "D8-1",
+      "dark": "DP-1",
+      "paperImport": "redrawn-open-state",
+      "findings": [
+        {
+          "severity": "major",
+          "location": "Continue button, light and dark",
+          "problem": "Continue is a solid destructive fill with primary-foreground text. AlertDialogAction defaults to Button variant default, which is a solid primary button. Button’s destructive variant is a tint (bg-destructive/10, dark bg-destructive/20, text-destructive), so a solid red confirm matches neither the default action nor the destructive button.",
+          "fix": "Paint Continue as the primary button. If a destructive confirm is required, use the tinted destructive button with destructive text."
+        },
+        {
+          "severity": "major",
+          "location": "Footer, light and dark",
+          "problem": "Cancel and Continue sit in a right-aligned row inside the same 16px body padding. Source AlertDialogFooter is a full-bleed band: negative horizontal and bottom margin, top border, bg-muted/50, bottom radius, and its own padding. The notes say the specimen matches AlertDialog structure.",
+          "fix": "Add the muted footer band flush to the card edges, with the buttons inside it. Correct the notes so they stop claiming a structural match."
+        },
+        {
+          "severity": "minor",
+          "location": "Cancel and title, light and dark",
+          "problem": "Cancel is a transparent bordered chip. Outline buttons use bg-background, and in dark mode border-input plus bg-input/30. The title is semibold; source AlertDialogTitle is font-medium. Size sm (centered header, two-column footer) and AlertDialogMedia are absent.",
+          "fix": "Use the outline button fill, set the title to medium, and add a size-sm example if that layout should be on the baseline."
+        }
+      ],
+      "untested": [
+        "overlay scrim and backdrop blur",
+        "focus trap",
+        "Escape and keyboard",
+        "open/close animation",
+        "size sm layout",
+        "media slot"
+      ]
+    },
+    {
+      "name": "AspectRatio",
+      "verdict": "blocker",
+      "source": "packages/ui/src/components/aspect-ratio.tsx",
+      "page": "p-D-0",
+      "light": "E6-1",
+      "dark": "EM-1",
+      "paperImport": "baseline",
+      "findings": [
+        {
+          "severity": "blocker",
+          "location": "AspectRatio light and dark specimen",
+          "problem": "Both stages show three buttons labeled Default, Outline, and Secondary. AspectRatio exports no variants and no chrome; it only wraps a child to a ratio. Theme tokens follow the stage, and the notes say not to invent variants, while the artboard invents Button variants.",
+          "fix": "Replace the button row with one ratio frame, such as 16:9, filled with a muted placeholder."
+        }
+      ],
+      "untested": [
+        "ratio prop",
+        "child object-fit"
+      ]
+    },
+    {
+      "name": "Attachment",
+      "verdict": "blocker",
+      "source": "packages/ui/src/components/attachment.tsx",
+      "page": "p-E-0",
+      "light": "F2-1",
+      "dark": "FI-1",
+      "paperImport": "baseline",
+      "findings": [
+        {
+          "severity": "blocker",
+          "location": "Attachment light and dark specimen",
+          "problem": "Both stages show the same Default / Outline / Secondary button row. Source Attachment is a bordered card chip (bg-card, rounded-xl) with media, title, and description. It has sizes default, sm, and xs; orientations horizontal and vertical; and states idle (dashed border), uploading, processing, error (destructive border and text), and done. None of that anatomy is drawn. Notes do not describe the chip.",
+          "fix": "Draw a horizontal done chip with media, title, and description, plus the dashed idle state and the destructive error state. Remove the button row."
+        }
+      ],
+      "untested": [
+        "uploading and processing shimmer",
+        "focus-within ring",
+        "vertical orientation and overlaid actions",
+        "AttachmentGroup horizontal scroll"
+      ]
+    },
+    {
+      "name": "Avatar",
+      "verdict": "major",
+      "source": "packages/ui/src/components/avatar.tsx",
+      "page": "p-F-1",
+      "light": "FY-1",
+      "dark": "GB-1",
+      "paperImport": "baseline",
+      "findings": [
+        {
+          "severity": "major",
+          "location": "Second circle, light and dark",
+          "problem": "The 32px mark is a solid primary disc. Source has no primary-filled avatar. An image is object-cover; a fallback is bg-muted with muted-foreground initials.",
+          "fix": "Use a photo or a neutral image placeholder for the image slot. Keep initials only on the muted fallback."
+        },
+        {
+          "severity": "minor",
+          "location": "Avatar row, light and dark",
+          "problem": "The 40px “JD” circle is about the lg size and the 32px disc is about the default size, but neither is labeled. sm (24px), AvatarBadge, and AvatarGroup / GroupCount are absent. Fallback text is foreground; source uses muted-foreground. The border ring (after:border-border) is absent.",
+          "fix": "Label sm, default, and lg. Add a badge and an overlapping group with a count. Use muted-foreground initials and the border ring."
+        }
+      ],
+      "untested": [
+        "image load failure swapping to fallback",
+        "badge icon hidden at sm",
+        "group ring stacking"
+      ]
+    },
+    {
+      "name": "Badge",
+      "verdict": "minor",
+      "source": "packages/ui/src/components/badge.tsx",
+      "page": "p-A-0",
+      "light": "9Y-0",
+      "dark": "9Z-0",
+      "paperImport": "baseline",
+      "findings": [
+        {
+          "severity": "minor",
+          "location": "Badge variant row, light and dark",
+          "problem": "The gallery set draws default, secondary, outline, and destructive, and those match source (h-5, text-xs, rounded-4xl; dark destructive uses the darker tint). Ghost and link also exist in source. The light notes correctly say they are not in the gallery, so the omission is disclosed and still leaves the baseline short of the file.",
+          "fix": "Add ghost (plain text) and link (primary text) beside the gallery set, or keep the note if the baseline is meant to stay gallery-only."
+        }
+      ],
+      "untested": [
+        "ghost and link hover",
+        "focus-visible ring",
+        "aria-invalid ring",
+        "inline icon slots",
+        "asChild"
+      ]
+    },
+    {
+      "name": "Breadcrumb",
+      "verdict": "blocker",
+      "source": "packages/ui/src/components/breadcrumb.tsx",
+      "page": "p-G-1",
+      "light": "GO-1",
+      "dark": "H4-1",
+      "paperImport": "baseline",
+      "findings": [
+        {
+          "severity": "blocker",
+          "location": "Breadcrumb light and dark specimen",
+          "problem": "The specimen is a muted segmented control: “One” sits in a filled pill and “Two” and “Three” are plain labels. Source is an inline trail. Links inherit muted-foreground, separators are 14px ChevronRight icons, and the current page is foreground text with no pill and no track. BreadcrumbEllipsis (MoreHorizontal) is absent. Dark tokens are applied to the tab stub, so the stage is themed and the component is still wrong.",
+          "fix": "Draw a trail such as Home / Components / Breadcrumb with chevron separators and the current page in foreground. Add one ellipsis."
+        }
+      ],
+      "untested": [
+        "link hover to foreground",
+        "wrap on a narrow row",
+        "asChild link"
+      ]
+    }
+  ]
+}

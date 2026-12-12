@@ -1,0 +1,99 @@
+{
+  "job": "blockersC",
+  "fileId": "01M928JBPQQ80D10PRN3PRFE4C",
+  "reviewedAt": "2026-12-05T06:40:00Z",
+  "model": "grok-4.7-high",
+  "components": [
+    {
+      "name": "ScrollArea",
+      "page": "p-1I-1",
+      "light": "1CE-1",
+      "dark": "1CU-1",
+      "specimenLight": "2UF-1",
+      "specimenDark": "2VV-1",
+      "source": "packages/ui/src/components/scroll-area.tsx",
+      "drew": "Vertical viewport (200×152, radius-md, border) with overflowing tag list and a 10×full scrollbar whose thumb is 48px, rounded-full, bg-border. Horizontal viewport with a nowrap row and a 10px bar whose thumb is 140px, rounded-full, bg-border.",
+      "screenshot": "Both themes show a clipped list ending on a full Gallery line, a right-hand pill thumb, and a bottom pill thumb under overflowing chips. Dark thumb uses the border token and stays faint.",
+      "fix": "Shortened the vertical viewport from 168px to 152px so Themes was no longer sliced through the middle.",
+      "untested": ["focus-visible ring", "actual scroll", "corner"]
+    },
+    {
+      "name": "Sonner",
+      "page": "p-1P-1",
+      "light": "1I8-1",
+      "dark": "1IO-1",
+      "specimenLight": "2YM-1",
+      "specimenDark": "31B-1",
+      "source": "packages/ui/src/components/sonner.tsx",
+      "drew": "Stack of five 356px toasts: success CircleCheckIcon, info InfoIcon, warning TriangleAlertIcon, error OctagonXIcon, loading Loader2Icon. Each icon is 16px. Fill is popover, text is popover-foreground, radius-lg, black shadow-md, ring is foreground at 10%.",
+      "screenshot": "Light and dark both read as a toast stack. Icons match the Lucide paths. Shadows are black, not a foreground glow. Dark surfaces use dark popover only.",
+      "fix": null,
+      "untested": ["richColors", "close button", "description slot", "loading spin"]
+    },
+    {
+      "name": "Spinner",
+      "page": "p-1Q-1",
+      "light": "1J4-1",
+      "dark": "1JH-1",
+      "specimenLight": "32P-1",
+      "specimenDark": "331-1",
+      "source": "packages/ui/src/components/spinner.tsx",
+      "drew": "Loader2Icon at 16px, foreground stroke, with the accessible name Loading beside it.",
+      "screenshot": "Both themes show an open loader arc, not a progress bar.",
+      "fix": null,
+      "untested": ["animate-spin", "custom className sizes"]
+    },
+    {
+      "name": "Switch",
+      "page": "p-1R-1",
+      "light": "1JU-1",
+      "dark": "1K6-1",
+      "specimenLight": "342-1",
+      "specimenDark": "35L-1",
+      "source": "packages/ui/src/components/switch.tsx",
+      "drew": "Default 32×18.4 track with a 16px thumb, and small 24×14 track with a 12px thumb. Off thumb sits at the start. On thumb translates by thumb size minus 2px. Checked track is primary. Unchecked track is input, and dark unchecked is input at 80%. Light thumb is background. Dark checked thumb is primary-foreground. Dark unchecked thumb is foreground.",
+      "screenshot": "Both themes show pills with a separate thumb, off on the left and on on the right, at both sizes. Dark on-state is a light track with a dark thumb.",
+      "fix": null,
+      "untested": ["focus ring", "disabled", "invalid", "keyboard"]
+    },
+    {
+      "name": "Textarea",
+      "page": "p-1U-1",
+      "light": "1MA-1",
+      "dark": "1MN-1",
+      "specimenLight": "3BH-1",
+      "specimenDark": "3BM-1",
+      "source": "packages/ui/src/components/textarea.tsx",
+      "drew": "One unlabeled multiline field, min-height 64px, width 100%, radius-lg, padding 8px 10px, text 16px, border input. Light fill is transparent. Dark fill is input at 30%.",
+      "screenshot": "Both themes show two lines of text inside a field taller than a single-line input. No Email label.",
+      "fix": null,
+      "untested": ["focus ring", "disabled", "aria-invalid", "field-sizing-content", "md text-sm"]
+    },
+    {
+      "name": "Toggle",
+      "page": "p-1V-1",
+      "light": "1N0-1",
+      "dark": "1NC-1",
+      "specimenLight": "3CV-1",
+      "specimenDark": "3E9-1",
+      "source": "packages/ui/src/components/toggle.tsx",
+      "drew": "Default and outline at the default size: height 32px, min-width 32px, padding 0 10px, radius-lg, text 14px medium. Off default is transparent. On is muted. Outline adds a 1px input border in both states.",
+      "screenshot": "Both themes show button-like Bold controls. On-state is a muted rounded rectangle. Outline off has a visible border. Not a filled radio dot.",
+      "fix": null,
+      "untested": ["sm", "lg", "focus ring", "disabled", "aria-invalid", "hover"]
+    },
+    {
+      "name": "Trace",
+      "page": "p-1Y-1",
+      "light": "1PI-1",
+      "dark": "1PY-1",
+      "specimenLight": "3FR-1",
+      "specimenDark": "3HG-1",
+      "source": "packages/ui/src/components/trace.tsx",
+      "drew": "Vertical column, gap 8px. Default line is muted with a tabular description. Error title is destructive. Pending line is opacity 0.6. Closed collapsible ends with ChevronRightIcon. Expanded trigger rotates that icon 90 degrees and the content has a left border, 7px inset, and 16px padding.",
+      "screenshot": "Both themes show stacked activity lines, a right chevron, a down chevron, and an indented bordered note. Error is red. Pending is fainter.",
+      "fix": null,
+      "untested": ["running shimmer", "focus ring", "chevron transition", "keyboard"]
+    }
+  ]
+}

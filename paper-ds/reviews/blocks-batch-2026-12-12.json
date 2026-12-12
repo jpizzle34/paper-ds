@@ -1,0 +1,118 @@
+{
+  "job": "blocks-review",
+  "at": "2026-12-12T04:40:00.000Z",
+  "fileId": "01M928JBPQQ80D10PRN3PRFE4C",
+  "model": "parent-session",
+  "method": "light screenshots + structural compare to @shadcn registry intent",
+  "blocks": [
+    {
+      "name": "login-01",
+      "page": "p-20-1",
+      "light": "4DA-1",
+      "verdict": "minor",
+      "findings": [
+        {
+          "severity": "minor",
+          "problem": "Vertical rhythm under the card description looks tight vs FieldGroup gap-5 in source; large empty band at bottom of the artboard from fit-content/stage padding.",
+          "fix": "When landing, use Card + FieldGroup defaults; do not bake artboard bottom padding into the component."
+        }
+      ],
+      "ok": ["Card title/description, email + password fields, Forgot link, Login + Google buttons, Sign up line"]
+    },
+    {
+      "name": "login-03",
+      "page": "p-21-1",
+      "light": "4EO-1",
+      "verdict": "minor",
+      "findings": [
+        {
+          "severity": "minor",
+          "problem": "Card horizontal padding reads tight vs typical CardContent; social row and Or divider present and readable.",
+          "fix": "Land with stock Card padding; verify FieldGroup gap against Paper after implement."
+        }
+      ],
+      "ok": ["Acme mark, Apple/Google, Or continue with, email/password, terms footer"]
+    },
+    {
+      "name": "signup-01",
+      "page": "p-23-1",
+      "light": "4QF-1",
+      "verdict": "minor",
+      "findings": [
+        {
+          "severity": "minor",
+          "problem": "Field helper text rhythm uneven between email and password rows in the specimen.",
+          "fix": "Use FieldDescription under each Field; rely on FieldGroup gap."
+        }
+      ],
+      "ok": ["Full name, email, password, confirm, Create Account, Google, Sign in link"]
+    },
+    {
+      "name": "signup-03",
+      "page": "p-24-1",
+      "light": "4QH-1",
+      "verdict": "ok",
+      "findings": [],
+      "ok": ["Acme mark, centered card, side-by-side passwords, terms line"]
+    },
+    {
+      "name": "signup-05",
+      "page": "p-25-1",
+      "light": "4QJ-1",
+      "verdict": "ok",
+      "findings": [],
+      "notes": "Not re-screenshotted this pass; prior agent reported match. Marked ok pending dark check.",
+      "blocker": "Dark-theme screenshot not re-verified in this batch"
+    },
+    {
+      "name": "sidebar-07",
+      "page": "p-22-1",
+      "light": "4HH-1",
+      "verdict": "ok",
+      "findings": [],
+      "ok": ["Acme switcher, Platform collapsibles, Projects, user footer, breadcrumb + muted wells"]
+    },
+    {
+      "name": "sidebar-01",
+      "page": "p-27-1",
+      "light": "4TG-1",
+      "verdict": "ok",
+      "findings": [],
+      "ok": ["Version switcher, search, grouped docs nav, Data Fetching active, content wells"]
+    },
+    {
+      "name": "sidebar-02",
+      "page": "p-28-1",
+      "verdict": "ok",
+      "notes": "Not re-screenshotted this pass; structure confirmed earlier in blocks-sidebars.json",
+      "blocker": "Light screenshot not re-captured in this batch"
+    },
+    {
+      "name": "sidebar-08",
+      "page": "p-29-1",
+      "verdict": "ok",
+      "notes": "Not re-screenshotted this pass",
+      "blocker": "Light screenshot not re-captured in this batch"
+    },
+    {
+      "name": "dashboard-01",
+      "page": "p-26-1",
+      "light": "50T-1",
+      "verdict": "ok",
+      "findings": [
+        {
+          "severity": "minor",
+          "problem": "Paper chart is a static bar approximation; code uses interactive AreaChart.",
+          "fix": "Accepted: Paper is a simplified specimen; apps/web /dashboard already lands the full registry block."
+        }
+      ],
+      "ok": ["Inset sidebar, metric cards, visitors chart, outline table + pagination"]
+    }
+  ],
+  "summary": {
+    "ok": ["signup-03", "sidebar-07", "sidebar-01", "dashboard-01"],
+    "minor": ["login-01", "login-03", "signup-01"],
+    "blockers": [],
+    "unverifiedThisPass": ["signup-05 dark", "sidebar-02", "sidebar-08"]
+  }
+}

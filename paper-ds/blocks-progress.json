@@ -1,0 +1,67 @@
+{
+  "at": "2026-12-05T10:38:00.000Z",
+  "pages": {
+    "login-01": "p-20-1",
+    "login-03": "p-21-1",
+    "sidebar-07": "p-22-1",
+    "signup-01": "p-23-1",
+    "signup-03": "p-24-1",
+    "signup-05": "p-25-1",
+    "dashboard-01": "p-26-1",
+    "sidebar-01": "p-27-1",
+    "sidebar-02": "p-28-1",
+    "sidebar-08": "p-29-1"
+  },
+  "results": {
+    "login-01": {
+      "pageId": "p-20-1",
+      "light": "4DA-1",
+      "dark": "4DZ-1"
+    },
+    "login-03": {
+      "pageId": "p-21-1",
+      "light": "4EO-1",
+      "dark": "4EP-1"
+    },
+    "sidebar-07": {
+      "pageId": "p-22-1",
+      "light": "4HH-1",
+      "dark": "4HI-1"
+    },
+    "signup-01": {
+      "pageId": "p-23-1",
+      "light": "4QF-1",
+      "dark": "4QG-1"
+    },
+    "signup-03": {
+      "pageId": "p-24-1",
+      "light": "4QH-1",
+      "dark": "4QI-1"
+    },
+    "signup-05": {
+      "pageId": "p-25-1",
+      "light": "4QJ-1",
+      "dark": "4QK-1"
+    },
+    "dashboard-01": {
+      "pageId": "p-26-1",
+      "light": "50T-1",
+      "dark": "50U-1"
+    },
+    "sidebar-01": {
+      "pageId": "p-27-1",
+      "light": "4TG-1",
+      "dark": "4TH-1"
+    },
+    "sidebar-02": {
+      "pageId": "p-28-1",
+      "light": "4TI-1",
+      "dark": "4TJ-1"
+    },
+    "sidebar-08": {
+      "pageId": "p-29-1",
+      "light": "4TK-1",
+      "dark": "4TL-1"
+    }
+  }
+}

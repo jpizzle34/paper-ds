@@ -1,0 +1,91 @@
+{
+  "pageId": "p-1Z-1",
+  "artboardId": "2FO-1",
+  "icons": {
+    "CheckIcon": {
+      "cellId": "2FV-1",
+      "glyphId": "2FW-1",
+      "slug": "check"
+    },
+    "ChevronDownIcon": {
+      "cellId": "2G1-1",
+      "glyphId": "2G2-1",
+      "slug": "chevron-down"
+    },
+    "ChevronUpIcon": {
+      "cellId": "2G7-1",
+      "glyphId": "2G8-1",
+      "slug": "chevron-up"
+    },
+    "ChevronLeftIcon": {
+      "cellId": "2GD-1",
+      "glyphId": "2GE-1",
+      "slug": "chevron-left"
+    },
+    "ChevronRightIcon": {
+      "cellId": "2GJ-1",
+      "glyphId": "2GK-1",
+      "slug": "chevron-right"
+    },
+    "XIcon": {
+      "cellId": "2GP-1",
+      "glyphId": "2GQ-1",
+      "slug": "x"
+    },
+    "SearchIcon": {
+      "cellId": "2GW-1",
+      "glyphId": "2GX-1",
+      "slug": "search"
+    },
+    "CopyIcon": {
+      "cellId": "2H3-1",
+      "glyphId": "2H4-1",
+      "slug": "copy"
+    },
+    "PanelLeftIcon": {
+      "cellId": "2HA-1",
+      "glyphId": "2HB-1",
+      "slug": "panel-left"
+    },
+    "ArrowDownIcon": {
+      "cellId": "2HH-1",
+      "glyphId": "2HI-1",
+      "slug": "arrow-down"
+    },
+    "Loader2Icon": {
+      "cellId": "2HO-1",
+      "glyphId": "2HP-1",
+      "slug": "loader-circle"
+    },
+    "CircleCheckIcon": {
+      "cellId": "2HU-1",
+      "glyphId": "2HV-1",
+      "slug": "circle-check"
+    },
+    "InfoIcon": {
+      "cellId": "2I1-1",
+      "glyphId": "2I2-1",
+      "slug": "info"
+    },
+    "TriangleAlertIcon": {
+      "cellId": "2I9-1",
+      "glyphId": "2IA-1",
+      "slug": "triangle-alert"
+    },
+    "OctagonXIcon": {
+      "cellId": "2IH-1",
+      "glyphId": "2II-1",
+      "slug": "octagon-x"
+    },
+    "MoreHorizontalIcon": {
+      "cellId": "2IP-1",
+      "glyphId": "2IQ-1",
+      "slug": "ellipsis"
+    },
+    "MinusIcon": {
+      "cellId": "2IX-1",
+      "glyphId": "2IY-1",
+      "slug": "minus"
+    }
+  }
+}

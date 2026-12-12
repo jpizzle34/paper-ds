@@ -1,0 +1,4999 @@
+{
+  "schemaVersion": 2,
+  "skillsVersion": "0.2.0",
+  "fileId": "01M928JBPQQ80D10PRN3PRFE4C",
+  "fileUrl": "https://app.paper.design/file/01M928JBPQQ80D10PRN3PRFE4C",
+  "authority": {
+    "tokens": "code",
+    "components": "code"
+  },
+  "tokenSource": {
+    "path": "packages/ui/src/styles/globals.css",
+    "kind": "css-vars",
+    "darkSelector": ".dark"
+  },
+  "tokensHash": "c53f4870",
+  "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "optionLabels": "letters",
+  "stageBackground": "--color-background",
+  "templateSlots": {
+    "logo": false,
+    "tradeOff": true,
+    "feedback": true
+  },
+  "componentDir": "packages/ui/src/components",
+  "pages": {
+    "template": "p-2-0",
+    "foundations": "p-1-0",
+    "components": "p-3-0",
+    "componentPages": {
+      "Accordion": "p-B-0",
+      "Alert": "p-9-0",
+      "AlertDialog": "p-C-0",
+      "AspectRatio": "p-D-0",
+      "Attachment": "p-E-0",
+      "Avatar": "p-F-1",
+      "Badge": "p-A-0",
+      "Breadcrumb": "p-G-1",
+      "Bubble": "p-H-1",
+      "Button": "p-8-0",
+      "ButtonGroup": "p-I-1",
+      "Calendar": "p-J-1",
+      "Card": "p-K-1",
+      "Carousel": "p-L-1",
+      "Chart": "p-M-1",
+      "Checkbox": "p-N-1",
+      "CodeBlock": "p-O-1",
+      "Collapsible": "p-P-1",
+      "Combobox": "p-Q-1",
+      "Command": "p-R-1",
+      "ContextMenu": "p-S-1",
+      "Dialog": "p-T-1",
+      "Direction": "p-U-1",
+      "Drawer": "p-V-1",
+      "DropdownMenu": "p-W-1",
+      "Empty": "p-X-1",
+      "Field": "p-Y-1",
+      "HoverCard": "p-Z-1",
+      "Input": "p-10-1",
+      "InputGroup": "p-11-1",
+      "InputOtp": "p-12-1",
+      "InviteCard": "p-2A-1",
+      "Item": "p-13-1",
+      "Kbd": "p-14-1",
+      "Label": "p-15-1",
+      "Marker": "p-16-1",
+      "Menubar": "p-17-1",
+      "Message": "p-18-1",
+      "MessageScroller": "p-19-1",
+      "NativeSelect": "p-1A-1",
+      "NavigationMenu": "p-1B-1",
+      "Pagination": "p-1C-1",
+      "Popover": "p-1D-1",
+      "Progress": "p-1E-1",
+      "Questionnaire": "p-1F-1",
+      "RadioGroup": "p-1G-1",
+      "Resizable": "p-1H-1",
+      "ScrollArea": "p-1I-1",
+      "Select": "p-1J-1",
+      "Separator": "p-1K-1",
+      "Sheet": "p-1L-1",
+      "Sidebar": "p-1M-1",
+      "Skeleton": "p-1N-1",
+      "Slider": "p-1O-1",
+      "Sonner": "p-1P-1",
+      "Spinner": "p-1Q-1",
+      "Switch": "p-1R-1",
+      "Table": "p-1S-1",
+      "Tabs": "p-1T-1",
+      "Textarea": "p-1U-1",
+      "Toggle": "p-1V-1",
+      "ToggleGroup": "p-1W-1",
+      "Tooltip": "p-1X-1",
+      "Trace": "p-1Y-1"
+    },
+    "blocks": "p-4-0",
+    "explorations": {},
+    "archive": "p-5-0",
+    "icons": "p-1Z-1",
+    "blockPages": {
+      "login-01": "p-20-1",
+      "login-03": "p-21-1",
+      "sidebar-07": "p-22-1",
+      "signup-01": "p-23-1",
+      "signup-03": "p-24-1",
+      "signup-05": "p-25-1",
+      "dashboard-01": "p-26-1",
+      "sidebar-01": "p-27-1",
+      "sidebar-02": "p-28-1",
+      "sidebar-08": "p-29-1"
+    }
+  },
+  "foundationArtboards": {
+    "overview": "1-0",
+    "colorRolesLight": "7-0",
+    "colorRolesDark": "8-0",
+    "colorRamps": "6Y-0",
+    "typography": "2Q-0",
+    "spacingRadius": "2R-0",
+    "fontStacks": "2S-0"
+  },
+  "templateArtboards": {
+    "sheetComponent": "4B-0",
+    "sheetReview": "5T-0"
+  },
+  "components": {
+    "Accordion": {
+      "page": "p-B-0",
+      "node": "CE-1",
+      "nodes": {
+        "light": "CE-1",
+        "dark": "CT-1"
+      },
+      "source": "packages/ui/src/components/accordion.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "CE-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/accordion.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "major",
+          "findings": [
+            {
+              "severity": "major",
+              "location": "Accordion light and dark specimen",
+              "problem": "The specimen is one rounded card with a full border and a divider under the header. Source items only draw a bottom border between rows (not-last:border-b). There is no outer card and no border around the open panel.",
+              "fix": "Draw two or more full-width rows separated by a bottom border. Drop the wrapping border, radius, and overflow clip.",
+              "check": null
+            },
+            {
+              "severity": "major",
+              "location": "Accordion trigger, light and dark",
+              "problem": "The open row shows a muted text “v” pointing down beside “Section”. Source uses a 16px muted-foreground ChevronUp while the item is expanded and ChevronDown while it is closed.",
+              "fix": "Replace the letter with a Lucide chevron. Point it up on the expanded row and down on a collapsed sibling.",
+              "check": null
+            }
+          ],
+          "untested": [
+            "hover underline",
+            "focus-visible ring",
+            "disabled opacity",
+            "expand/collapse animation",
+            "single vs multiple type"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-majors-a",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Alert": {
+      "page": "p-9-0",
+      "node": "9W-0",
+      "nodes": {
+        "light": "9W-0",
+        "dark": "9X-0"
+      },
+      "source": "packages/ui/src/components/alert.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "9W-0",
+          "status": "baseline",
+          "summary": "Import Alert default and destructive with gallery copy; flex stand-in for CSS grid",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/alert.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {
+              "light": "paper-ds/history/alert/r1/light.png",
+              "dark": "paper-ds/history/alert/r1/dark.png"
+            }
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "ok",
+          "findings": [],
+          "untested": [
+            "focus-visible ring",
+            "link hover inside title and description",
+            "Retry hover",
+            "wrapped title against the absolute action (flex stand-in for the source grid)"
+          ]
+        }
+      ],
+      "paperImport": "baseline"
+    },
+    "AlertDialog": {
+      "page": "p-C-0",
+      "node": "D8-1",
+      "nodes": {
+        "light": "D8-1",
+        "dark": "DP-1"
+      },
+      "source": "packages/ui/src/components/alert-dialog.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "D8-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/alert-dialog.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "major",
+          "findings": [
+            {
+              "severity": "major",
+              "location": "Continue button, light and dark",
+              "problem": "Continue is a solid destructive fill with primary-foreground text. AlertDialogAction defaults to Button variant default, which is a solid primary button. Button’s destructive variant is a tint (bg-destructive/10, dark bg-destructive/20, text-destructive), so a solid red confirm matches neither the default action nor the destructive button.",
+              "fix": "Paint Continue as the primary button. If a destructive confirm is required, use the tinted destructive button with destructive text.",
+              "check": null
+            },
+            {
+              "severity": "major",
+              "location": "Footer, light and dark",
+              "problem": "Cancel and Continue sit in a right-aligned row inside the same 16px body padding. Source AlertDialogFooter is a full-bleed band: negative horizontal and bottom margin, top border, bg-muted/50, bottom radius, and its own padding. The notes say the specimen matches AlertDialog structure.",
+              "fix": "Add the muted footer band flush to the card edges, with the buttons inside it. Correct the notes so they stop claiming a structural match.",
+              "check": null
+            },
+            {
+              "severity": "minor",
+              "location": "Cancel and title, light and dark",
+              "problem": "Cancel is a transparent bordered chip. Outline buttons use bg-background, and in dark mode border-input plus bg-input/30. The title is semibold; source AlertDialogTitle is font-medium. Size sm (centered header, two-column footer) and AlertDialogMedia are absent.",
+              "fix": "Use the outline button fill, set the title to medium, and add a size-sm example if that layout should be on the baseline.",
+              "check": null
+            }
+          ],
+          "untested": [
+            "overlay scrim and backdrop blur",
+            "focus trap",
+            "Escape and keyboard",
+            "open/close animation",
+            "size sm layout",
+            "media slot"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-majors-a",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "AspectRatio": {
+      "page": "p-D-0",
+      "node": "E6-1",
+      "nodes": {
+        "light": "E6-1",
+        "dark": "EM-1"
+      },
+      "source": "packages/ui/src/components/aspect-ratio.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "E6-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/aspect-ratio.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "blocker",
+          "findings": [
+            {
+              "severity": "blocker",
+              "location": "AspectRatio light and dark specimen",
+              "problem": "Both stages show three buttons labeled Default, Outline, and Secondary. AspectRatio exports no variants and no chrome; it only wraps a child to a ratio. Theme tokens follow the stage, and the notes say not to invent variants, while the artboard invents Button variants.",
+              "fix": "Replace the button row with one ratio frame, such as 16:9, filled with a muted placeholder.",
+              "check": null
+            }
+          ],
+          "untested": [
+            "ratio prop",
+            "child object-fit"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-blockers-a",
+          "ok": true,
+          "notes": "Replaced the button row with one 16:9 muted frame. Source exports no variants."
+        }
+      ]
+    },
+    "Attachment": {
+      "page": "p-E-0",
+      "node": "F2-1",
+      "nodes": {
+        "light": "F2-1",
+        "dark": "FI-1"
+      },
+      "source": "packages/ui/src/components/attachment.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "F2-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/attachment.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "blocker",
+          "findings": [
+            {
+              "severity": "blocker",
+              "location": "Attachment light and dark specimen",
+              "problem": "Both stages show the same Default / Outline / Secondary button row. Source Attachment is a bordered card chip (bg-card, rounded-xl) with media, title, and description. It has sizes default, sm, and xs; orientations horizontal and vertical; and states idle (dashed border), uploading, processing, error (destructive border and text), and done. None of that anatomy is drawn. Notes do not describe the chip.",
+              "fix": "Draw a horizontal done chip with media, title, and description, plus the dashed idle state and the destructive error state. Remove the button row.",
+              "check": null
+            }
+          ],
+          "untested": [
+            "uploading and processing shimmer",
+            "focus-within ring",
+            "vertical orientation and overlaid actions",
+            "AttachmentGroup horizontal scroll"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-blockers-a",
+          "ok": true,
+          "notes": "Horizontal default chips for done, dashed idle, and destructive error, with media, title, description, and a ghost remove action. Media uses PanelLeft from the used Lucide set. sm, xs, and vertical stay in source."
+        }
+      ]
+    },
+    "Avatar": {
+      "page": "p-F-1",
+      "node": "FY-1",
+      "nodes": {
+        "light": "FY-1",
+        "dark": "GB-1"
+      },
+      "source": "packages/ui/src/components/avatar.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "FY-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/avatar.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "major",
+          "findings": [
+            {
+              "severity": "major",
+              "location": "Second circle, light and dark",
+              "problem": "The 32px mark is a solid primary disc. Source has no primary-filled avatar. An image is object-cover; a fallback is bg-muted with muted-foreground initials.",
+              "fix": "Use a photo or a neutral image placeholder for the image slot. Keep initials only on the muted fallback.",
+              "check": null
+            },
+            {
+              "severity": "minor",
+              "location": "Avatar row, light and dark",
+              "problem": "The 40px “JD” circle is about the lg size and the 32px disc is about the default size, but neither is labeled. sm (24px), AvatarBadge, and AvatarGroup / GroupCount are absent. Fallback text is foreground; source uses muted-foreground. The border ring (after:border-border) is absent.",
+              "fix": "Label sm, default, and lg. Add a badge and an overlapping group with a count. Use muted-foreground initials and the border ring.",
+              "check": null
+            }
+          ],
+          "untested": [
+            "image load failure swapping to fallback",
+            "badge icon hidden at sm",
+            "group ring stacking"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-majors-a",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Badge": {
+      "page": "p-A-0",
+      "node": "9Y-0",
+      "nodes": {
+        "light": "9Y-0",
+        "dark": "9Z-0"
+      },
+      "source": "packages/ui/src/components/badge.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "9Y-0",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/badge.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {
+              "light": "paper-ds/history/badge/r1/light.png",
+              "dark": "paper-ds/history/badge/r1/dark.png"
+            }
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "minor",
+          "findings": [
+            {
+              "severity": "minor",
+              "location": "Badge variant row, light and dark",
+              "problem": "The gallery set draws default, secondary, outline, and destructive, and those match source (h-5, text-xs, rounded-4xl; dark destructive uses the darker tint). Ghost and link also exist in source. The light notes correctly say they are not in the gallery, so the omission is disclosed and still leaves the baseline short of the file.",
+              "fix": "Add ghost (plain text) and link (primary text) beside the gallery set, or keep the note if the baseline is meant to stay gallery-only.",
+              "check": null
+            }
+          ],
+          "untested": [
+            "ghost and link hover",
+            "focus-visible ring",
+            "aria-invalid ring",
+            "inline icon slots",
+            "asChild"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-minors",
+          "ok": true,
+          "notes": ""
+        }
+      ],
+      "paperImport": "redrawn-source-faithful"
+    },
+    "Breadcrumb": {
+      "page": "p-G-1",
+      "node": "GO-1",
+      "nodes": {
+        "light": "GO-1",
+        "dark": "H4-1"
+      },
+      "source": "packages/ui/src/components/breadcrumb.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "GO-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/breadcrumb.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "blocker",
+          "findings": [
+            {
+              "severity": "blocker",
+              "location": "Breadcrumb light and dark specimen",
+              "problem": "The specimen is a muted segmented control: “One” sits in a filled pill and “Two” and “Three” are plain labels. Source is an inline trail. Links inherit muted-foreground, separators are 14px ChevronRight icons, and the current page is foreground text with no pill and no track. BreadcrumbEllipsis (MoreHorizontal) is absent. Dark tokens are applied to the tab stub, so the stage is themed and the component is still wrong.",
+              "fix": "Draw a trail such as Home / Components / Breadcrumb with chevron separators and the current page in foreground. Add one ellipsis.",
+              "check": null
+            }
+          ],
+          "untested": [
+            "link hover to foreground",
+            "wrap on a narrow row",
+            "asChild link"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-blockers-a",
+          "ok": true,
+          "notes": "Inline trail: muted links, 14px ChevronRight separators, MoreHorizontal ellipsis, current page in foreground."
+        }
+      ]
+    },
+    "Bubble": {
+      "page": "p-H-1",
+      "node": "HK-1",
+      "nodes": {
+        "light": "HK-1",
+        "dark": "I0-1"
+      },
+      "source": "packages/ui/src/components/bubble.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "HK-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/bubble.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "blocker",
+          "findings": [
+            {
+              "severity": "blocker",
+              "location": "light and dark specimens",
+              "problem": "Both themes show a row of Default, Outline, and Secondary button chips (h-8, rounded-lg). Bubble content is a message balloon: w-fit, max-w 80%, rounded-xl, px-3 py-2, text-sm leading-relaxed. Variants are default (primary), secondary, muted, tinted, outline, ghost, and destructive, with align start or end and an optional reactions pill (rounded-full, bg-muted, ring-3 ring-card). The chips use the right color roles for three names and the wrong geometry for the component.",
+              "fix": "Replace the chips with stacked balloons for all seven variants, one of them end-aligned, plus a reactions chip. Use rounded-xl and the variant fills, not button chrome.",
+              "check": null
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus-visible ring on button or link content",
+            "hover",
+            "reactions overlap"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-blockers-a",
+          "ok": true,
+          "notes": "Seven source variants as rounded-xl balloons. Default is end-aligned with a reactions pill. Secondary and muted share one token, so those fills match. Tinted uses a foreground mix because primary is achromatic."
+        }
+      ]
+    },
+    "Button": {
+      "page": "p-8-0",
+      "node": "7Y-0",
+      "nodes": {
+        "light": "7Y-0",
+        "dark": "7Z-0"
+      },
+      "source": "packages/ui/src/components/button.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "7Y-0",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/button.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {
+              "light": "paper-ds/history/button/r1/light.png",
+              "dark": "paper-ds/history/button/r1/dark.png"
+            }
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "minor",
+          "findings": [
+            {
+              "severity": "minor",
+              "location": "light and dark variant rows",
+              "problem": "default, outline, secondary, ghost, and destructive match button.tsx on both themes, including the destructive wash (light destructive/10, dark destructive/20) and the xs/sm/default/lg scale. The link variant is not drawn. icon, icon-xs, icon-sm, and icon-lg are not drawn; light substitutes a \"...\" chip and dark omits that chip. No theme mixup and no contrast failure on the drawn set.",
+              "fix": "Add a link button and the four icon sizes with a real glyph on both themes. Remove the ellipsis chip.",
+              "check": null
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus-visible ring",
+            "hover",
+            "active translate",
+            "disabled opacity",
+            "aria-invalid",
+            "asChild"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-minors",
+          "ok": true,
+          "notes": ""
+        }
+      ],
+      "paperImport": "redrawn-source-faithful"
+    },
+    "ButtonGroup": {
+      "page": "p-I-1",
+      "node": "IG-1",
+      "nodes": {
+        "light": "IG-1",
+        "dark": "IW-1"
+      },
+      "source": "packages/ui/src/components/button-group.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "IG-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/button-group.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "major",
+          "findings": [
+            {
+              "severity": "major",
+              "location": "light and dark specimens",
+              "problem": "Both themes draw a muted rounded track with a raised One segment and muted Two and Three labels. Source joins children flush: horizontal clears inner corner radii and the shared border, vertical does the same on the cross axis. ButtonGroupText (border, bg-muted, rounded-lg, text-sm font-medium) and ButtonGroupSeparator (bg-input) are absent. Themes themselves are consistent.",
+              "fix": "Draw flush outline buttons in a horizontal group and a vertical group, plus a text addon and a separator. Remove the track and the separated selected pill.",
+              "check": null
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus-visible stacking",
+            "hover",
+            "nested select trigger radius"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-majors-a",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Calendar": {
+      "page": "p-J-1",
+      "node": "JC-1",
+      "nodes": {
+        "light": "JC-1",
+        "dark": "JT-1"
+      },
+      "source": "packages/ui/src/components/calendar.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "JC-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/calendar.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "major",
+          "findings": [
+            {
+              "severity": "major",
+              "location": "month nav, light and dark",
+              "problem": "The two nav glyphs are chevron-down and chevron-up (the second is the first rotated 180°). Source previous and next buttons use ChevronLeft and ChevronRight at the cell size, ghost by default.",
+              "fix": "Use left and right chevrons in the nav slots.",
+              "check": null
+            },
+            {
+              "severity": "major",
+              "location": "selected day, light and dark",
+              "problem": "5 December 2026 is a full circle (radius 999px). A selected single day is a ghost icon button: rounded-lg, bg-primary, text-primary-foreground. Range days use --cell-radius (radius-md), not a circle. The weekday grid is aligned (1 December 2026 is Tuesday) and the dark selected fill correctly uses dark primary.",
+              "fix": "Use rounded-lg for the selected day. Keep the primary fill.",
+              "check": null
+            },
+            {
+              "severity": "minor",
+              "location": "day grid, light and dark",
+              "problem": "Leading and trailing cells are empty. showOutsideDays defaults to true, so those days should render muted. The frame is popover fill plus a foreground/10 outline and no shadow; the Calendar root is bg-background with p-2 and no ring. The outline is not a light glow.",
+              "fix": "Show outside days in muted-foreground. Drop the extra popover ring unless the specimen is explicitly inside popover content.",
+              "check": null
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus ring on the day button",
+            "hover",
+            "range selection",
+            "dropdown caption",
+            "month transition"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-majors-a",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Card": {
+      "page": "p-K-1",
+      "node": "KA-1",
+      "nodes": {
+        "light": "KA-1",
+        "dark": "KM-1"
+      },
+      "source": "packages/ui/src/components/card.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "KA-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/card.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "minor",
+          "findings": [
+            {
+              "severity": "minor",
+              "location": "card shell, light and dark",
+              "problem": "The shell is a 1px border and radius-lg, with a semibold title. Source Card is rounded-xl, bg-card, text-card-foreground, ring-1 ring-foreground/10, and no border. CardTitle is font-medium at text-base. Footer (border-t, bg-muted/50), CardAction, and size sm are absent. Dark fill is the dark card token, lighter than the page, so the themes are not swapped.",
+              "fix": "Use rounded-xl and a foreground/10 ring. Add the footer band and the sm spacing. Set the title to medium.",
+              "check": null
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "image-first radius",
+            "header action alignment"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-minors",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Carousel": {
+      "page": "p-L-1",
+      "node": "KY-1",
+      "nodes": {
+        "light": "KY-1",
+        "dark": "LE-1"
+      },
+      "source": "packages/ui/src/components/carousel.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "KY-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/carousel.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "blocker",
+          "findings": [
+            {
+              "severity": "blocker",
+              "location": "light and dark specimens",
+              "problem": "Both themes show Default, Outline, and Secondary button chips. Those labels are not carousel variants. Source is a relative overflow-hidden region of full-basis slides, with previous and next buttons that are outline, icon-sm, rounded-full, and absolutely centered on the sides, using ChevronLeft and ChevronRight. Horizontal and vertical orientations exist. The chips are the generic import fallback.",
+              "fix": "Draw one slide and the two circular outline chevron buttons. Do not invent Default, Outline, or Secondary.",
+              "check": null
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "hover",
+            "drag and scroll",
+            "disabled chevrons",
+            "vertical orientation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-blockers-a",
+          "ok": true,
+          "notes": "One horizontal slide with outline icon-sm circular previous and next buttons using ChevronLeft and ChevronRight. Vertical orientation stays in source."
+        }
+      ]
+    },
+    "Chart": {
+      "page": "p-M-1",
+      "node": "LU-1",
+      "nodes": {
+        "light": "LU-1",
+        "dark": "M9-1"
+      },
+      "source": "packages/ui/src/components/chart.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "LU-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/chart.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "minor",
+          "findings": [
+            {
+              "severity": "minor",
+              "location": "bar row, light and dark",
+              "problem": "The five bars use chart-1 through chart-5. In globals.css that ramp is achromatic and identical in light and dark, so the grays match source and are not a token mixup. chart.tsx does not paint bars; its chrome is an aspect-video container, muted axis ticks, and a tooltip (rounded-lg, border-border/50, bg-background, text-xs, shadow-xl). None of that chrome is drawn. Light chart-1 on white is faint because the token is oklch(0.87 0 0).",
+              "fix": "Keep the ramp. Add muted axis labels and one tooltip sample with border and shadow-xl.",
+              "check": null
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "tooltip hover",
+            "legend",
+            "animation",
+            "recharts cursor"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-minors",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Checkbox": {
+      "page": "p-N-1",
+      "node": "MO-1",
+      "nodes": {
+        "light": "MO-1",
+        "dark": "N0-1"
+      },
+      "source": "packages/ui/src/components/checkbox.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "MO-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/checkbox.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "major",
+          "findings": [
+            {
+              "severity": "major",
+              "location": "checked control, light and dark",
+              "problem": "Both themes show a 16px rounded square filled with primary and labeled Enabled, with no check mark. Source checked state is border-primary, bg-primary, text-primary-foreground, and a CheckIcon at 14px. Unchecked is border-input only (dark adds bg-input/30). The 4px radius and the primary fill match; the indicator does not. Dark primary is light, so the empty light square reads as an unmarked box.",
+              "fix": "Draw the check icon in the checked box and add an unchecked box with a border and no fill.",
+              "check": null
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus-visible ring",
+            "disabled opacity",
+            "aria-invalid",
+            "press transition"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-majors-a",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "CodeBlock": {
+      "page": "p-O-1",
+      "node": "NC-1",
+      "nodes": {
+        "light": "NC-1",
+        "dark": "NS-1"
+      },
+      "source": "packages/ui/src/components/code-block.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "NC-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/code-block.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "blocker",
+          "findings": [
+            {
+              "severity": "blocker",
+              "location": "light+dark",
+              "problem": "Both artboards are the generic Default / Outline / Secondary button row. Source is a code surface: variants default and destructive, sizes default and sm, mono content, and slots for header, title, copy, footer, and line states added / removed / highlighted. Those button labels are not CodeBlock variants. Theme tokens match the artboard (dark uses --color-dark-*), so this is the wrong shape, not a theme mixup. No clipping.",
+              "fix": "",
+              "check": "stub"
+            }
+          ],
+          "untested": [
+            "focus ring on the pre",
+            "copy button hover and copied state",
+            "line-number layout",
+            "horizontal scroll"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-blockers-a",
+          "ok": true,
+          "notes": "Default block has a header, title, copy icon, numbered lines (plain, highlighted, added, removed), and a footer. Destructive is size sm. No shadow."
+        }
+      ]
+    },
+    "Collapsible": {
+      "page": "p-P-1",
+      "node": "O8-1",
+      "nodes": {
+        "light": "O8-1",
+        "dark": "ON-1"
+      },
+      "source": "packages/ui/src/components/collapsible.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "O8-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/collapsible.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "minor",
+          "findings": [
+            {
+              "severity": "minor",
+              "location": "light+dark",
+              "problem": "Open trigger plus expanded panel is the right slot structure, and light/dark borders use the matching theme token. Source ships no classes. The specimen invents a bordered radius-lg shell and uses the letter \"v\" (muted-foreground) as the disclosure mark. Collapsed state is not shown.",
+              "fix": "",
+              "check": "wrong-shape"
+            }
+          ],
+          "untested": [
+            "collapsed state",
+            "keyboard toggle",
+            "height animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-minors",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Combobox": {
+      "page": "p-Q-1",
+      "node": "P2-1",
+      "nodes": {
+        "light": "P2-1",
+        "dark": "PJ-1"
+      },
+      "source": "packages/ui/src/components/combobox.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "P2-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/combobox.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "minor",
+          "findings": [
+            {
+              "severity": "minor",
+              "location": "light+dark",
+              "problem": "Open list is faithful: value plus chevron trigger, popover list, check on the selected row, highlighted row uses accent (matches data-highlighted:bg-accent). Menu shadow is black 10% shadow-md (#0000001A), not a light glow, with a foreground/10 ring. The in-popup search is a solid muted pill. Source nests an InputGroup at h-8 with border-input/30, bg-input/30, and no shadow. Chips, clear, and empty are not drawn.",
+              "fix": "",
+              "check": "variants"
+            }
+          ],
+          "untested": [
+            "keyboard highlight",
+            "empty state",
+            "chips input",
+            "clear button",
+            "typeahead"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-minors",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Command": {
+      "page": "p-R-1",
+      "node": "Q0-1",
+      "nodes": {
+        "light": "Q0-1",
+        "dark": "QH-1"
+      },
+      "source": "packages/ui/src/components/command.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "Q0-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/command.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "major",
+          "findings": [
+            {
+              "severity": "major",
+              "location": "light+dark",
+              "problem": "Search is a full-bleed row with a bottom border. Source CommandInput is an inset InputGroup: h-8, rounded-lg, border-input/30, bg-input/30, shadow-none, search icon at 50% opacity, inside p-1. The shell is rounded-lg plus a black shadow-md and a foreground/10 ring. Source Command is rounded-xl, bg-popover, p-1, with no shadow and no ring (the ring belongs to Dialog when CommandDialog is used). Groups, shortcuts, and a selected row are present. The selected row uses accent; source uses muted. In the current tokens accent and muted are the same color in both themes, so that swap is not visible. Shadow is black 10%, not a light glow. No clipping.",
+              "fix": "",
+              "check": "wrong-shape"
+            }
+          ],
+          "untested": [
+            "dialog wrapper",
+            "empty state",
+            "keyboard selection",
+            "checked item icon"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-majors-a",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "ContextMenu": {
+      "page": "p-S-1",
+      "node": "QY-1",
+      "nodes": {
+        "light": "QY-1",
+        "dark": "RF-1"
+      },
+      "source": "packages/ui/src/components/context-menu.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-open-state",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "QY-1",
+          "status": "baseline",
+          "summary": "Open-state specimen redrawn to match component structure (not generic Cancel/Confirm stub)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/context-menu.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "ok",
+          "findings": [],
+          "untested": [
+            "keyboard",
+            "checkbox and radio indicators",
+            "submenu flyout",
+            "focus vs hover"
+          ]
+        }
+      ]
+    },
+    "Dialog": {
+      "page": "p-T-1",
+      "node": "RW-1",
+      "nodes": {
+        "light": "RW-1",
+        "dark": "SD-1"
+      },
+      "source": "packages/ui/src/components/dialog.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "RW-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/dialog.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "major",
+          "findings": [
+            {
+              "severity": "major",
+              "location": "light+dark",
+              "problem": "Footer is a right-aligned button row in the same padding as the body, with no background. Source DialogFooter is -mx-4 -mb-4, border-t, bg-muted/50, rounded-b-xl, p-4, and sm:flex-row sm:justify-end. The muted band and top rule are missing on both themes.",
+              "fix": "",
+              "check": "wrong-shape"
+            },
+            {
+              "severity": "minor",
+              "location": "light+dark",
+              "problem": "Title is semibold; source is font-medium. Close control is 28px, which matches icon-sm, and there is no box-shadow (source is ring only, so no dark glow). The bg-black/10 overlay is not shown. Dark Cancel is a border-only button; source outline in dark is border-input and bg-input/30.",
+              "fix": "",
+              "check": "variants"
+            }
+          ],
+          "untested": [
+            "overlay scrim",
+            "focus trap",
+            "close button hover",
+            "sm stacked footer"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-majors-a",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Direction": {
+      "page": "p-U-1",
+      "node": "SU-1",
+      "nodes": {
+        "light": "SU-1",
+        "dark": "TA-1"
+      },
+      "source": "packages/ui/src/components/direction.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "SU-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/direction.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "blocker",
+          "findings": [
+            {
+              "severity": "blocker",
+              "location": "light+dark",
+              "problem": "Both artboards repeat the Default / Outline / Secondary button row. Source is DirectionProvider and useDirection only: it sets dir and has no button variants and no chrome. A specimen has to show ltr versus rtl. Theme fills are on the correct tokens; the shape is the wrong component. No clipping.",
+              "fix": "",
+              "check": "stub"
+            }
+          ],
+          "untested": [
+            "rtl layout",
+            "nested provider"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-blockers-a",
+          "ok": true,
+          "notes": "LTR sentence on the start edge and RTL Arabic plus a right-aligned Latin sentence. No buttons. DirectionProvider has no chrome."
+        }
+      ]
+    },
+    "Drawer": {
+      "page": "p-V-1",
+      "node": "TQ-1",
+      "nodes": {
+        "light": "TQ-1",
+        "dark": "U7-1"
+      },
+      "source": "packages/ui/src/components/drawer.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "TQ-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/drawer.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "major",
+          "findings": [
+            {
+              "severity": "major",
+              "location": "light+dark",
+              "problem": "Cancel and Save sit in a horizontal end-aligned row. Source DrawerFooter is flex-col gap-2 (stacked, full width). The drag handle is 40×4; source is h-1 and w-[100px] (100×4) with bg-muted. The area above the sheet is a solid muted fill. Source overlay is bg-black/10. On dark, muted (L 0.269) is lighter than popover (L 0.205), so the scrim reads as a raised slab and the sheet sits darker under it.",
+              "fix": "",
+              "check": "wrong-shape"
+            },
+            {
+              "severity": "minor",
+              "location": "light+dark",
+              "problem": "The panel has an extra upward black shadow that source does not set: light #00000026 0 -8px 24px, dark #00000040 0 -8px 24px. It is not a light glow. Source bottom sheet is border-t and rounded-t-xl, not a full foreground/10 outline.",
+              "fix": "",
+              "check": "shadow"
+            }
+          ],
+          "untested": [
+            "drag",
+            "left/right/top directions",
+            "overlay blur",
+            "md header alignment"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-majors-b",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "DropdownMenu": {
+      "page": "p-W-1",
+      "node": "UO-1",
+      "nodes": {
+        "light": "UO-1",
+        "dark": "V5-1"
+      },
+      "source": "packages/ui/src/components/dropdown-menu.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "UO-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/dropdown-menu.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "minor",
+          "findings": [
+            {
+              "severity": "minor",
+              "location": "light+dark",
+              "problem": "Open menu matches source chrome: popover fill, 4px padding, radius-lg, item rows, muted xs shortcuts, accent row on Settings, destructive Log out, and submenu chevrons. Checkbox item, radio item, and label row are not drawn. Separators are inset (width 100% inside the padding) instead of the source full-bleed -mx-1. Menu content is 220px wide while the trigger hugs its label; source width follows the trigger (min-w-32).",
+              "fix": "",
+              "check": "variants"
+            },
+            {
+              "severity": "ok",
+              "location": "dark",
+              "problem": "Menu shadow is #0000001A 0 4px 6px -1px and 0 2px 4px -2px (shadow-md, black at 10%), with a 1px ring at foreground/10. No light glow on the dark artboard.",
+              "fix": "",
+              "check": "shadow"
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus-visible",
+            "disabled opacity",
+            "submenu flyout",
+            "screen reader"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-minors",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Empty": {
+      "page": "p-X-1",
+      "node": "VM-1",
+      "nodes": {
+        "light": "VM-1",
+        "dark": "VY-1"
+      },
+      "source": "packages/ui/src/components/empty.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "VM-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/empty.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "major",
+          "findings": [
+            {
+              "severity": "major",
+              "location": "light+dark",
+              "problem": "Both artboards use the shared solid card stub: bg-card, 1px solid border, radius-lg, left-aligned title \"Empty\" and the sentence \"Compact baseline specimen from code import.\" Source Empty is a centered column with border-dashed, rounded-xl, p-6, text-center, and gap-4. Icon media (size-8, rounded-lg, bg-muted), text-sm medium title, and muted description are absent. Theme colors are applied consistently; the shape is still a card, not an empty state.",
+              "fix": "",
+              "check": "wrong-shape"
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "long centered copy",
+            "screen reader"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-majors-b",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Field": {
+      "page": "p-Y-1",
+      "node": "WA-1",
+      "nodes": {
+        "light": "WA-1",
+        "dark": "WN-1"
+      },
+      "source": "packages/ui/src/components/field.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "WA-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/field.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "major",
+          "findings": [
+            {
+              "severity": "major",
+              "location": "light+dark",
+              "problem": "Specimen is the shared email input (label \"Email\", 36px control, placeholder \"you@example.com\"), the same stub as Input. Source Field is a group: legend or label, control, description, destructive error, and an optional separator. Vertical, horizontal, and responsive orientations are not shown. The control is 36px with border --border, not the h-8 border-input control Field composes. Dark fill uses input/30, which matches Input, not a Field-specific surface.",
+              "fix": "",
+              "check": "stub"
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "invalid error text",
+            "disabled opacity",
+            "screen reader"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-majors-b",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "HoverCard": {
+      "page": "p-Z-1",
+      "node": "X0-1",
+      "nodes": {
+        "light": "X0-1",
+        "dark": "XC-1"
+      },
+      "source": "packages/ui/src/components/hover-card.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "X0-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/hover-card.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "minor",
+          "findings": [
+            {
+              "severity": "minor",
+              "location": "light+dark",
+              "problem": "Open surface matches popover fill, radius-lg, text content, shadow-md, and a 1px foreground/10 ring. Content frame is 280px with 16px padding. Source HoverCardContent is w-64 (256px) and p-2.5 (10px).",
+              "fix": "",
+              "check": "wrong-shape"
+            },
+            {
+              "severity": "ok",
+              "location": "dark",
+              "problem": "Shadow is #0000001A 0 4px 6px -1px and 0 2px 4px -2px. No light glow on the dark artboard. Popover is the dark popover token, not the light surface.",
+              "fix": "",
+              "check": "shadow"
+            }
+          ],
+          "untested": [
+            "hover open/close",
+            "keyboard",
+            "focus",
+            "screen reader"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-minors",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Input": {
+      "page": "p-10-1",
+      "node": "XO-1",
+      "nodes": {
+        "light": "XO-1",
+        "dark": "Y1-1"
+      },
+      "source": "packages/ui/src/components/input.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "XO-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/input.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "minor",
+          "findings": [
+            {
+              "severity": "minor",
+              "location": "light+dark",
+              "problem": "Single rounded field with muted placeholder text is the right control. Measured frame is 36px tall, 12px inline padding, border --border. Source Input is h-8 (32px), px-2.5 (10px), border-input. Light --border and --input are the same value, so the light stroke matches. Dark --border is white at 10% and --input is white at 15%, so the dark stroke is weaker than source. Dark fill input/30 matches dark:bg-input/30. Disabled, file, and aria-invalid (destructive border and ring) are not drawn.",
+              "fix": "",
+              "check": "wrong-shape"
+            }
+          ],
+          "untested": [
+            "focus-visible ring",
+            "disabled",
+            "aria-invalid",
+            "keyboard",
+            "screen reader"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-minors",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "InputGroup": {
+      "page": "p-11-1",
+      "node": "YE-1",
+      "nodes": {
+        "light": "YE-1",
+        "dark": "YU-1"
+      },
+      "source": "packages/ui/src/components/input-group.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "YE-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/input-group.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "blocker",
+          "findings": [
+            {
+              "severity": "blocker",
+              "location": "light+dark",
+              "problem": "Both artboards show three buttons labeled Default, Outline, and Secondary. Source InputGroup is an h-8 rounded-lg flex row with border-input, dark:bg-input/30, an inner borderless input, and addons (inline-start, inline-end, block-start, block-end). No group, addon, or input is drawn. Dark button colors follow the dark button tokens, so this is a wrong component rather than a theme mixup.",
+              "fix": "",
+              "check": "stub"
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus-within ring",
+            "disabled",
+            "aria-invalid",
+            "screen reader"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-blockers-b",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "InputOtp": {
+      "page": "p-12-1",
+      "node": "ZA-1",
+      "nodes": {
+        "light": "ZA-1",
+        "dark": "ZQ-1"
+      },
+      "source": "packages/ui/src/components/input-otp.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "ZA-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/input-otp.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "blocker",
+          "findings": [
+            {
+              "severity": "blocker",
+              "location": "light+dark",
+              "problem": "Both artboards show the same Default / Outline / Secondary button row as InputGroup. Source InputOTP is a row of size-8 slots that share border-input (border-y border-r, first cell rounded-l plus border-l, last cell rounded-r), dark:bg-input/30, an optional minus separator, and an active slot ring. No slots or separator are drawn.",
+              "fix": "",
+              "check": "stub"
+            }
+          ],
+          "untested": [
+            "keyboard entry",
+            "active slot ring",
+            "aria-invalid",
+            "disabled",
+            "caret",
+            "screen reader"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-blockers-b",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "InviteCard": {
+      "page": "p-2A-1",
+      "node": "6HS-1",
+      "nodes": {
+        "light": "6HS-1",
+        "dark": "6HT-1",
+        "stockLight": "6HR-1"
+      },
+      "source": "packages/ui/src/components/invite-card.tsx",
+      "currentRevision": 1,
+      "implementedRevision": 1,
+      "needsReview": false,
+      "paperImport": "custom-composition",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "6HS-1",
+          "status": "implemented",
+          "summary": "Custom InviteCard from Card/Avatar/Badge/Button. Stock specimen kept at 6HR-1; custom adds 4px primary accent rail and muted CardFooter action band.",
+          "source": {
+            "kind": "paper",
+            "path": "paper InviteCard page",
+            "version": "r1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": {
+            "at": "2026-12-06T11:02:00.000Z",
+            "note": "User requested Paper→repo roundtrip test; custom revision authorized for implementation."
+          },
+          "implementation": {
+            "at": "2026-12-12T04:38:00.000Z",
+            "path": "packages/ui/src/components/invite-card.tsx",
+            "demo": "apps/web/app/invite-card/page.tsx",
+            "record": "paper-ds/implementations/invite-card-r1.json",
+            "checks": [
+              "pnpm typecheck (packages/ui)",
+              "pnpm typecheck (apps/web)",
+              "spacing map",
+              "paper computed styles"
+            ],
+            "method": "get_jsx + get_computed_styles; in-flow accent rail; Card py/gap remapped to Header pt-4 + Content pt-3 pb-4",
+            "divergences": [
+              "Avatar rounded-lg override; default Avatar is rounded-full",
+              "Stock artboard 6HR-1 kept for comparison only"
+            ]
+          }
+        }
+      ],
+      "reviews": []
+    },
+    "Item": {
+      "page": "p-13-1",
+      "node": "106-1",
+      "nodes": {
+        "light": "106-1",
+        "dark": "10I-1"
+      },
+      "source": "packages/ui/src/components/item.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "106-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/item.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "major",
+          "findings": [
+            {
+              "severity": "major",
+              "location": "light+dark",
+              "problem": "Both artboards use the shared solid card stub: bg-card, 1px solid border, radius-lg, left-aligned title \"Item\" and import sentence. Source Item is a horizontal wrap row (media, title, description, actions) at text-sm. Variants are default (border-transparent), outline (border-border), and muted (bg-muted/50); sizes are default, sm, and xs. None of those rows are drawn. Dark uses the dark card token on the dark background, so theme assignment is consistent and the structure is still wrong.",
+              "fix": "",
+              "check": "wrong-shape"
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus-visible ring",
+            "hover on link items",
+            "screen reader"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-majors-b",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Kbd": {
+      "page": "p-14-1",
+      "node": "10U-1",
+      "nodes": {
+        "light": "10U-1",
+        "dark": "118-1"
+      },
+      "source": "packages/ui/src/components/kbd.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "10U-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/kbd.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "major",
+          "findings": [
+            {
+              "severity": "major",
+              "location": "light+dark",
+              "problem": "",
+              "fix": "",
+              "check": "shape"
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-majors-b",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Label": {
+      "page": "p-15-1",
+      "node": "11M-1",
+      "nodes": {
+        "light": "11M-1",
+        "dark": "11Z-1"
+      },
+      "source": "packages/ui/src/components/label.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "11M-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/label.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "major",
+          "findings": [
+            {
+              "severity": "major",
+              "location": "light+dark",
+              "problem": "",
+              "fix": "",
+              "check": "shape"
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-majors-b",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Marker": {
+      "page": "p-16-1",
+      "node": "12C-1",
+      "nodes": {
+        "light": "12C-1",
+        "dark": "12Q-1"
+      },
+      "source": "packages/ui/src/components/marker.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "12C-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/marker.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "major",
+          "findings": [
+            {
+              "severity": "major",
+              "location": "light+dark",
+              "problem": "",
+              "fix": "",
+              "check": "shape"
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-majors-b",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Menubar": {
+      "page": "p-17-1",
+      "node": "134-1",
+      "nodes": {
+        "light": "134-1",
+        "dark": "13K-1"
+      },
+      "source": "packages/ui/src/components/menubar.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "134-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/menubar.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "minor",
+          "findings": [
+            {
+              "severity": "minor",
+              "location": "light+dark",
+              "problem": "",
+              "fix": "",
+              "check": "variants"
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-minors",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Message": {
+      "page": "p-18-1",
+      "node": "140-1",
+      "nodes": {
+        "light": "140-1",
+        "dark": "14G-1"
+      },
+      "source": "packages/ui/src/components/message.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "140-1",
+          "status": "baseline",
+          "summary": "MessageDefault + Avatar composition with Bubble (user primary end, assistant muted start)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/message.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "blocker",
+          "findings": [
+            {
+              "severity": "blocker",
+              "location": "light+dark",
+              "problem": "",
+              "fix": "",
+              "check": "stub"
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-blockers-b",
+          "ok": true,
+          "notes": ""
+        },
+        {
+          "at": "2026-12-05T10:35:00.000Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "message-chat",
+          "ok": true,
+          "notes": "Matched @shadcn message-example MessageDefault + Avatar. Review: paper-ds/reviews/redraw-message-chat.json"
+        }
+      ]
+    },
+    "MessageScroller": {
+      "page": "p-19-1",
+      "node": "14W-1",
+      "nodes": {
+        "light": "14W-1",
+        "dark": "15C-1"
+      },
+      "source": "packages/ui/src/components/message-scroller.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "14W-1",
+          "status": "baseline",
+          "summary": "Card chat shell: Message+Bubble transcript, jump button, InputGroup composer",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/message-scroller.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "blocker",
+          "findings": [
+            {
+              "severity": "blocker",
+              "location": "light+dark",
+              "problem": "",
+              "fix": "",
+              "check": "stub"
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-blockers-b",
+          "ok": true,
+          "notes": ""
+        },
+        {
+          "at": "2026-12-05T10:35:00.000Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "message-chat",
+          "ok": true,
+          "notes": "Matched @shadcn message-scroller-example MessageScrollerDemo. Review: paper-ds/reviews/redraw-message-chat.json"
+        }
+      ]
+    },
+    "NativeSelect": {
+      "page": "p-1A-1",
+      "node": "15S-1",
+      "nodes": {
+        "light": "15S-1",
+        "dark": "165-1"
+      },
+      "source": "packages/ui/src/components/native-select.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "15S-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/native-select.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "major",
+          "findings": [
+            {
+              "severity": "major",
+              "location": "light+dark",
+              "problem": "",
+              "fix": "",
+              "check": "shape"
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-majors-b",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "NavigationMenu": {
+      "page": "p-1B-1",
+      "node": "16I-1",
+      "nodes": {
+        "light": "16I-1",
+        "dark": "16Y-1"
+      },
+      "source": "packages/ui/src/components/navigation-menu.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "16I-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/navigation-menu.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "major",
+          "findings": [
+            {
+              "severity": "major",
+              "location": "light+dark",
+              "problem": "",
+              "fix": "",
+              "check": "shape"
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-majors-c",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Pagination": {
+      "page": "p-1C-1",
+      "node": "17E-1",
+      "nodes": {
+        "light": "17E-1",
+        "dark": "17U-1"
+      },
+      "source": "packages/ui/src/components/pagination.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "17E-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/pagination.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "major",
+          "findings": [
+            {
+              "severity": "major",
+              "location": "light+dark",
+              "problem": "",
+              "fix": "",
+              "check": "shape"
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-majors-c",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Popover": {
+      "page": "p-1D-1",
+      "node": "18A-1",
+      "nodes": {
+        "light": "18A-1",
+        "dark": "18R-1"
+      },
+      "source": "packages/ui/src/components/popover.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "18A-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/popover.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "minor",
+          "findings": [
+            {
+              "severity": "minor",
+              "location": "light+dark",
+              "problem": "",
+              "fix": "",
+              "check": "variants"
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-minors",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Progress": {
+      "page": "p-1E-1",
+      "node": "198-1",
+      "nodes": {
+        "light": "198-1",
+        "dark": "19L-1"
+      },
+      "source": "packages/ui/src/components/progress.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "198-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/progress.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "major",
+          "findings": [
+            {
+              "severity": "major",
+              "location": "light+dark",
+              "problem": "",
+              "fix": "",
+              "check": "shape"
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-majors-c",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Questionnaire": {
+      "page": "p-1F-1",
+      "node": "19Y-1",
+      "nodes": {
+        "light": "19Y-1",
+        "dark": "1AE-1"
+      },
+      "source": "packages/ui/src/components/questionnaire.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "19Y-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/questionnaire.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "blocker",
+          "findings": [
+            {
+              "severity": "blocker",
+              "location": "light+dark",
+              "problem": "",
+              "fix": "",
+              "check": "stub"
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-blockers-b",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "RadioGroup": {
+      "page": "p-1G-1",
+      "node": "1AU-1",
+      "nodes": {
+        "light": "1AU-1",
+        "dark": "1B6-1"
+      },
+      "source": "packages/ui/src/components/radio-group.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "1AU-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/radio-group.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "blocker",
+          "findings": [
+            {
+              "severity": "blocker",
+              "location": "light+dark",
+              "problem": "",
+              "fix": "",
+              "check": "shape"
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-blockers-b",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Resizable": {
+      "page": "p-1H-1",
+      "node": "1BI-1",
+      "nodes": {
+        "light": "1BI-1",
+        "dark": "1BY-1"
+      },
+      "source": "packages/ui/src/components/resizable.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "1BI-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/resizable.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "blocker",
+          "findings": [
+            {
+              "severity": "blocker",
+              "location": "light+dark",
+              "problem": "",
+              "fix": "",
+              "check": "stub"
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-blockers-b",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "ScrollArea": {
+      "page": "p-1I-1",
+      "node": "1CE-1",
+      "nodes": {
+        "light": "1CE-1",
+        "dark": "1CU-1"
+      },
+      "source": "packages/ui/src/components/scroll-area.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "1CE-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/scroll-area.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "blocker",
+          "findings": [
+            {
+              "severity": "blocker",
+              "location": "light+dark",
+              "problem": "",
+              "fix": "",
+              "check": "stub"
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-blockers-c",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Select": {
+      "page": "p-1J-1",
+      "node": "1DA-1",
+      "nodes": {
+        "light": "1DA-1",
+        "dark": "1DR-1"
+      },
+      "source": "packages/ui/src/components/select.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-open-state",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "1DA-1",
+          "status": "baseline",
+          "summary": "Open-state specimen redrawn to match component structure (not generic Cancel/Confirm stub)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/select.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "ok",
+          "findings": [],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        }
+      ]
+    },
+    "Separator": {
+      "page": "p-1K-1",
+      "node": "1E8-1",
+      "nodes": {
+        "light": "1E8-1",
+        "dark": "1EL-1"
+      },
+      "source": "packages/ui/src/components/separator.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "1E8-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/separator.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "minor",
+          "findings": [
+            {
+              "severity": "minor",
+              "location": "specimen",
+              "problem": "Source paints bg-border at h-px for horizontal and w-px self-stretch for vertical. Both artboards show only the horizontal rule (light 1EE-1 uses --color-border, dark 1ER-1 uses --color-dark-border) between Above and Below. Hairline contrast follows the border token; no theme mixup and no clipping.",
+              "fix": "",
+              "check": null
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-minors",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Sheet": {
+      "page": "p-1L-1",
+      "node": "1EY-1",
+      "nodes": {
+        "light": "1EY-1",
+        "dark": "1FF-1"
+      },
+      "source": "packages/ui/src/components/sheet.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "1EY-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/sheet.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "minor",
+          "findings": [
+            {
+              "severity": "minor",
+              "location": "specimen",
+              "problem": "Source overlay is bg-black/10 over the page, and the panel is bg-popover (dark L 0.205) so it sits lighter than the page (dark background L 0.145). The specimen page well is muted (dark L 0.269), so the dark panel is the darker of the two surfaces and reads recessed. Light is closer: white popover on muted.",
+              "fix": "",
+              "check": null
+            },
+            {
+              "severity": "minor",
+              "location": "specimen",
+              "problem": "Source panel is shadow-lg plus border-l, title font-medium, and a ghost icon-sm close button absolute at top-3 right-3. Drawn panel is 240px (source is w-3/4, sm:max-w-sm) with a left black drop shadow (#00000026 light, #00000040 dark), a semibold title, and a bare 16px X in the header row. Only side=right is shown. No text clipping.",
+              "fix": "",
+              "check": null
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-minors",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Sidebar": {
+      "page": "p-1M-1",
+      "node": "1FW-1",
+      "nodes": {
+        "light": "1FW-1",
+        "dark": "1GD-1"
+      },
+      "source": "packages/ui/src/components/sidebar.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "1FW-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/sidebar.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "minor",
+          "findings": [
+            {
+              "severity": "minor",
+              "location": "specimen",
+              "problem": "Menu buttons are text-sidebar-foreground, with data-active:bg-sidebar-accent, data-active:font-medium, and data-active:text-sidebar-accent-foreground. Dashboard uses the accent fill, which matches, but it is not medium weight. Projects and Settings are muted-foreground, so in dark they sit at L 0.708 instead of sidebar-foreground L 0.985 and look disabled. They remain readable.",
+              "fix": "",
+              "check": null
+            },
+            {
+              "severity": "minor",
+              "location": "specimen",
+              "problem": "Drawn column is 220px. Source width is 16rem (mobile 18rem, icon 3rem). Icons, group labels, trigger, rail, and floating/inset chrome (floating uses shadow-sm and a sidebar-border ring) are not on the artboard. Default open state is the one that is drawn.",
+              "fix": "",
+              "check": null
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-minors",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Skeleton": {
+      "page": "p-1N-1",
+      "node": "1GU-1",
+      "nodes": {
+        "light": "1GU-1",
+        "dark": "1H7-1"
+      },
+      "source": "packages/ui/src/components/skeleton.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "1GU-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/skeleton.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "major",
+          "findings": [
+            {
+              "severity": "major",
+              "location": "specimen",
+              "problem": "Each specimen is a 12px muted bar at 70% width plus an 8px full-width pill with a primary fill (same stub as Progress and Spinner). Skeleton has no track, range, or primary fill. The bar also uses radius-sm; source is rounded-md. Muted versus primary tokens do follow the theme. Pulse cannot be judged from a still.",
+              "fix": "",
+              "check": null
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-majors-c",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Slider": {
+      "page": "p-1O-1",
+      "node": "1HK-1",
+      "nodes": {
+        "light": "1HK-1",
+        "dark": "1HW-1"
+      },
+      "source": "packages/ui/src/components/slider.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "1HK-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/slider.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "major",
+          "findings": [
+            {
+              "severity": "major",
+              "location": "specimen",
+              "problem": "Source track is h-1 (4px), rounded-full, bg-muted, with an absolute bg-primary range and a 12px thumb (rounded-full, border-ring, bg-white, including in dark). Both artboards are a 6px pill, range about 40% wide, and no thumb. Vertical orientation is not shown. Range color flips with primary in dark, which matches source; the always-white thumb is simply absent, so that dark detail is not mis-drawn.",
+              "fix": "",
+              "check": null
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-majors-c",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Sonner": {
+      "page": "p-1P-1",
+      "node": "1I8-1",
+      "nodes": {
+        "light": "1I8-1",
+        "dark": "1IO-1"
+      },
+      "source": "packages/ui/src/components/sonner.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "1I8-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/sonner.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "blocker",
+          "findings": [
+            {
+              "severity": "blocker",
+              "location": "specimen",
+              "problem": "sonner.tsx renders Sonner with success, info, warning, error, and loading icons (16px) and toast colors --normal-bg popover, --normal-text popover-foreground, --normal-border border, --border-radius radius. The light and dark specimens are three 32px pills labeled Default, Outline, and Secondary (primary, bordered, and secondary fills). Those labels are not in the source. No toast surface, icon, border, or shadow is drawn, so the dark shadow-glow check does not apply. Theme swap of the chips themselves is consistent, and it is still the wrong component.",
+              "fix": "",
+              "check": null
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-blockers-c",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Spinner": {
+      "page": "p-1Q-1",
+      "node": "1J4-1",
+      "nodes": {
+        "light": "1J4-1",
+        "dark": "1JH-1"
+      },
+      "source": "packages/ui/src/components/spinner.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "1J4-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/spinner.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "blocker",
+          "findings": [
+            {
+              "severity": "blocker",
+              "location": "specimen",
+              "problem": "Spinner is Loader2Icon at size-4 with role=status. Light (1J4-1) and dark (1JH-1) repeat Skeleton: a 12px muted bar and an 8px primary progress fill. No loader icon in either theme. Spin cannot be judged from a still; the missing glyph can.",
+              "fix": "",
+              "check": null
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-blockers-c",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Switch": {
+      "page": "p-1R-1",
+      "node": "1JU-1",
+      "nodes": {
+        "light": "1JU-1",
+        "dark": "1K6-1"
+      },
+      "source": "packages/ui/src/components/switch.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "1JU-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/switch.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "blocker",
+          "findings": [
+            {
+              "severity": "blocker",
+              "location": "specimen",
+              "problem": "Default track is 32×18.4px (sm is 24×14), rounded-full, checked bg-primary, unchecked bg-input (dark unchecked bg-input/80). Thumb is 16px (sm 12px), bg-background, and in dark it is primary-foreground when checked and foreground when unchecked. Drawn control is a 16×16 disc, radius 999px, filled with primary and stroked with border (1JZ-1 light, 1KB-1 dark). There is no track, no thumb, no unchecked state, and no sm size. Checked color happens to be primary; the geometry is a radio dot.",
+              "fix": "",
+              "check": null
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-blockers-c",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Table": {
+      "page": "p-1S-1",
+      "node": "1KI-1",
+      "nodes": {
+        "light": "1KI-1",
+        "dark": "1KY-1"
+      },
+      "source": "packages/ui/src/components/table.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "1KI-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/table.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "major",
+          "findings": [
+            {
+              "severity": "major",
+              "location": "Specimen",
+              "problem": "Drawn as a bordered, radius-lg card. Header is a muted bar with text-xs muted-foreground (padding 8px 12px). Source table has no outer border or radius: header cells are h-10, px-2, text-sm, font-medium, text-foreground, with only a bottom border on the row. Body cells are p-2 and foreground; the Status cell is muted-foreground.",
+              "fix": "Drop the card chrome. Use a foreground header row and foreground body cells. Keep the muted fill for the footer, not the header.",
+              "check": "shape"
+            },
+            {
+              "severity": "minor",
+              "location": "Specimen",
+              "problem": "Footer (border-t, bg-muted/50, font-medium) and caption (mt-4, text-sm, muted-foreground) are not shown.",
+              "fix": "Add one footer row and a caption under the table.",
+              "check": "variants"
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-majors-c",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Tabs": {
+      "page": "p-1T-1",
+      "node": "1LE-1",
+      "nodes": {
+        "light": "1LE-1",
+        "dark": "1LU-1"
+      },
+      "source": "packages/ui/src/components/tabs.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "1LE-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/tabs.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "major",
+          "findings": [
+            {
+              "severity": "major",
+              "location": "Active tab",
+              "problem": "Dark active tab is solid --color-dark-background with no border. Source dark active is bg-input/30 plus border-input (and default-variant shadow-sm). Light active bg-background on a muted track matches the default variant.",
+              "fix": "Paint the dark active trigger with input at 30% and an input border, and add the small default-variant shadow.",
+              "check": "theme"
+            },
+            {
+              "severity": "minor",
+              "location": "Tab list",
+              "problem": "List stretches full width with 4px padding and 6px/12px triggers. Source list is w-fit, h-8, p-[3px]. No tab panel. Line variant and vertical orientation are not drawn.",
+              "fix": "Hug the list to the triggers at h-8. Show a text-sm panel under the list. Line variant can stay noted as undrawn.",
+              "check": "shape"
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-majors-c",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Textarea": {
+      "page": "p-1U-1",
+      "node": "1MA-1",
+      "nodes": {
+        "light": "1MA-1",
+        "dark": "1MN-1"
+      },
+      "source": "packages/ui/src/components/textarea.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "1MA-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/textarea.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "blocker",
+          "findings": [
+            {
+              "severity": "blocker",
+              "location": "Specimen",
+              "problem": "Drawn as a 36px single-line field labeled Email with placeholder you@example.com. Source is a multiline textarea: min-h-16, w-full, rounded-lg, border-input, px-2.5 py-2, text-base, no label. Dark fill input/30 matches; the control shape does not.",
+              "fix": "Replace the field with a multiline box at least 64px tall, drop the Email label, and use border-input.",
+              "check": "shape"
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-blockers-c",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Toggle": {
+      "page": "p-1V-1",
+      "node": "1N0-1",
+      "nodes": {
+        "light": "1N0-1",
+        "dark": "1NC-1"
+      },
+      "source": "packages/ui/src/components/toggle.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "1N0-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/toggle.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "blocker",
+          "findings": [
+            {
+              "severity": "blocker",
+              "location": "Specimen",
+              "problem": "Drawn as a 16×16 primary-filled circle plus the label Enabled. Source is a text button: h-8, min-w-8, rounded-lg, text-sm, font-medium. Default is transparent, outline is border-input, pressed/on is bg-muted. Sizes are sm (h-7), default (h-8), and lg (h-9). Primary fill is the wrong token in both themes.",
+              "fix": "Redraw as rounded-lg toggle buttons in default and outline, with one on-state using muted, at least at the default size.",
+              "check": "shape"
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-blockers-c",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "ToggleGroup": {
+      "page": "p-1W-1",
+      "node": "1NO-1",
+      "nodes": {
+        "light": "1NO-1",
+        "dark": "1O4-1"
+      },
+      "source": "packages/ui/src/components/toggle-group.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "1NO-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/toggle-group.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "major",
+          "findings": [
+            {
+              "severity": "major",
+              "location": "Specimen",
+              "problem": "Same muted segmented track as Tabs: padding 4px, gap spacing-1, selected chip uses background (dark: solid dark-background). Source group has no track fill. Default spacing is 2, items are toggle buttons, and the on state is bg-muted. Outline with spacing 0 (shared borders, square joins) is not shown.",
+              "fix": "Draw separate rounded-lg toggles with a real gap and a muted on-state. Add the outline spacing-0 row if a second state fits.",
+              "check": "shape"
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-majors-c",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    },
+    "Tooltip": {
+      "page": "p-1X-1",
+      "node": "1OK-1",
+      "nodes": {
+        "light": "1OK-1",
+        "dark": "1P1-1"
+      },
+      "source": "packages/ui/src/components/tooltip.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-open-state",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "1OK-1",
+          "status": "baseline",
+          "summary": "Open-state specimen redrawn to match component structure (not generic Cancel/Confirm stub)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/tooltip.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "ok",
+          "findings": [],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        }
+      ]
+    },
+    "Trace": {
+      "page": "p-1Y-1",
+      "node": "1PI-1",
+      "nodes": {
+        "light": "1PI-1",
+        "dark": "1PY-1"
+      },
+      "source": "packages/ui/src/components/trace.tsx",
+      "currentRevision": 1,
+      "implementedRevision": null,
+      "needsReview": false,
+      "paperImport": "redrawn-source-faithful",
+      "revisions": [
+        {
+          "revision": 1,
+          "basedOn": null,
+          "node": "1PI-1",
+          "status": "baseline",
+          "summary": "Source-faithful specimen with Lucide icons from lucide-react (Grok 4.7 redraw)",
+          "source": {
+            "kind": "code",
+            "path": "packages/ui/src/components/trace.tsx",
+            "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+          },
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "artifacts": {
+            "jsx": null,
+            "assets": [],
+            "screenshots": {}
+          },
+          "approval": null,
+          "implementation": null
+        }
+      ],
+      "reviews": [
+        {
+          "at": "2026-12-05T05:57:54.873Z",
+          "revision": 1,
+          "tokenSnapshot": "paper-ds/history/tokens-r1.json",
+          "model": "grok-4.7-high",
+          "checks": [
+            "light-screenshot",
+            "dark-screenshot",
+            "source-shape"
+          ],
+          "verdict": "blocker",
+          "findings": [
+            {
+              "severity": "blocker",
+              "location": "Specimen",
+              "problem": "Generic button row labeled Default, Outline, and Secondary (h-32, primary / border / secondary). Source is a vertical trace: muted text-sm lines with a 16px icon, title, and muted description; status error is destructive, pending is opacity 60, running shimmers the title; a collapsible trigger uses a chevron and the content has a left border.",
+              "fix": "Replace the buttons with a short column of trace lines covering default, error, and an expanded collapsible.",
+              "check": "stub"
+            }
+          ],
+          "untested": [
+            "keyboard",
+            "focus",
+            "animation"
+          ]
+        },
+        {
+          "at": "2026-12-05T09:55:49.488Z",
+          "revision": 1,
+          "model": "grok-4.7-high",
+          "kind": "redraw",
+          "batch": "redraw-blockers-c",
+          "ok": true,
+          "notes": ""
+        }
+      ]
+    }
+  },
+  "subjects": {
+    "login-01": {
+      "kind": "block",
+      "page": "p-20-1",
+      "source": {
+        "kind": "registry",
+        "item": "@shadcn/login-01"
+      },
+      "nodes": {
+        "light": "4DA-1",
+        "dark": "4DZ-1"
+      },
+      "currentRevision": 1,
+      "implementedRevision": 1,
+      "needsReview": false,
+      "implementation": {
+        "at": "2026-12-12T04:45:00.000Z",
+        "path": "apps/web/components/login-form.tsx",
+        "demo": "apps/web/app/login/page.tsx",
+        "record": "paper-ds/implementations/login-01-r1.json",
+        "method": "paper-to-code via Card+Field; spacing owned by Card/FieldGroup"
+      }
+    },
+    "login-03": {
+      "kind": "block",
+      "page": "p-21-1",
+      "source": {
+        "kind": "registry",
+        "item": "@shadcn/login-03"
+      },
+      "nodes": {
+        "light": "4EO-1",
+        "dark": "4EP-1"
+      },
+      "currentRevision": 1,
+      "needsReview": true
+    },
+    "sidebar-07": {
+      "kind": "block",
+      "page": "p-22-1",
+      "source": {
+        "kind": "registry",
+        "item": "@shadcn/sidebar-07"
+      },
+      "nodes": {
+        "light": "4HH-1",
+        "dark": "4HI-1"
+      },
+      "currentRevision": 1,
+      "needsReview": true
+    },
+    "signup-01": {
+      "kind": "block",
+      "page": "p-23-1",
+      "source": {
+        "kind": "registry",
+        "item": "@shadcn/signup-01"
+      },
+      "nodes": {
+        "light": "4QF-1",
+        "dark": "4QG-1"
+      },
+      "currentRevision": 1,
+      "needsReview": true
+    },
+    "signup-03": {
+      "kind": "block",
+      "page": "p-24-1",
+      "source": {
+        "kind": "registry",
+        "item": "@shadcn/signup-03"
+      },
+      "nodes": {
+        "light": "4QH-1",
+        "dark": "4QI-1"
+      },
+      "currentRevision": 1,
+      "needsReview": true
+    },
+    "signup-05": {
+      "kind": "block",
+      "page": "p-25-1",
+      "source": {
+        "kind": "registry",
+        "item": "@shadcn/signup-05"
+      },
+      "nodes": {
+        "light": "4QJ-1",
+        "dark": "4QK-1"
+      },
+      "currentRevision": 1,
+      "needsReview": true
+    },
+    "dashboard-01": {
+      "kind": "block",
+      "page": "p-26-1",
+      "source": {
+        "kind": "registry",
+        "item": "@shadcn/dashboard-01"
+      },
+      "nodes": {
+        "light": "50T-1",
+        "dark": "50U-1"
+      },
+      "currentRevision": 1,
+      "implementedRevision": 1,
+      "needsReview": false,
+      "implementation": {
+        "at": "2026-12-06T10:57:00.000Z",
+        "path": "apps/web/app/dashboard",
+        "components": "apps/web/components/{app-sidebar,chart-area-interactive,data-table,nav-*,section-cards,site-header}.tsx",
+        "checks": [
+          "pnpm typecheck (apps/web)"
+        ],
+        "notes": "Landed via shadcn add @shadcn/dashboard-01 into apps/web; Lucide icons; Toaster in root layout. Paper r1 is a simplified static specimen (bar chart, 5 rows); code uses the full interactive area chart, dnd table, and full data.json."
+      }
+    },
+    "sidebar-01": {
+      "kind": "block",
+      "page": "p-27-1",
+      "source": {
+        "kind": "registry",
+        "item": "@shadcn/sidebar-01"
+      },
+      "nodes": {
+        "light": "4TG-1",
+        "dark": "4TH-1"
+      },
+      "currentRevision": 1,
+      "needsReview": true
+    },
+    "sidebar-02": {
+      "kind": "block",
+      "page": "p-28-1",
+      "source": {
+        "kind": "registry",
+        "item": "@shadcn/sidebar-02"
+      },
+      "nodes": {
+        "light": "4TI-1",
+        "dark": "4TJ-1"
+      },
+      "currentRevision": 1,
+      "needsReview": true
+    },
+    "sidebar-08": {
+      "kind": "block",
+      "page": "p-29-1",
+      "source": {
+        "kind": "registry",
+        "item": "@shadcn/sidebar-08"
+      },
+      "nodes": {
+        "light": "4TK-1",
+        "dark": "4TL-1"
+      },
+      "currentRevision": 1,
+      "needsReview": true
+    }
+  },
+  "divergences": [
+    "Spacing and type-scale tokens are not declared in globals.css; Paper uses Tailwind v4 default steps that the components already consume via utility classes.",
+    "Logo omitted: no project logo asset; logo foundation and template logo slot skipped.",
+    "Paper OKLCH values may round relative to source; keep originals in globals.css as source of truth.",
+    "Sheet Block and Sheet Page templates not built yet; Sheet Component and Sheet Review are available.",
+    "Alert Paper baseline uses flex instead of CSS grid from source.",
+    "Button link / icon-xs / icon-sm / icon-lg and Badge ghost / link exist in code but are noted, not drawn on the baseline panels.",
+    "Hover, focus-visible, disabled, and asChild behaviors are not proven by static Paper screenshots.",
+    "Combobox uses @base-ui/react (upstream radix-nova); all other primitives use radix-ui.",
+    "Most Paper baselines are compact specimens, not full variant matrices. Button/Alert/Badge keep the richer earlier baselines.",
+    "Interactive overlays (open state, focus, disabled) are not proven by static Paper screenshots.",
+    "Paper specimens are static open-state approximations; focus rings, keyboard behavior, and animations stay in code.",
+    "Lucide icons used by packages/ui are imported on Paper page Icons (p-1Z-1); SVGs in paper-ds/icons/ from lucide-react.",
+    "Grok 4.7 redraw (2026-12-05T09:55:49.488Z): 59/59 specimens updated with Lucide icons — see paper-ds/reviews/redraw-summary.json",
+    "Static Paper still cannot prove keyboard, focus, drag, scroll, or animation."
+  ]
+}

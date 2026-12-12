@@ -1,0 +1,145 @@
+{
+  "batch": 5,
+  "reviewedAt": "2026-12-05T17:02:00+11:00",
+  "fileId": "01M928JBPQQ80D10PRN3PRFE4C",
+  "counts": {
+    "blocker": 4,
+    "major": 2,
+    "minor": 1,
+    "ok": 1
+  },
+  "limitations": [
+    "Static screenshots cannot prove accessibility, keyboard operation, focus, hover, disabled, or open/close animation."
+  ],
+  "components": [
+    {
+      "name": "Pagination",
+      "page": "p-1C-1",
+      "light": "17E-1",
+      "dark": "17U-1",
+      "source": "packages/ui/src/components/pagination.tsx",
+      "paperImport": "baseline",
+      "severity": "major",
+      "findings": [
+        {
+          "severity": "major",
+          "check": "shape",
+          "themes": ["light", "dark"],
+          "summary": "Both themes draw a muted rounded-lg track (padding 4px, gap spacing-1) with “One” on the page background and “Two” / “Three” in muted-foreground. Source PaginationContent is a plain flex row, gap-0.5, with no track fill. Links are Button size icon: active is outline (border, bg-background), inactive is ghost. Previous and Next are size default with ChevronLeft or ChevronRight and a label; PaginationEllipsis is a MoreHorizontal icon in a size-8 slot. None of the chevrons, ellipsis, borders, or icon-sized links are drawn. Dark uses dark-muted and dark-background, so the themes are not swapped. This is the shared tabs/pagination stub and reads as a segmented control."
+        }
+      ]
+    },
+    {
+      "name": "Popover",
+      "page": "p-1D-1",
+      "light": "18A-1",
+      "dark": "18R-1",
+      "source": "packages/ui/src/components/popover.tsx",
+      "paperImport": "redrawn-open-state",
+      "severity": "minor",
+      "findings": [
+        {
+          "severity": "minor",
+          "check": "variants",
+          "themes": ["light", "dark"],
+          "summary": "Open content is a popover surface with title “Dimensions”, a muted description, and Width / Height fields on both themes. Box-shadow is #0000001A 0px 4px 6px -1px and 0px 2px 4px -2px with a foreground/10 outline, including on dark, so it is black shadow-md and not a light glow. Shell metrics disagree with source: drawn width 260px, padding 16px, section gap 12px, header gap 4px; source is w-72 (288px), p-2.5 (10px), gap-2.5 (10px), and header gap-0.5 (2px). The trigger adds a chevron the Popover API does not include. Header, title, and description roles are present. Static art cannot prove side offset, focus, or animation."
+        }
+      ]
+    },
+    {
+      "name": "Progress",
+      "page": "p-1E-1",
+      "light": "198-1",
+      "dark": "19L-1",
+      "source": "packages/ui/src/components/progress.tsx",
+      "paperImport": "baseline",
+      "severity": "major",
+      "findings": [
+        {
+          "severity": "major",
+          "check": "shape",
+          "themes": ["light", "dark"],
+          "summary": "Both themes stack a 12px-tall, 70% width, radius-sm muted bar above an 8px-tall full-width pill whose fill is 55% primary. Source Progress is one h-1 (4px) rounded-full track (bg-muted) and a full-height bg-primary indicator. There is no skeleton bar. The 12px bar is the shared skeleton/spinner/progress stub. On light, muted (oklch 0.97) on white is nearly invisible, so that bar and the track have almost no contrast; dark muted (oklch 0.269) on the dark ground reads more clearly. Indicator color follows primary per theme. No clipping."
+        }
+      ]
+    },
+    {
+      "name": "Questionnaire",
+      "page": "p-1F-1",
+      "light": "19Y-1",
+      "dark": "1AE-1",
+      "source": "packages/ui/src/components/questionnaire.tsx",
+      "paperImport": "baseline",
+      "severity": "blocker",
+      "findings": [
+        {
+          "severity": "blocker",
+          "check": "stub",
+          "themes": ["light", "dark"],
+          "summary": "Both themes show Default, Outline, and Secondary buttons. Source is a column (gap-4) with progress text (text-xs, muted-foreground, tabular-nums), title, description, choice rows (min-h-11, rounded-lg, border-input, checkbox or radio indicator), an input, an error, and Previous / Skip / Next actions. None of that is drawn. Those three labels are not Questionnaire variants. Dark buttons use dark tokens, but the specimen is the wrong component."
+        }
+      ]
+    },
+    {
+      "name": "RadioGroup",
+      "page": "p-1G-1",
+      "light": "1AU-1",
+      "dark": "1B6-1",
+      "source": "packages/ui/src/components/radio-group.tsx",
+      "paperImport": "baseline",
+      "severity": "blocker",
+      "findings": [
+        {
+          "severity": "blocker",
+          "check": "shape",
+          "themes": ["light", "dark"],
+          "summary": "Both themes show one 16×16 rectangle, border-radius 4px, filled with primary and stroked with border, labeled “Enabled”. Source RadioGroupItem is size-4, aspect-square, rounded-full, border-input, and when checked it is border-primary bg-primary with a size-2 primary-foreground dot. Unchecked dark fill is bg-input/30. There is no inner dot, the corner radius is 4px rather than a circle, and there is no second item. Light primary (oklch 0.205) reads as a filled checkbox; dark primary (oklch 0.922) is a light square that reads as an empty box. Token names match each theme, but the control is the shared checkbox stub."
+        }
+      ]
+    },
+    {
+      "name": "Resizable",
+      "page": "p-1H-1",
+      "light": "1BI-1",
+      "dark": "1BY-1",
+      "source": "packages/ui/src/components/resizable.tsx",
+      "paperImport": "baseline",
+      "severity": "blocker",
+      "findings": [
+        {
+          "severity": "blocker",
+          "check": "stub",
+          "themes": ["light", "dark"],
+          "summary": "Same Default / Outline / Secondary button row as Questionnaire on both themes. Source is a flex panel group (column when aria-orientation is vertical) and a 1px bg-border handle. withHandle adds a z-10 h-6 w-1 rounded-lg bg-border grip, rotated when the separator is horizontal. No panels and no handle. Those labels are not Resizable variants."
+        }
+      ]
+    },
+    {
+      "name": "ScrollArea",
+      "page": "p-1I-1",
+      "light": "1CE-1",
+      "dark": "1CU-1",
+      "source": "packages/ui/src/components/scroll-area.tsx",
+      "paperImport": "baseline",
+      "severity": "blocker",
+      "findings": [
+        {
+          "severity": "blocker",
+          "check": "stub",
+          "themes": ["light", "dark"],
+          "summary": "Same Default / Outline / Secondary button row on both themes. Source is a relative root, a full-size viewport, and a scrollbar: vertical is w-2.5 with a flex-1 rounded-full bg-border thumb; horizontal is h-2.5. No viewport, no thumb, and no overflow content. Those labels are not ScrollArea variants. Static art also cannot show scrolling."
+        }
+      ]
+    },
+    {
+      "name": "Select",
+      "page": "p-1J-1",
+      "light": "1DA-1",
+      "dark": "1DR-1",
+      "source": "packages/ui/src/components/select.tsx",
+      "paperImport": "redrawn-open-state",
+      "severity": "ok",
+      "findings": []
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "components": [
+    {
+      "name": "AspectRatio",
+      "ok": true,
+      "notes": "Replaced the button row with one 16:9 muted frame. Source exports no variants."
+    },
+    {
+      "name": "Attachment",
+      "ok": true,
+      "notes": "Horizontal default chips for done, dashed idle, and destructive error, with media, title, description, and a ghost remove action. Media uses PanelLeft from the used Lucide set. sm, xs, and vertical stay in source."
+    },
+    {
+      "name": "Breadcrumb",
+      "ok": true,
+      "notes": "Inline trail: muted links, 14px ChevronRight separators, MoreHorizontal ellipsis, current page in foreground."
+    },
+    {
+      "name": "Bubble",
+      "ok": true,
+      "notes": "Seven source variants as rounded-xl balloons. Default is end-aligned with a reactions pill. Secondary and muted share one token, so those fills match. Tinted uses a foreground mix because primary is achromatic."
+    },
+    {
+      "name": "Carousel",
+      "ok": true,
+      "notes": "One horizontal slide with outline icon-sm circular previous and next buttons using ChevronLeft and ChevronRight. Vertical orientation stays in source."
+    },
+    {
+      "name": "CodeBlock",
+      "ok": true,
+      "notes": "Default block has a header, title, copy icon, numbered lines (plain, highlighted, added, removed), and a footer. Destructive is size sm. No shadow."
+    },
+    {
+      "name": "Direction",
+      "ok": true,
+      "notes": "LTR sentence on the start edge and RTL Arabic plus a right-aligned Latin sentence. No buttons. DirectionProvider has no chrome."
+    }
+  ]
+}
