@@ -1,0 +1,62 @@
+{
+  "subject": "InviteCard",
+  "revision": 1,
+  "at": "2026-12-12T04:38:00.000Z",
+  "method": "paper-to-code",
+  "verified": true,
+  "paper": {
+    "page": "p-2A-1",
+    "stockLight": "6HR-1",
+    "customLight": "6HS-1",
+    "customDark": "6HT-1"
+  },
+  "code": {
+    "component": "packages/ui/src/components/invite-card.tsx",
+    "demo": "apps/web/app/invite-card/page.tsx"
+  },
+  "composedFrom": ["Card", "Avatar", "Badge", "Button"],
+  "customChanges": [
+    "4px primary accent rail (absolute, does not steal Card gap/py)",
+    "actions in muted CardFooter band"
+  ],
+  "spacingMap": [
+    {
+      "region": "CardHeader",
+      "paperNode": "6IF-1",
+      "paperPadding": { "top": "16px", "inline": "16px", "bottom": "0" },
+      "stockOwner": "Card py + Header px",
+      "replacement": "none — Card keeps py/gap; Header only px",
+      "verified": "match within 1px (Card py 16 + Header px 16)"
+    },
+    {
+      "region": "CardContent",
+      "paperNode": "6IO-1",
+      "paperPadding": { "top": "12px", "bottom": "16px", "inline": "16px" },
+      "stockOwner": "Content px; vertical from Card gap",
+      "replacement": "none — Card gap 16 between slots",
+      "verified": "accepted divergence: Paper content pt 12 vs Card gap 16 (4px)"
+    },
+    {
+      "region": "CardFooter",
+      "paperNode": "6IQ-1",
+      "paperPadding": { "all": "16px" },
+      "stockOwner": "Footer p",
+      "replacement": "none",
+      "verified": "match (Footer p-4)"
+    },
+    {
+      "region": "Accent rail",
+      "paperNode": "6ID-1",
+      "paperPadding": { "width": "4px" },
+      "stockOwner": "custom absolute overlay",
+      "replacement": "absolute inset-y-0 left-0 w-1; Card stays flex-col",
+      "verified": "visual overlay; content not shifted (accepted vs Paper inset rail)"
+    }
+  ],
+  "divergences": [
+    "Card gap 16px vs Paper CardContent paddingTop 12px (4px)",
+    "Absolute rail overlays left edge; Paper rail is an in-flow 4px column",
+    "Avatar rounded-lg override; default Avatar is rounded-full"
+  ],
+  "checks": ["typecheck ui", "typecheck web", "spacing map", "paper computed styles"]
+}

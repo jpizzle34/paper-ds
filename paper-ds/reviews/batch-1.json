@@ -1,0 +1,171 @@
+{
+  "batch": 1,
+  "reviewedAt": "2026-12-05T16:53:16+11:00",
+  "components": [
+    {
+      "name": "Bubble",
+      "verdict": "blocker",
+      "findings": [
+        {
+          "severity": "blocker",
+          "location": "light and dark specimens",
+          "problem": "Both themes show a row of Default, Outline, and Secondary button chips (h-8, rounded-lg). Bubble content is a message balloon: w-fit, max-w 80%, rounded-xl, px-3 py-2, text-sm leading-relaxed. Variants are default (primary), secondary, muted, tinted, outline, ghost, and destructive, with align start or end and an optional reactions pill (rounded-full, bg-muted, ring-3 ring-card). The chips use the right color roles for three names and the wrong geometry for the component.",
+          "fix": "Replace the chips with stacked balloons for all seven variants, one of them end-aligned, plus a reactions chip. Use rounded-xl and the variant fills, not button chrome."
+        }
+      ],
+      "untested": [
+        "keyboard",
+        "focus-visible ring on button or link content",
+        "hover",
+        "reactions overlap"
+      ]
+    },
+    {
+      "name": "Button",
+      "verdict": "minor",
+      "findings": [
+        {
+          "severity": "minor",
+          "location": "light and dark variant rows",
+          "problem": "default, outline, secondary, ghost, and destructive match button.tsx on both themes, including the destructive wash (light destructive/10, dark destructive/20) and the xs/sm/default/lg scale. The link variant is not drawn. icon, icon-xs, icon-sm, and icon-lg are not drawn; light substitutes a \"...\" chip and dark omits that chip. No theme mixup and no contrast failure on the drawn set.",
+          "fix": "Add a link button and the four icon sizes with a real glyph on both themes. Remove the ellipsis chip."
+        }
+      ],
+      "untested": [
+        "keyboard",
+        "focus-visible ring",
+        "hover",
+        "active translate",
+        "disabled opacity",
+        "aria-invalid",
+        "asChild"
+      ]
+    },
+    {
+      "name": "ButtonGroup",
+      "verdict": "major",
+      "findings": [
+        {
+          "severity": "major",
+          "location": "light and dark specimens",
+          "problem": "Both themes draw a muted rounded track with a raised One segment and muted Two and Three labels. Source joins children flush: horizontal clears inner corner radii and the shared border, vertical does the same on the cross axis. ButtonGroupText (border, bg-muted, rounded-lg, text-sm font-medium) and ButtonGroupSeparator (bg-input) are absent. Themes themselves are consistent.",
+          "fix": "Draw flush outline buttons in a horizontal group and a vertical group, plus a text addon and a separator. Remove the track and the separated selected pill."
+        }
+      ],
+      "untested": [
+        "keyboard",
+        "focus-visible stacking",
+        "hover",
+        "nested select trigger radius"
+      ]
+    },
+    {
+      "name": "Calendar",
+      "verdict": "major",
+      "findings": [
+        {
+          "severity": "major",
+          "location": "month nav, light and dark",
+          "problem": "The two nav glyphs are chevron-down and chevron-up (the second is the first rotated 180°). Source previous and next buttons use ChevronLeft and ChevronRight at the cell size, ghost by default.",
+          "fix": "Use left and right chevrons in the nav slots."
+        },
+        {
+          "severity": "major",
+          "location": "selected day, light and dark",
+          "problem": "5 December 2026 is a full circle (radius 999px). A selected single day is a ghost icon button: rounded-lg, bg-primary, text-primary-foreground. Range days use --cell-radius (radius-md), not a circle. The weekday grid is aligned (1 December 2026 is Tuesday) and the dark selected fill correctly uses dark primary.",
+          "fix": "Use rounded-lg for the selected day. Keep the primary fill."
+        },
+        {
+          "severity": "minor",
+          "location": "day grid, light and dark",
+          "problem": "Leading and trailing cells are empty. showOutsideDays defaults to true, so those days should render muted. The frame is popover fill plus a foreground/10 outline and no shadow; the Calendar root is bg-background with p-2 and no ring. The outline is not a light glow.",
+          "fix": "Show outside days in muted-foreground. Drop the extra popover ring unless the specimen is explicitly inside popover content."
+        }
+      ],
+      "untested": [
+        "keyboard",
+        "focus ring on the day button",
+        "hover",
+        "range selection",
+        "dropdown caption",
+        "month transition"
+      ]
+    },
+    {
+      "name": "Card",
+      "verdict": "minor",
+      "findings": [
+        {
+          "severity": "minor",
+          "location": "card shell, light and dark",
+          "problem": "The shell is a 1px border and radius-lg, with a semibold title. Source Card is rounded-xl, bg-card, text-card-foreground, ring-1 ring-foreground/10, and no border. CardTitle is font-medium at text-base. Footer (border-t, bg-muted/50), CardAction, and size sm are absent. Dark fill is the dark card token, lighter than the page, so the themes are not swapped.",
+          "fix": "Use rounded-xl and a foreground/10 ring. Add the footer band and the sm spacing. Set the title to medium."
+        }
+      ],
+      "untested": [
+        "keyboard",
+        "focus",
+        "image-first radius",
+        "header action alignment"
+      ]
+    },
+    {
+      "name": "Carousel",
+      "verdict": "blocker",
+      "findings": [
+        {
+          "severity": "blocker",
+          "location": "light and dark specimens",
+          "problem": "Both themes show Default, Outline, and Secondary button chips. Those labels are not carousel variants. Source is a relative overflow-hidden region of full-basis slides, with previous and next buttons that are outline, icon-sm, rounded-full, and absolutely centered on the sides, using ChevronLeft and ChevronRight. Horizontal and vertical orientations exist. The chips are the generic import fallback.",
+          "fix": "Draw one slide and the two circular outline chevron buttons. Do not invent Default, Outline, or Secondary."
+        }
+      ],
+      "untested": [
+        "keyboard",
+        "focus",
+        "hover",
+        "drag and scroll",
+        "disabled chevrons",
+        "vertical orientation"
+      ]
+    },
+    {
+      "name": "Chart",
+      "verdict": "minor",
+      "findings": [
+        {
+          "severity": "minor",
+          "location": "bar row, light and dark",
+          "problem": "The five bars use chart-1 through chart-5. In globals.css that ramp is achromatic and identical in light and dark, so the grays match source and are not a token mixup. chart.tsx does not paint bars; its chrome is an aspect-video container, muted axis ticks, and a tooltip (rounded-lg, border-border/50, bg-background, text-xs, shadow-xl). None of that chrome is drawn. Light chart-1 on white is faint because the token is oklch(0.87 0 0).",
+          "fix": "Keep the ramp. Add muted axis labels and one tooltip sample with border and shadow-xl."
+        }
+      ],
+      "untested": [
+        "keyboard",
+        "tooltip hover",
+        "legend",
+        "animation",
+        "recharts cursor"
+      ]
+    },
+    {
+      "name": "Checkbox",
+      "verdict": "major",
+      "findings": [
+        {
+          "severity": "major",
+          "location": "checked control, light and dark",
+          "problem": "Both themes show a 16px rounded square filled with primary and labeled Enabled, with no check mark. Source checked state is border-primary, bg-primary, text-primary-foreground, and a CheckIcon at 14px. Unchecked is border-input only (dark adds bg-input/30). The 4px radius and the primary fill match; the indicator does not. Dark primary is light, so the empty light square reads as an unmarked box.",
+          "fix": "Draw the check icon in the checked box and add an unchecked box with a border and no fill."
+        }
+      ],
+      "untested": [
+        "keyboard",
+        "focus-visible ring",
+        "disabled opacity",
+        "aria-invalid",
+        "press transition"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,579 @@
+{
+  "fileId": "01M928JBPQQ80D10PRN3PRFE4C",
+  "iconsPage": {
+    "pageId": "p-1Z-1",
+    "artboardId": "2FO-1",
+    "icons": {
+      "CheckIcon": {
+        "cellId": "2FV-1",
+        "glyphId": "2FW-1",
+        "slug": "check"
+      },
+      "ChevronDownIcon": {
+        "cellId": "2G1-1",
+        "glyphId": "2G2-1",
+        "slug": "chevron-down"
+      },
+      "ChevronUpIcon": {
+        "cellId": "2G7-1",
+        "glyphId": "2G8-1",
+        "slug": "chevron-up"
+      },
+      "ChevronLeftIcon": {
+        "cellId": "2GD-1",
+        "glyphId": "2GE-1",
+        "slug": "chevron-left"
+      },
+      "ChevronRightIcon": {
+        "cellId": "2GJ-1",
+        "glyphId": "2GK-1",
+        "slug": "chevron-right"
+      },
+      "XIcon": {
+        "cellId": "2GP-1",
+        "glyphId": "2GQ-1",
+        "slug": "x"
+      },
+      "SearchIcon": {
+        "cellId": "2GW-1",
+        "glyphId": "2GX-1",
+        "slug": "search"
+      },
+      "CopyIcon": {
+        "cellId": "2H3-1",
+        "glyphId": "2H4-1",
+        "slug": "copy"
+      },
+      "PanelLeftIcon": {
+        "cellId": "2HA-1",
+        "glyphId": "2HB-1",
+        "slug": "panel-left"
+      },
+      "ArrowDownIcon": {
+        "cellId": "2HH-1",
+        "glyphId": "2HI-1",
+        "slug": "arrow-down"
+      },
+      "Loader2Icon": {
+        "cellId": "2HO-1",
+        "glyphId": "2HP-1",
+        "slug": "loader-circle"
+      },
+      "CircleCheckIcon": {
+        "cellId": "2HU-1",
+        "glyphId": "2HV-1",
+        "slug": "circle-check"
+      },
+      "InfoIcon": {
+        "cellId": "2I1-1",
+        "glyphId": "2I2-1",
+        "slug": "info"
+      },
+      "TriangleAlertIcon": {
+        "cellId": "2I9-1",
+        "glyphId": "2IA-1",
+        "slug": "triangle-alert"
+      },
+      "OctagonXIcon": {
+        "cellId": "2IH-1",
+        "glyphId": "2II-1",
+        "slug": "octagon-x"
+      },
+      "MoreHorizontalIcon": {
+        "cellId": "2IP-1",
+        "glyphId": "2IQ-1",
+        "slug": "ellipsis"
+      },
+      "MinusIcon": {
+        "cellId": "2IX-1",
+        "glyphId": "2IY-1",
+        "slug": "minus"
+      }
+    }
+  },
+  "lucideJson": "paper-ds/icons/lucide-used.json",
+  "jobs": {
+    "blockersA": [
+      {
+        "name": "AspectRatio",
+        "page": "p-D-0",
+        "light": "E6-1",
+        "dark": "EM-1",
+        "source": "packages/ui/src/components/aspect-ratio.tsx",
+        "verdict": "blocker"
+      },
+      {
+        "name": "Attachment",
+        "page": "p-E-0",
+        "light": "F2-1",
+        "dark": "FI-1",
+        "source": "packages/ui/src/components/attachment.tsx",
+        "verdict": "blocker"
+      },
+      {
+        "name": "Breadcrumb",
+        "page": "p-G-1",
+        "light": "GO-1",
+        "dark": "H4-1",
+        "source": "packages/ui/src/components/breadcrumb.tsx",
+        "verdict": "blocker"
+      },
+      {
+        "name": "Bubble",
+        "page": "p-H-1",
+        "light": "HK-1",
+        "dark": "I0-1",
+        "source": "packages/ui/src/components/bubble.tsx",
+        "verdict": "blocker"
+      },
+      {
+        "name": "Carousel",
+        "page": "p-L-1",
+        "light": "KY-1",
+        "dark": "LE-1",
+        "source": "packages/ui/src/components/carousel.tsx",
+        "verdict": "blocker"
+      },
+      {
+        "name": "CodeBlock",
+        "page": "p-O-1",
+        "light": "NC-1",
+        "dark": "NS-1",
+        "source": "packages/ui/src/components/code-block.tsx",
+        "verdict": "blocker"
+      },
+      {
+        "name": "Direction",
+        "page": "p-U-1",
+        "light": "SU-1",
+        "dark": "TA-1",
+        "source": "packages/ui/src/components/direction.tsx",
+        "verdict": "blocker"
+      }
+    ],
+    "blockersB": [
+      {
+        "name": "InputGroup",
+        "page": "p-11-1",
+        "light": "YE-1",
+        "dark": "YU-1",
+        "source": "packages/ui/src/components/input-group.tsx",
+        "verdict": "blocker"
+      },
+      {
+        "name": "InputOtp",
+        "page": "p-12-1",
+        "light": "ZA-1",
+        "dark": "ZQ-1",
+        "source": "packages/ui/src/components/input-otp.tsx",
+        "verdict": "blocker"
+      },
+      {
+        "name": "Message",
+        "page": "p-18-1",
+        "light": "140-1",
+        "dark": "14G-1",
+        "source": "packages/ui/src/components/message.tsx",
+        "verdict": "blocker"
+      },
+      {
+        "name": "MessageScroller",
+        "page": "p-19-1",
+        "light": "14W-1",
+        "dark": "15C-1",
+        "source": "packages/ui/src/components/message-scroller.tsx",
+        "verdict": "blocker"
+      },
+      {
+        "name": "Questionnaire",
+        "page": "p-1F-1",
+        "light": "19Y-1",
+        "dark": "1AE-1",
+        "source": "packages/ui/src/components/questionnaire.tsx",
+        "verdict": "blocker"
+      },
+      {
+        "name": "RadioGroup",
+        "page": "p-1G-1",
+        "light": "1AU-1",
+        "dark": "1B6-1",
+        "source": "packages/ui/src/components/radio-group.tsx",
+        "verdict": "blocker"
+      },
+      {
+        "name": "Resizable",
+        "page": "p-1H-1",
+        "light": "1BI-1",
+        "dark": "1BY-1",
+        "source": "packages/ui/src/components/resizable.tsx",
+        "verdict": "blocker"
+      }
+    ],
+    "blockersC": [
+      {
+        "name": "ScrollArea",
+        "page": "p-1I-1",
+        "light": "1CE-1",
+        "dark": "1CU-1",
+        "source": "packages/ui/src/components/scroll-area.tsx",
+        "verdict": "blocker"
+      },
+      {
+        "name": "Sonner",
+        "page": "p-1P-1",
+        "light": "1I8-1",
+        "dark": "1IO-1",
+        "source": "packages/ui/src/components/sonner.tsx",
+        "verdict": "blocker"
+      },
+      {
+        "name": "Spinner",
+        "page": "p-1Q-1",
+        "light": "1J4-1",
+        "dark": "1JH-1",
+        "source": "packages/ui/src/components/spinner.tsx",
+        "verdict": "blocker"
+      },
+      {
+        "name": "Switch",
+        "page": "p-1R-1",
+        "light": "1JU-1",
+        "dark": "1K6-1",
+        "source": "packages/ui/src/components/switch.tsx",
+        "verdict": "blocker"
+      },
+      {
+        "name": "Textarea",
+        "page": "p-1U-1",
+        "light": "1MA-1",
+        "dark": "1MN-1",
+        "source": "packages/ui/src/components/textarea.tsx",
+        "verdict": "blocker"
+      },
+      {
+        "name": "Toggle",
+        "page": "p-1V-1",
+        "light": "1N0-1",
+        "dark": "1NC-1",
+        "source": "packages/ui/src/components/toggle.tsx",
+        "verdict": "blocker"
+      },
+      {
+        "name": "Trace",
+        "page": "p-1Y-1",
+        "light": "1PI-1",
+        "dark": "1PY-1",
+        "source": "packages/ui/src/components/trace.tsx",
+        "verdict": "blocker"
+      }
+    ],
+    "majorsA": [
+      {
+        "name": "Accordion",
+        "page": "p-B-0",
+        "light": "CE-1",
+        "dark": "CT-1",
+        "source": "packages/ui/src/components/accordion.tsx",
+        "verdict": "major"
+      },
+      {
+        "name": "AlertDialog",
+        "page": "p-C-0",
+        "light": "D8-1",
+        "dark": "DP-1",
+        "source": "packages/ui/src/components/alert-dialog.tsx",
+        "verdict": "major"
+      },
+      {
+        "name": "Avatar",
+        "page": "p-F-1",
+        "light": "FY-1",
+        "dark": "GB-1",
+        "source": "packages/ui/src/components/avatar.tsx",
+        "verdict": "major"
+      },
+      {
+        "name": "ButtonGroup",
+        "page": "p-I-1",
+        "light": "IG-1",
+        "dark": "IW-1",
+        "source": "packages/ui/src/components/button-group.tsx",
+        "verdict": "major"
+      },
+      {
+        "name": "Calendar",
+        "page": "p-J-1",
+        "light": "JC-1",
+        "dark": "JT-1",
+        "source": "packages/ui/src/components/calendar.tsx",
+        "verdict": "major"
+      },
+      {
+        "name": "Checkbox",
+        "page": "p-N-1",
+        "light": "MO-1",
+        "dark": "N0-1",
+        "source": "packages/ui/src/components/checkbox.tsx",
+        "verdict": "major"
+      },
+      {
+        "name": "Command",
+        "page": "p-R-1",
+        "light": "Q0-1",
+        "dark": "QH-1",
+        "source": "packages/ui/src/components/command.tsx",
+        "verdict": "major"
+      },
+      {
+        "name": "Dialog",
+        "page": "p-T-1",
+        "light": "RW-1",
+        "dark": "SD-1",
+        "source": "packages/ui/src/components/dialog.tsx",
+        "verdict": "major"
+      }
+    ],
+    "majorsB": [
+      {
+        "name": "Drawer",
+        "page": "p-V-1",
+        "light": "TQ-1",
+        "dark": "U7-1",
+        "source": "packages/ui/src/components/drawer.tsx",
+        "verdict": "major"
+      },
+      {
+        "name": "Empty",
+        "page": "p-X-1",
+        "light": "VM-1",
+        "dark": "VY-1",
+        "source": "packages/ui/src/components/empty.tsx",
+        "verdict": "major"
+      },
+      {
+        "name": "Field",
+        "page": "p-Y-1",
+        "light": "WA-1",
+        "dark": "WN-1",
+        "source": "packages/ui/src/components/field.tsx",
+        "verdict": "major"
+      },
+      {
+        "name": "Item",
+        "page": "p-13-1",
+        "light": "106-1",
+        "dark": "10I-1",
+        "source": "packages/ui/src/components/item.tsx",
+        "verdict": "major"
+      },
+      {
+        "name": "Kbd",
+        "page": "p-14-1",
+        "light": "10U-1",
+        "dark": "118-1",
+        "source": "packages/ui/src/components/kbd.tsx",
+        "verdict": "major"
+      },
+      {
+        "name": "Label",
+        "page": "p-15-1",
+        "light": "11M-1",
+        "dark": "11Z-1",
+        "source": "packages/ui/src/components/label.tsx",
+        "verdict": "major"
+      },
+      {
+        "name": "Marker",
+        "page": "p-16-1",
+        "light": "12C-1",
+        "dark": "12Q-1",
+        "source": "packages/ui/src/components/marker.tsx",
+        "verdict": "major"
+      },
+      {
+        "name": "NativeSelect",
+        "page": "p-1A-1",
+        "light": "15S-1",
+        "dark": "165-1",
+        "source": "packages/ui/src/components/native-select.tsx",
+        "verdict": "major"
+      }
+    ],
+    "majorsC": [
+      {
+        "name": "NavigationMenu",
+        "page": "p-1B-1",
+        "light": "16I-1",
+        "dark": "16Y-1",
+        "source": "packages/ui/src/components/navigation-menu.tsx",
+        "verdict": "major"
+      },
+      {
+        "name": "Pagination",
+        "page": "p-1C-1",
+        "light": "17E-1",
+        "dark": "17U-1",
+        "source": "packages/ui/src/components/pagination.tsx",
+        "verdict": "major"
+      },
+      {
+        "name": "Progress",
+        "page": "p-1E-1",
+        "light": "198-1",
+        "dark": "19L-1",
+        "source": "packages/ui/src/components/progress.tsx",
+        "verdict": "major"
+      },
+      {
+        "name": "Skeleton",
+        "page": "p-1N-1",
+        "light": "1GU-1",
+        "dark": "1H7-1",
+        "source": "packages/ui/src/components/skeleton.tsx",
+        "verdict": "major"
+      },
+      {
+        "name": "Slider",
+        "page": "p-1O-1",
+        "light": "1HK-1",
+        "dark": "1HW-1",
+        "source": "packages/ui/src/components/slider.tsx",
+        "verdict": "major"
+      },
+      {
+        "name": "Table",
+        "page": "p-1S-1",
+        "light": "1KI-1",
+        "dark": "1KY-1",
+        "source": "packages/ui/src/components/table.tsx",
+        "verdict": "major"
+      },
+      {
+        "name": "Tabs",
+        "page": "p-1T-1",
+        "light": "1LE-1",
+        "dark": "1LU-1",
+        "source": "packages/ui/src/components/tabs.tsx",
+        "verdict": "major"
+      },
+      {
+        "name": "ToggleGroup",
+        "page": "p-1W-1",
+        "light": "1NO-1",
+        "dark": "1O4-1",
+        "source": "packages/ui/src/components/toggle-group.tsx",
+        "verdict": "major"
+      }
+    ],
+    "minors": [
+      {
+        "name": "Badge",
+        "page": "p-A-0",
+        "source": "packages/ui/src/components/badge.tsx",
+        "verdict": "minor"
+      },
+      {
+        "name": "Button",
+        "page": "p-8-0",
+        "source": "packages/ui/src/components/button.tsx",
+        "verdict": "minor"
+      },
+      {
+        "name": "Card",
+        "page": "p-K-1",
+        "light": "KA-1",
+        "dark": "KM-1",
+        "source": "packages/ui/src/components/card.tsx",
+        "verdict": "minor"
+      },
+      {
+        "name": "Chart",
+        "page": "p-M-1",
+        "light": "LU-1",
+        "dark": "M9-1",
+        "source": "packages/ui/src/components/chart.tsx",
+        "verdict": "minor"
+      },
+      {
+        "name": "Collapsible",
+        "page": "p-P-1",
+        "light": "O8-1",
+        "dark": "ON-1",
+        "source": "packages/ui/src/components/collapsible.tsx",
+        "verdict": "minor"
+      },
+      {
+        "name": "Combobox",
+        "page": "p-Q-1",
+        "light": "P2-1",
+        "dark": "PJ-1",
+        "source": "packages/ui/src/components/combobox.tsx",
+        "verdict": "minor"
+      },
+      {
+        "name": "DropdownMenu",
+        "page": "p-W-1",
+        "light": "UO-1",
+        "dark": "V5-1",
+        "source": "packages/ui/src/components/dropdown-menu.tsx",
+        "verdict": "minor"
+      },
+      {
+        "name": "HoverCard",
+        "page": "p-Z-1",
+        "light": "X0-1",
+        "dark": "XC-1",
+        "source": "packages/ui/src/components/hover-card.tsx",
+        "verdict": "minor"
+      },
+      {
+        "name": "Input",
+        "page": "p-10-1",
+        "light": "XO-1",
+        "dark": "Y1-1",
+        "source": "packages/ui/src/components/input.tsx",
+        "verdict": "minor"
+      },
+      {
+        "name": "Menubar",
+        "page": "p-17-1",
+        "light": "134-1",
+        "dark": "13K-1",
+        "source": "packages/ui/src/components/menubar.tsx",
+        "verdict": "minor"
+      },
+      {
+        "name": "Popover",
+        "page": "p-1D-1",
+        "light": "18A-1",
+        "dark": "18R-1",
+        "source": "packages/ui/src/components/popover.tsx",
+        "verdict": "minor"
+      },
+      {
+        "name": "Separator",
+        "page": "p-1K-1",
+        "light": "1E8-1",
+        "dark": "1EL-1",
+        "source": "packages/ui/src/components/separator.tsx",
+        "verdict": "minor"
+      },
+      {
+        "name": "Sheet",
+        "page": "p-1L-1",
+        "light": "1EY-1",
+        "dark": "1FF-1",
+        "source": "packages/ui/src/components/sheet.tsx",
+        "verdict": "minor"
+      },
+      {
+        "name": "Sidebar",
+        "page": "p-1M-1",
+        "light": "1FW-1",
+        "dark": "1GD-1",
+        "source": "packages/ui/src/components/sidebar.tsx",
+        "verdict": "minor"
+      }
+    ]
+  }
+}

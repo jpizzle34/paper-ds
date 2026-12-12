@@ -1,0 +1,162 @@
+{
+  "fileId": "01M928JBPQQ80D10PRN3PRFE4C",
+  "job": "minors",
+  "model": "grok-4.7-high",
+  "reviewedAt": "2026-12-05T07:30:00Z",
+  "icons": "paper-ds/icons/lucide-used.json",
+  "method": "Targeted update_styles, set_text_content, and small inserts. Specimen replace only where the structure was wrong (Card, Chart). Redrawn menus were extended in place; existing rows, shadows, and highlights were left as drawn.",
+  "components": [
+    {
+      "name": "Badge",
+      "page": "p-A-0",
+      "light": "9Y-0",
+      "dark": "9Z-0",
+      "fixes": [
+        "Added ghost (foreground text, no fill) and link (primary text) beside the gallery set on both themes."
+      ],
+      "residual": ["Hover, focus ring, invalid ring, and inline icons are still static."]
+    },
+    {
+      "name": "Button",
+      "page": "p-8-0",
+      "light": "7Y-0",
+      "dark": "7Z-0",
+      "fixes": [
+        "Added the link variant (primary text, no resting underline).",
+        "Replaced the light ellipsis chip with ChevronRight and drew icon-xs 24, icon-sm 28, icon 32, and icon-lg 36 on both themes."
+      ],
+      "residual": ["Focus, hover, active translate, and disabled opacity are not drawn."]
+    },
+    {
+      "name": "Card",
+      "page": "p-K-1",
+      "light": "KA-1",
+      "dark": "KM-1",
+      "fixes": [
+        "Replaced the bordered radius-lg stub with default and sm cards: rounded-xl, foreground/10 ring, medium title, and a muted/50 footer band."
+      ],
+      "residual": ["CardAction and an image-first radius are not drawn."]
+    },
+    {
+      "name": "Chart",
+      "page": "p-M-1",
+      "light": "LU-1",
+      "dark": "M9-1",
+      "fixes": [
+        "Kept chart-1 through chart-5.",
+        "Added muted axis labels and a tooltip sample (background, border/50, text-xs, shadow-xl)."
+      ],
+      "residual": ["Light chart-1 stays faint because the token is oklch(0.87 0 0). Legend and hover are not drawn."]
+    },
+    {
+      "name": "Collapsible",
+      "page": "p-P-1",
+      "light": "O8-1",
+      "dark": "ON-1",
+      "fixes": [
+        "Replaced the letter v with Lucide ChevronDown on the open trigger.",
+        "Added a collapsed row with ChevronRight."
+      ],
+      "residual": ["Source ships no chrome; the bordered shell is still the specimen frame. Height animation is static."]
+    },
+    {
+      "name": "Combobox",
+      "page": "p-Q-1",
+      "light": "P2-1",
+      "dark": "PJ-1",
+      "fixes": [
+        "Restyled the in-popup search as an InputGroup: h-8, rounded-lg, border-input/30, bg-input/30, no shadow. List, check, and highlight were not rewritten."
+      ],
+      "residual": ["Chips, clear, and empty are not drawn."]
+    },
+    {
+      "name": "DropdownMenu",
+      "page": "p-W-1",
+      "light": "UO-1",
+      "dark": "V5-1",
+      "fixes": [
+        "Left the open menu rows, accent Settings row, destructive Log out, and black shadow-md in place.",
+        "Appended an Account label, a checked item (CheckIcon), and a radio item.",
+        "Pulled separators out by 4px so they bleed like -mx-1."
+      ],
+      "residual": [
+        "Menu stays 220px wide so labels and shortcuts are not clipped to the trigger.",
+        "Submenu flyout is still a chevron on the row, not a second panel."
+      ]
+    },
+    {
+      "name": "HoverCard",
+      "page": "p-Z-1",
+      "light": "X0-1",
+      "dark": "XC-1",
+      "fixes": ["Set content to 256px wide with 10px padding and 10px gap. Shadow-md and the foreground/10 ring were left as drawn."]
+    },
+    {
+      "name": "Input",
+      "page": "p-10-1",
+      "light": "XO-1",
+      "dark": "Y1-1",
+      "fixes": [
+        "Set the field to h-8, 10px inline padding, and border-input. Dark fill stays input/30.",
+        "Added a disabled field (opacity 50) and an invalid field (destructive border and ring)."
+      ],
+      "residual": ["File input and focus-visible ring are not drawn."]
+    },
+    {
+      "name": "Menubar",
+      "page": "p-17-1",
+      "light": "134-1",
+      "dark": "13K-1",
+      "fixes": [
+        "Left the open File menu, shortcuts, and Share chevron in place.",
+        "Set the bar to 3px padding and triggers to rounded-sm, 2px 6px, font-medium.",
+        "Appended a checkbox item, a radio item, and a destructive Delete row. Separators bleed 4px."
+      ],
+      "residual": ["The Share submenu is still a chevron, not a second panel, so the open menu is not covered."]
+    },
+    {
+      "name": "Popover",
+      "page": "p-1D-1",
+      "light": "18A-1",
+      "dark": "18R-1",
+      "fixes": [
+        "Set the shell to 288px, 10px padding, 10px section gap, and 2px header gap.",
+        "Removed the chevron on the trigger. Shadow-md was left as drawn."
+      ]
+    },
+    {
+      "name": "Separator",
+      "page": "p-1K-1",
+      "light": "1E8-1",
+      "dark": "1EL-1",
+      "fixes": ["Kept the horizontal border rule and added a vertical 1px rule between Left and Right."]
+    },
+    {
+      "name": "Sheet",
+      "page": "p-1L-1",
+      "light": "1EY-1",
+      "dark": "1FF-1",
+      "fixes": [
+        "Page well is background with a black/10 scrim so the popover panel reads above the page in dark.",
+        "Title is font-medium. Shadow is black shadow-lg with the left border kept.",
+        "Page trigger is a ghost icon-sm PanelLeftIcon. Close is a ghost icon-sm Lucide X in the header."
+      ],
+      "residual": [
+        "Close sits in the header row. position:relative on the panel was ignored, so it is not absolute top-3 right-3.",
+        "Panel stays 240px so the page trigger remains visible. Only side=right is shown."
+      ]
+    },
+    {
+      "name": "Sidebar",
+      "page": "p-1M-1",
+      "light": "1FW-1",
+      "dark": "1GD-1",
+      "fixes": [
+        "Column width is 256px (16rem).",
+        "Inactive items use sidebar-foreground. The active Dashboard row is medium weight on sidebar-accent.",
+        "SidebarTrigger is a ghost icon-sm PanelLeftIcon in the content well."
+      ],
+      "residual": ["Menu-item glyphs, group labels, rail, and floating/inset chrome are not drawn."]
+    }
+  ]
+}

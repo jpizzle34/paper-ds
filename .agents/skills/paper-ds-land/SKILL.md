@@ -2,7 +2,7 @@
 name: paper-ds-land
 description: Fold an approved Paper revision back into the design system and, when requested, the real component code. Preserve the previous version, update canonical artwork and usage guidance, verify code fidelity, and record approval separately from implementation. Use for adopt this option, make this the current component, implement these selected nodes, or land the approved design.
 metadata:
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # Land an approved decision
@@ -16,12 +16,38 @@ Load `paper-ds-canvas` and `../paper-ds-manage/references/versioning.md`. This c
 3. Capture the previous canonical artwork and token snapshot before replacement. If artwork, source, or tokens materially changed since approval, checkpoint a new draft, set the subject's `needsReview` to true, and compare again. Get approval for the new revision before adoption; never transfer approval to different artwork.
 4. Promote the approved artwork to its own canonical component page, or the canonical Block/page location for other subjects. Components remains an index. Update the component's `page` and `pages.componentPages` mapping when needed. Preserve the previous revision in history, update the canonical `node` and `currentRevision`, and update usage notes from the approved behavior. A change to protected Foundations or TEMPLATE needs explicit scope and permission.
 5. For design-only adoption, stop with status `approved`. Leave `implementedRevision` unchanged or null. Report the remaining code difference.
-6. For implementation, read values directly from Paper with `get_jsx`, `get_computed_styles`, and asset tools. Read source, props, styles, stories, and real call sites. Translate the approved design into existing components and APIs, not literal generated div trees. Limit changes to the approved subject.
-7. Run the project's applicable existing checks and visually compare the implementation with the approved Paper revision using the same content, states, themes, and widths. Use screenshots to verify fidelity, not to infer source values. If a check or fidelity comparison fails, fix it or leave implementation incomplete. Remaining divergences must be explicitly accepted trade-offs, not unresolved failures.
-8. Refresh canonical Paper instances from the verified implementation only within the approved scope. Record the actual source version if available, check results, visual evidence, and remaining divergences. Mark the revision `implemented` and advance `implementedRevision` only after verification succeeds.
+6. For implementation, read values directly from Paper with `get_jsx`, `get_computed_styles`, and asset tools. Read source, props, styles, stories, and real call sites. Translate the approved design into existing components and APIs, not literal generated div trees. Limit changes to the approved subject. Before editing code, complete the [spacing ownership map](#spacing-ownership) for every named region that maps onto a primitive slot.
+7. Run the project's applicable existing checks and the [fidelity gate](#fidelity-gate). Visually compare the implementation with the approved Paper revision using the same content, states, themes, and widths. Use screenshots to verify fidelity, not to infer source values. If a check or fidelity comparison fails, fix it or leave implementation incomplete. Remaining divergences must be explicitly accepted trade-offs, not unresolved failures.
+8. Refresh canonical Paper instances from the verified implementation only within the approved scope. Record the actual source version if available, check results, visual evidence, spacing map, and remaining divergences. Mark the revision `implemented` and advance `implementedRevision` only after verification succeeds. Prefer writing `paper-ds/implementations/<subject>-rN.json` with `spacingMap` and `verified: true`.
 9. Archive previous rounds the user agreed to retire. Keep their artifacts and decision history. Report current Paper revision, implemented revision, source, checks, and remaining drift.
 
 </workflow>
+
+## Spacing ownership
+
+Primitive shells often own vertical rhythm (for example Card `py` + `gap`; slot parts may only set `px`). Paper shows the resolved padding on each region. Before coding, map each named region:
+
+| Region (Paper layer) | Paper padding (from `get_computed_styles`) | Stock primitive owner | Replacement if that owner is overridden |
+| --- | --- | --- | --- |
+| e.g. CardHeader | e.g. `pt 16` `px 16` | Card `py` + Header `px` | Explicit classes on the slot |
+| e.g. CardContent | e.g. `pt 12` `pb 16` `px 16` | Content `px`; gap from Card | Explicit `pt`/`pb` on Content |
+
+Rules for the map:
+
+- Prefer compositions that keep the primitive's layout model (column + gap for Card). Decorative accents should be absolute/pseudo or otherwise not force a Body wrapper that absorbs `gap`/`py`.
+- Do not set `gap-0`, `py-0`, or `px-0` on a primitive root without filling the Replacement column for every affected region.
+- Wrapper `div`s between a compound component and its slots are a smell: they steal gap. If required, re-home spacing on the slots or on the wrapper and record it in the map.
+
+## Fidelity gate
+
+After the code exists, for each row in the spacing map:
+
+1. `get_computed_styles` on the Paper node for that region.
+2. Inspect the matching DOM (devtools or equivalent) for `padding-top`, `padding-bottom`, `padding-inline`.
+3. Accept only when values match within 1px, or the divergence is listed and accepted.
+4. Screenshot Paper (approved theme) beside the running implementation with the same copy.
+
+Typecheck/build alone never clears this gate.
 
 <rules>
 
@@ -31,5 +57,6 @@ Load `paper-ds-canvas` and `../paper-ds-manage/references/versioning.md`. This c
 - Generate documentation from the actual approved component and source: when to use it, default variants, alternatives, optional slots, and supported states. Do not document a prop or variant that does not exist.
 - Restore earlier work as a new revision. Never move the revision counter backward or overwrite historical artifacts.
 - Commits, pushes, release tags, PRs, deployments, and native comment-thread changes require their own authorization. Do not perform them as an automatic part of adoption.
+- When composing existing primitives, do not zero their `gap` / `py` / `px` without a written spacing ownership map and a completed fidelity gate.
 
 </rules>

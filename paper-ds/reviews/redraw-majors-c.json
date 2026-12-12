@@ -1,0 +1,125 @@
+{
+  "job": "majorsC",
+  "fileId": "01M928JBPQQ80D10PRN3PRFE4C",
+  "reviewedAt": "2026-12-05T17:50:00+11:00",
+  "model": "grok-4.7-high",
+  "components": [
+    {
+      "name": "NavigationMenu",
+      "page": "p-1B-1",
+      "light": "16I-1",
+      "dark": "16Y-1",
+      "specimenLight": "2VD-1",
+      "specimenDark": "2Y4-1",
+      "status": "redrawn",
+      "fixes": [
+        "Replaced the muted One/Two/Three track with an h-9 trigger row. Getting started is open (muted/50) and uses a 12px Lucide ChevronDown rotated 180. Documentation and Blog are plain links.",
+        "Open viewport is popover, rounded-lg, black shadow, and a foreground/10 ring, with Introduction active at muted/50."
+      ],
+      "checkpoint": "Spacing, type, and alignment hold in both themes. Open trigger and viewport contrast are readable. Nothing clips.",
+      "remaining": ["viewport=false", "indicator", "keyboard", "focus", "animation"]
+    },
+    {
+      "name": "Pagination",
+      "page": "p-1C-1",
+      "light": "17E-1",
+      "dark": "17U-1",
+      "specimenLight": "2ZF-1",
+      "specimenDark": "324-1",
+      "status": "redrawn",
+      "fixes": [
+        "Removed the segmented track. Content is a centered row with gap 2px.",
+        "Previous and Next are ghost h-8 buttons with Lucide ChevronLeft and ChevronRight plus labels. Pages are 32px. Page 2 is outline (light border-border / background, dark border-input / input/30). Ellipsis is a 16px Lucide MoreHorizontal."
+      ],
+      "checkpoint": "Icons, labels, and the active outline align on one row in both themes. No track fill. Nothing clips.",
+      "remaining": ["disabled", "keyboard", "focus"]
+    },
+    {
+      "name": "Progress",
+      "page": "p-1E-1",
+      "light": "198-1",
+      "dark": "19L-1",
+      "specimenLight": "32V-1",
+      "specimenDark": "32Y-1",
+      "status": "redrawn",
+      "fixes": [
+        "Replaced the stacked 12px bar and 8px pill with one 4px rounded-full muted track and a 60% primary indicator."
+      ],
+      "checkpoint": "Single thin track in both themes. Light muted remainder is faint against white, which matches bg-muted. Primary segment is clear. Nothing clips.",
+      "remaining": ["keyboard", "focus", "animation"]
+    },
+    {
+      "name": "Skeleton",
+      "page": "p-1N-1",
+      "light": "1GU-1",
+      "dark": "1H7-1",
+      "specimenLight": "369-1",
+      "specimenDark": "36F-1",
+      "status": "redrawn",
+      "fixes": [
+        "Removed the primary progress pill. Specimen is a 48px muted circle plus two rounded-md muted bars (16px, 250px and 200px). No track or primary fill."
+      ],
+      "checkpoint": "Muted placeholders only. Light contrast is low because muted sits on white. Dark bars read clearly. Nothing clips.",
+      "remaining": ["pulse animation"]
+    },
+    {
+      "name": "Slider",
+      "page": "p-1O-1",
+      "light": "1HK-1",
+      "dark": "1HW-1",
+      "specimenLight": "36L-1",
+      "specimenDark": "36V-1",
+      "status": "redrawn",
+      "fixes": [
+        "Track is 4px, rounded-full, muted, with a 40% primary range. Thumb is 12px, white in both themes, with a ring border, centered on the range end."
+      ],
+      "checkpoint": "Thumb sits on the range end in both themes and stays white on dark. Track is thin. Nothing clips.",
+      "remaining": ["vertical", "range with two thumbs", "focus ring"]
+    },
+    {
+      "name": "Table",
+      "page": "p-1S-1",
+      "light": "1KI-1",
+      "dark": "1KY-1",
+      "specimenLight": "37O-1",
+      "specimenDark": "38X-1",
+      "status": "redrawn",
+      "fixes": [
+        "Dropped the bordered radius-lg card and the muted header. Header cells are 40px, text-sm, medium, foreground, with a bottom border only.",
+        "Body cells are foreground; Status is muted-foreground. Footer is border-top, muted/50, medium. Caption sits below in muted text-sm."
+      ],
+      "checkpoint": "Name, Status, and Amount share lanes. Header is foreground, footer carries the muted band, caption sits under the table. Nothing clips.",
+      "remaining": ["selected row", "checkbox column", "hover"]
+    },
+    {
+      "name": "Tabs",
+      "page": "p-1T-1",
+      "light": "1LE-1",
+      "dark": "1LU-1",
+      "specimenLight": "33S-1",
+      "specimenDark": "34Q-1",
+      "status": "redrawn",
+      "fixes": [
+        "List hugs the triggers at h-8 with 3px padding on a muted track. A text-sm panel sits 8px below.",
+        "Light active trigger is background with a transparent border and shadow-sm. Dark active trigger is input at 30% with an input border, foreground text, and the same shadow. Inactive text is foreground/60 in light and muted-foreground in dark."
+      ],
+      "checkpoint": "Dark Account is a bordered input/30 chip, not a solid background. The list does not stretch. Panel is readable. Nothing clips.",
+      "remaining": ["line variant", "vertical", "keyboard", "focus"]
+    },
+    {
+      "name": "ToggleGroup",
+      "page": "p-1W-1",
+      "light": "1NO-1",
+      "dark": "1O4-1",
+      "specimenLight": "39T-1",
+      "specimenDark": "3B1-1",
+      "status": "redrawn",
+      "fixes": [
+        "Removed the tabs track. Default row is separate h-8 rounded-lg toggles with an 8px gap. Left is on (bg-muted).",
+        "Outline spacing-0 row is joined: Daily is on with a left radius and muted fill; Weekly is square; Monthly has a right radius. Shared input borders, left border omitted after the first item."
+      ],
+      "checkpoint": "The gapped row and the joined outline row are different shapes, and neither is a tabs track. On-state is muted in both themes. Nothing clips.",
+      "remaining": ["sm", "lg", "vertical", "keyboard", "focus"]
+    }
+  ]
+}

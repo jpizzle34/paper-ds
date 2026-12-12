@@ -1,0 +1,152 @@
+{
+  "batch": 4,
+  "reviewedAt": "2026-12-05T16:52:30+11:00",
+  "fileId": "01M928JBPQQ80D10PRN3PRFE4C",
+  "counts": {
+    "blocker": 2,
+    "major": 5,
+    "minor": 1,
+    "ok": 0
+  },
+  "limitations": [
+    "Static screenshots cannot prove accessibility, keyboard operation, focus, hover, disabled, or open/close animation."
+  ],
+  "components": [
+    {
+      "name": "Kbd",
+      "page": "p-14-1",
+      "light": "10U-1",
+      "dark": "118-1",
+      "source": "packages/ui/src/components/kbd.tsx",
+      "paperImport": "baseline",
+      "severity": "major",
+      "findings": [
+        {
+          "severity": "major",
+          "check": "shape",
+          "themes": ["light", "dark"],
+          "summary": "Both themes draw two fully rounded pills: “Kbd” in primary/primary-foreground and an invented “secondary” pill. Source Kbd is one style only: h-5, min-w-5, rounded-sm, bg-muted, px-1, text-xs, font-medium, text-muted-foreground. KbdGroup (inline row, gap-1) is not shown. Themes themselves are not swapped, and there is no shadow."
+        }
+      ]
+    },
+    {
+      "name": "Label",
+      "page": "p-15-1",
+      "light": "11M-1",
+      "dark": "11Z-1",
+      "source": "packages/ui/src/components/label.tsx",
+      "paperImport": "baseline",
+      "severity": "major",
+      "findings": [
+        {
+          "severity": "major",
+          "check": "shape",
+          "themes": ["light", "dark"],
+          "summary": "Both themes show an “Email” caption at text-xs above a 36px rounded field reading “you@example.com”. Source Label is text only: flex, items-center, gap-2, text-sm, leading-none, font-medium. It does not render a field. Disabled opacity is not depicted. Light and dark grounds match their themes."
+        }
+      ]
+    },
+    {
+      "name": "Marker",
+      "page": "p-16-1",
+      "light": "12C-1",
+      "dark": "12Q-1",
+      "source": "packages/ui/src/components/marker.tsx",
+      "paperImport": "baseline",
+      "severity": "major",
+      "findings": [
+        {
+          "severity": "major",
+          "check": "shape",
+          "themes": ["light", "dark"],
+          "summary": "Same badge-pill pair as Kbd (“Marker” plus invented “secondary”) on both themes. Source Marker is a full-width muted row (text-sm, text-muted-foreground) with an optional icon. Variants default, separator (hairlines on both sides), and border (bottom rule) are all absent. No clipping and no theme mixup."
+        }
+      ]
+    },
+    {
+      "name": "Menubar",
+      "page": "p-17-1",
+      "light": "134-1",
+      "dark": "13K-1",
+      "source": "packages/ui/src/components/menubar.tsx",
+      "paperImport": "redrawn-open-state",
+      "severity": "minor",
+      "findings": [
+        {
+          "severity": "minor",
+          "check": "variants",
+          "themes": ["light", "dark"],
+          "summary": "Open bar plus menu matches the source structure: bordered rounded-lg bar, popover panel, separators, shortcuts, and a Share chevron. Dark menu box-shadow is #0000001A 0 4px 6px -1px and 0 2px 4px -2px with a foreground/10 ring, so it is black shadow-md, not a foreground glow. Open “File” uses accent, which equals muted in globals.css, so the fill matches aria-expanded:bg-muted. Still missing: destructive item color, checkbox and radio indicators, and the submenu panel. Trigger padding is 4px 10px and radius-md versus source rounded-sm, px-1.5, py-[2px]; bar padding is 4px versus p-[3px]. Static art cannot prove focus:bg-accent or keyboard use."
+        }
+      ]
+    },
+    {
+      "name": "Message",
+      "page": "p-18-1",
+      "light": "140-1",
+      "dark": "14G-1",
+      "source": "packages/ui/src/components/message.tsx",
+      "paperImport": "baseline",
+      "severity": "blocker",
+      "findings": [
+        {
+          "severity": "blocker",
+          "check": "stub",
+          "themes": ["light", "dark"],
+          "summary": "Both themes show Default, Outline, and Secondary buttons. Source Message is a full-width row (gap-2, text-sm) with avatar, content, header, and footer, plus align start or end (end reverses the row). None of that is drawn. Those three labels are not Message variants. Dark buttons are themed, but the specimen is the wrong component."
+        }
+      ]
+    },
+    {
+      "name": "MessageScroller",
+      "page": "p-19-1",
+      "light": "14W-1",
+      "dark": "15C-1",
+      "source": "packages/ui/src/components/message-scroller.tsx",
+      "paperImport": "baseline",
+      "severity": "blocker",
+      "findings": [
+        {
+          "severity": "blocker",
+          "check": "stub",
+          "themes": ["light", "dark"],
+          "summary": "Same Default / Outline / Secondary button row as Message on both themes. Source is a full-size overflow-hidden column: viewport, content stacked with gap-6, and a MessageScrollerButton (secondary, icon-sm, arrow down, pinned to the bottom center for direction end). No scroll column and no jump control. Static art also cannot show scroll or the button’s active opacity."
+        }
+      ]
+    },
+    {
+      "name": "NativeSelect",
+      "page": "p-1A-1",
+      "light": "15S-1",
+      "dark": "165-1",
+      "source": "packages/ui/src/components/native-select.tsx",
+      "paperImport": "baseline",
+      "severity": "major",
+      "findings": [
+        {
+          "severity": "major",
+          "check": "shape",
+          "themes": ["light", "dark"],
+          "summary": "Same email text field as Label. Source is a select: h-8 (sm is h-7), rounded-lg, border-input, transparent background (dark: bg-input/30), padding pl-2.5 pr-8, and a trailing ChevronDown. The specimen is 36px tall, has no chevron, and shows a muted placeholder instead of a foreground option. The sm size is absent. The dark fill direction matches input/30, but the control is still a text input."
+        }
+      ]
+    },
+    {
+      "name": "NavigationMenu",
+      "page": "p-1B-1",
+      "light": "16I-1",
+      "dark": "16Y-1",
+      "source": "packages/ui/src/components/navigation-menu.tsx",
+      "paperImport": "baseline",
+      "severity": "major",
+      "findings": [
+        {
+          "severity": "major",
+          "check": "shape",
+          "themes": ["light", "dark"],
+          "summary": "Both themes show a muted segmented track with “One” elevated and “Two” / “Three” muted, which is a tabs list. Source triggers sit in a row (h-9, rounded-lg, text-sm, font-medium, hover and focus bg-muted) with a ChevronDown, and the open viewport is popover, rounded-lg, shadow, ring-foreground/10. No chevron, viewport, shadow, or ring. Dark track is on the dark ground, so this is the wrong shape rather than a theme mixup. Contrast of the muted labels is the usual muted-on-muted pair and was readable."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "job": "blockersB",
+  "fileId": "01M928JBPQQ80D10PRN3PRFE4C",
+  "reviewedAt": "2026-12-05",
+  "model": "grok-4.7-high",
+  "shadow": "No overlay surface in these seven sources, so shadow-md was not added. No foreground glow.",
+  "icons": {
+    "MinusIcon": "InputOTP separator, lucide path M5 12h14, stroke muted-foreground",
+    "ArrowDownIcon": "MessageScroller button, lucide paths M12 5v14 / m19 12-7 7-7-7, stroke foreground",
+    "CheckIcon": "Questionnaire checkbox indicator, lucide path M20 6 9 17l-5-5, stroke primary-foreground"
+  },
+  "components": [
+    {
+      "name": "InputGroup",
+      "page": "p-11-1",
+      "light": "YE-1",
+      "dark": "YU-1",
+      "source": "packages/ui/src/components/input-group.tsx",
+      "status": "redrawn",
+      "verdict": "h-8 inline group and stacked block group replace the button stub; borders, addons, and dark input/30 read clearly.",
+      "drew": [
+        "inline-start text addon, borderless input, inline-end text addon",
+        "block-start text, textarea min-h-16, block-end ghost xs InputGroupButton"
+      ],
+      "remaining": ["focus-within ring", "disabled", "aria-invalid"]
+    },
+    {
+      "name": "InputOtp",
+      "page": "p-12-1",
+      "light": "ZA-1",
+      "dark": "ZQ-1",
+      "source": "packages/ui/src/components/input-otp.tsx",
+      "status": "redrawn",
+      "verdict": "Joined size-8 slots with a MinusIcon separator; the third slot carries the active ring and the last slot shows the caret.",
+      "drew": [
+        "two groups of three slots sharing borders",
+        "first rounded-l + border-l, last rounded-r",
+        "MinusIcon between groups",
+        "active slot ring-ring/50",
+        "dark slot fill input/30"
+      ],
+      "remaining": ["caret blink", "disabled", "aria-invalid", "keyboard entry"]
+    },
+    {
+      "name": "Message",
+      "page": "p-18-1",
+      "light": "140-1",
+      "dark": "14G-1",
+      "source": "packages/ui/src/components/message.tsx",
+      "status": "redrawn",
+      "verdict": "Start and end chat rows with avatar, header, content, and footer; align end reverses the row.",
+      "drew": [
+        "32px muted avatar",
+        "header and footer text-xs muted",
+        "align start and align end"
+      ],
+      "remaining": [
+        "Bubble fills live in bubble.tsx and are not drawn here",
+        "light avatar is bg-muted on white, so the disk is faint; the initial still reads",
+        "footer translate is a 32px spacer, not a live transform"
+      ]
+    },
+    {
+      "name": "MessageScroller",
+      "page": "p-19-1",
+      "light": "14W-1",
+      "dark": "15C-1",
+      "source": "packages/ui/src/components/message-scroller.tsx",
+      "status": "redrawn",
+      "verdict": "Overflow column with gap-6 content and a bottom-centered icon-sm ArrowDown button.",
+      "drew": [
+        "relative overflow column",
+        "content gap 24px",
+        "28px button, border-border, bg-background, ArrowDownIcon, bottom 16px, horizontally centered"
+      ],
+      "remaining": [
+        "frame border is only so the bounds read",
+        "scroll and data-active opacity stay in code"
+      ]
+    },
+    {
+      "name": "Questionnaire",
+      "page": "p-1F-1",
+      "light": "19Y-1",
+      "dark": "1AE-1",
+      "source": "packages/ui/src/components/questionnaire.tsx",
+      "status": "redrawn",
+      "verdict": "Full column: progress, title, description, checkbox and radio choices, input, error, and Previous / Skip / Next.",
+      "drew": [
+        "checked checkbox with CheckIcon, description, and shortcut",
+        "unchecked checkbox",
+        "checked radio choice with an 8px dot",
+        "h-8 input, destructive error",
+        "outline Previous and Skip, primary Next"
+      ],
+      "remaining": ["focus ring", "disabled choice", "keyboard shortcuts", "both choice types are shown in one static item"]
+    },
+    {
+      "name": "RadioGroup",
+      "page": "p-1G-1",
+      "light": "1AU-1",
+      "dark": "1B6-1",
+      "source": "packages/ui/src/components/radio-group.tsx",
+      "status": "redrawn",
+      "verdict": "16px circles, not squares. Checked item is primary with an 8px primary-foreground dot; unchecked is border-input.",
+      "drew": ["checked circle", "unchecked circle", "dark unchecked fill input/30"],
+      "remaining": ["focus ring", "disabled", "aria-invalid"]
+    },
+    {
+      "name": "Resizable",
+      "page": "p-1H-1",
+      "light": "1BI-1",
+      "dark": "1BY-1",
+      "source": "packages/ui/src/components/resizable.tsx",
+      "status": "redrawn",
+      "verdict": "Horizontal and vertical panel groups, each with a 1px border handle and a 24×4 rounded grip.",
+      "drew": ["horizontal withHandle", "vertical withHandle, grip laid flat"],
+      "remaining": ["outer border is a frame so the split reads", "drag stays in code"]
+    }
+  ]
+}

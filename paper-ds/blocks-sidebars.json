@@ -1,0 +1,26 @@
+{
+  "sidebar-01": {
+    "pageId": "p-27-1",
+    "light": "4TG-1",
+    "dark": "4TH-1",
+    "source": "@shadcn/sidebar-01",
+    "width": 1280,
+    "height": 1096
+  },
+  "sidebar-02": {
+    "pageId": "p-28-1",
+    "light": "4TI-1",
+    "dark": "4TJ-1",
+    "source": "@shadcn/sidebar-02",
+    "width": 1280,
+    "height": 1176
+  },
+  "sidebar-08": {
+    "pageId": "p-29-1",
+    "light": "4TK-1",
+    "dark": "4TL-1",
+    "source": "@shadcn/sidebar-08",
+    "width": 1280,
+    "height": 800
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "batch": 2,
+  "reviewedAt": "2026-12-05T05:55:06Z",
+  "fileId": "01M928JBPQQ80D10PRN3PRFE4C",
+  "tokensHash": "c53f4870",
+  "staticLimits": "Light and dark screenshots plus computed styles cannot prove keyboard, focus-visible, hover, copy, open/close animation, or aria behavior.",
+  "counts": {
+    "blocker": 2,
+    "major": 3,
+    "minor": 2,
+    "ok": 1
+  },
+  "components": [
+    {
+      "name": "CodeBlock",
+      "page": "p-O-1",
+      "light": "NC-1",
+      "dark": "NS-1",
+      "source": "packages/ui/src/components/code-block.tsx",
+      "paperImport": "baseline",
+      "severity": "blocker",
+      "findings": [
+        {
+          "severity": "blocker",
+          "themes": ["light", "dark"],
+          "check": "stub",
+          "detail": "Both artboards are the generic Default / Outline / Secondary button row. Source is a code surface: variants default and destructive, sizes default and sm, mono content, and slots for header, title, copy, footer, and line states added / removed / highlighted. Those button labels are not CodeBlock variants. Theme tokens match the artboard (dark uses --color-dark-*), so this is the wrong shape, not a theme mixup. No clipping."
+        }
+      ],
+      "unchecked": ["focus ring on the pre", "copy button hover and copied state", "line-number layout", "horizontal scroll"]
+    },
+    {
+      "name": "Collapsible",
+      "page": "p-P-1",
+      "light": "O8-1",
+      "dark": "ON-1",
+      "source": "packages/ui/src/components/collapsible.tsx",
+      "paperImport": "baseline",
+      "severity": "minor",
+      "findings": [
+        {
+          "severity": "minor",
+          "themes": ["light", "dark"],
+          "check": "wrong-shape",
+          "detail": "Open trigger plus expanded panel is the right slot structure, and light/dark borders use the matching theme token. Source ships no classes. The specimen invents a bordered radius-lg shell and uses the letter \"v\" (muted-foreground) as the disclosure mark. Collapsed state is not shown."
+        }
+      ],
+      "unchecked": ["collapsed state", "keyboard toggle", "height animation"]
+    },
+    {
+      "name": "Combobox",
+      "page": "p-Q-1",
+      "light": "P2-1",
+      "dark": "PJ-1",
+      "source": "packages/ui/src/components/combobox.tsx",
+      "paperImport": "redrawn-open-state",
+      "severity": "minor",
+      "findings": [
+        {
+          "severity": "minor",
+          "themes": ["light", "dark"],
+          "check": "variants",
+          "detail": "Open list is faithful: value plus chevron trigger, popover list, check on the selected row, highlighted row uses accent (matches data-highlighted:bg-accent). Menu shadow is black 10% shadow-md (#0000001A), not a light glow, with a foreground/10 ring. The in-popup search is a solid muted pill. Source nests an InputGroup at h-8 with border-input/30, bg-input/30, and no shadow. Chips, clear, and empty are not drawn."
+        }
+      ],
+      "unchecked": ["keyboard highlight", "empty state", "chips input", "clear button", "typeahead"]
+    },
+    {
+      "name": "Command",
+      "page": "p-R-1",
+      "light": "Q0-1",
+      "dark": "QH-1",
+      "source": "packages/ui/src/components/command.tsx",
+      "paperImport": "redrawn-open-state",
+      "severity": "major",
+      "findings": [
+        {
+          "severity": "major",
+          "themes": ["light", "dark"],
+          "check": "wrong-shape",
+          "detail": "Search is a full-bleed row with a bottom border. Source CommandInput is an inset InputGroup: h-8, rounded-lg, border-input/30, bg-input/30, shadow-none, search icon at 50% opacity, inside p-1. The shell is rounded-lg plus a black shadow-md and a foreground/10 ring. Source Command is rounded-xl, bg-popover, p-1, with no shadow and no ring (the ring belongs to Dialog when CommandDialog is used). Groups, shortcuts, and a selected row are present. The selected row uses accent; source uses muted. In the current tokens accent and muted are the same color in both themes, so that swap is not visible. Shadow is black 10%, not a light glow. No clipping."
+        }
+      ],
+      "unchecked": ["dialog wrapper", "empty state", "keyboard selection", "checked item icon"]
+    },
+    {
+      "name": "ContextMenu",
+      "page": "p-S-1",
+      "light": "QY-1",
+      "dark": "RF-1",
+      "source": "packages/ui/src/components/context-menu.tsx",
+      "paperImport": "redrawn-open-state",
+      "severity": "ok",
+      "findings": [],
+      "notes": "Open menu matches source: rounded-lg popover, p-1, black shadow-md (#0000001A, no light glow), foreground/10 ring, item padding 4px 6px, accent highlight, destructive Log out on the theme destructive token, muted shortcuts, submenu chevrons, separators. Checkbox, radio, label, and the submenu panel are not drawn. Separators do not use the source -mx-1 bleed. Theme tokens match each artboard.",
+      "unchecked": ["keyboard", "checkbox and radio indicators", "submenu flyout", "focus vs hover"]
+    },
+    {
+      "name": "Dialog",
+      "page": "p-T-1",
+      "light": "RW-1",
+      "dark": "SD-1",
+      "source": "packages/ui/src/components/dialog.tsx",
+      "paperImport": "redrawn-open-state",
+      "severity": "major",
+      "findings": [
+        {
+          "severity": "major",
+          "themes": ["light", "dark"],
+          "check": "wrong-shape",
+          "detail": "Footer is a right-aligned button row in the same padding as the body, with no background. Source DialogFooter is -mx-4 -mb-4, border-t, bg-muted/50, rounded-b-xl, p-4, and sm:flex-row sm:justify-end. The muted band and top rule are missing on both themes."
+        },
+        {
+          "severity": "minor",
+          "themes": ["light", "dark"],
+          "check": "variants",
+          "detail": "Title is semibold; source is font-medium. Close control is 28px, which matches icon-sm, and there is no box-shadow (source is ring only, so no dark glow). The bg-black/10 overlay is not shown. Dark Cancel is a border-only button; source outline in dark is border-input and bg-input/30."
+        }
+      ],
+      "unchecked": ["overlay scrim", "focus trap", "close button hover", "sm stacked footer"]
+    },
+    {
+      "name": "Direction",
+      "page": "p-U-1",
+      "light": "SU-1",
+      "dark": "TA-1",
+      "source": "packages/ui/src/components/direction.tsx",
+      "paperImport": "baseline",
+      "severity": "blocker",
+      "findings": [
+        {
+          "severity": "blocker",
+          "themes": ["light", "dark"],
+          "check": "stub",
+          "detail": "Both artboards repeat the Default / Outline / Secondary button row. Source is DirectionProvider and useDirection only: it sets dir and has no button variants and no chrome. A specimen has to show ltr versus rtl. Theme fills are on the correct tokens; the shape is the wrong component. No clipping."
+        }
+      ],
+      "unchecked": ["rtl layout", "nested provider"]
+    },
+    {
+      "name": "Drawer",
+      "page": "p-V-1",
+      "light": "TQ-1",
+      "dark": "U7-1",
+      "source": "packages/ui/src/components/drawer.tsx",
+      "paperImport": "redrawn-open-state",
+      "severity": "major",
+      "findings": [
+        {
+          "severity": "major",
+          "themes": ["light", "dark"],
+          "check": "wrong-shape",
+          "detail": "Cancel and Save sit in a horizontal end-aligned row. Source DrawerFooter is flex-col gap-2 (stacked, full width). The drag handle is 40×4; source is h-1 and w-[100px] (100×4) with bg-muted. The area above the sheet is a solid muted fill. Source overlay is bg-black/10. On dark, muted (L 0.269) is lighter than popover (L 0.205), so the scrim reads as a raised slab and the sheet sits darker under it."
+        },
+        {
+          "severity": "minor",
+          "themes": ["light", "dark"],
+          "check": "shadow",
+          "detail": "The panel has an extra upward black shadow that source does not set: light #00000026 0 -8px 24px, dark #00000040 0 -8px 24px. It is not a light glow. Source bottom sheet is border-t and rounded-t-xl, not a full foreground/10 outline."
+        }
+      ],
+      "unchecked": ["drag", "left/right/top directions", "overlay blur", "md header alignment"]
+    }
+  ]
+}

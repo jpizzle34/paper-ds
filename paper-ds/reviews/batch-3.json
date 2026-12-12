@@ -1,0 +1,171 @@
+{
+  "batch": 3,
+  "reviewedAt": "2026-12-05T16:53:29+11:00",
+  "fileId": "01M928JBPQQ80D10PRN3PRFE4C",
+  "tokensHash": "c53f4870",
+  "method": "Read each source, then Paper get_screenshot for the light and dark artboard. Computed styles checked where shape, border, or shadow was in question. Static artboards cannot prove keyboard, focus-visible, hover, disabled, aria-invalid, open/close animation, or screen-reader behavior.",
+  "counts": {
+    "blocker": 2,
+    "major": 3,
+    "minor": 3,
+    "ok": 0
+  },
+  "components": [
+    {
+      "name": "DropdownMenu",
+      "page": "p-W-1",
+      "light": "UO-1",
+      "dark": "V5-1",
+      "source": "packages/ui/src/components/dropdown-menu.tsx",
+      "paperImport": "redrawn-open-state",
+      "severity": "minor",
+      "findings": [
+        {
+          "severity": "minor",
+          "themes": ["light", "dark"],
+          "check": "variants",
+          "detail": "Open menu matches source chrome: popover fill, 4px padding, radius-lg, item rows, muted xs shortcuts, accent row on Settings, destructive Log out, and submenu chevrons. Checkbox item, radio item, and label row are not drawn. Separators are inset (width 100% inside the padding) instead of the source full-bleed -mx-1. Menu content is 220px wide while the trigger hugs its label; source width follows the trigger (min-w-32)."
+        },
+        {
+          "severity": "ok",
+          "themes": ["dark"],
+          "check": "shadow",
+          "detail": "Menu shadow is #0000001A 0 4px 6px -1px and 0 2px 4px -2px (shadow-md, black at 10%), with a 1px ring at foreground/10. No light glow on the dark artboard."
+        }
+      ],
+      "untested": ["keyboard", "focus-visible", "disabled opacity", "submenu flyout", "screen reader"]
+    },
+    {
+      "name": "Empty",
+      "page": "p-X-1",
+      "light": "VM-1",
+      "dark": "VY-1",
+      "source": "packages/ui/src/components/empty.tsx",
+      "paperImport": "baseline",
+      "severity": "major",
+      "findings": [
+        {
+          "severity": "major",
+          "themes": ["light", "dark"],
+          "check": "wrong-shape",
+          "detail": "Both artboards use the shared solid card stub: bg-card, 1px solid border, radius-lg, left-aligned title \"Empty\" and the sentence \"Compact baseline specimen from code import.\" Source Empty is a centered column with border-dashed, rounded-xl, p-6, text-center, and gap-4. Icon media (size-8, rounded-lg, bg-muted), text-sm medium title, and muted description are absent. Theme colors are applied consistently; the shape is still a card, not an empty state."
+        }
+      ],
+      "untested": ["keyboard", "long centered copy", "screen reader"]
+    },
+    {
+      "name": "Field",
+      "page": "p-Y-1",
+      "light": "WA-1",
+      "dark": "WN-1",
+      "source": "packages/ui/src/components/field.tsx",
+      "paperImport": "baseline",
+      "severity": "major",
+      "findings": [
+        {
+          "severity": "major",
+          "themes": ["light", "dark"],
+          "check": "stub",
+          "detail": "Specimen is the shared email input (label \"Email\", 36px control, placeholder \"you@example.com\"), the same stub as Input. Source Field is a group: legend or label, control, description, destructive error, and an optional separator. Vertical, horizontal, and responsive orientations are not shown. The control is 36px with border --border, not the h-8 border-input control Field composes. Dark fill uses input/30, which matches Input, not a Field-specific surface."
+        }
+      ],
+      "untested": ["keyboard", "invalid error text", "disabled opacity", "screen reader"]
+    },
+    {
+      "name": "HoverCard",
+      "page": "p-Z-1",
+      "light": "X0-1",
+      "dark": "XC-1",
+      "source": "packages/ui/src/components/hover-card.tsx",
+      "paperImport": "redrawn-open-state",
+      "severity": "minor",
+      "findings": [
+        {
+          "severity": "minor",
+          "themes": ["light", "dark"],
+          "check": "wrong-shape",
+          "detail": "Open surface matches popover fill, radius-lg, text content, shadow-md, and a 1px foreground/10 ring. Content frame is 280px with 16px padding. Source HoverCardContent is w-64 (256px) and p-2.5 (10px)."
+        },
+        {
+          "severity": "ok",
+          "themes": ["dark"],
+          "check": "shadow",
+          "detail": "Shadow is #0000001A 0 4px 6px -1px and 0 2px 4px -2px. No light glow on the dark artboard. Popover is the dark popover token, not the light surface."
+        }
+      ],
+      "untested": ["hover open/close", "keyboard", "focus", "screen reader"]
+    },
+    {
+      "name": "Input",
+      "page": "p-10-1",
+      "light": "XO-1",
+      "dark": "Y1-1",
+      "source": "packages/ui/src/components/input.tsx",
+      "paperImport": "baseline",
+      "severity": "minor",
+      "findings": [
+        {
+          "severity": "minor",
+          "themes": ["light", "dark"],
+          "check": "wrong-shape",
+          "detail": "Single rounded field with muted placeholder text is the right control. Measured frame is 36px tall, 12px inline padding, border --border. Source Input is h-8 (32px), px-2.5 (10px), border-input. Light --border and --input are the same value, so the light stroke matches. Dark --border is white at 10% and --input is white at 15%, so the dark stroke is weaker than source. Dark fill input/30 matches dark:bg-input/30. Disabled, file, and aria-invalid (destructive border and ring) are not drawn."
+        }
+      ],
+      "untested": ["focus-visible ring", "disabled", "aria-invalid", "keyboard", "screen reader"]
+    },
+    {
+      "name": "InputGroup",
+      "page": "p-11-1",
+      "light": "YE-1",
+      "dark": "YU-1",
+      "source": "packages/ui/src/components/input-group.tsx",
+      "paperImport": "baseline",
+      "severity": "blocker",
+      "findings": [
+        {
+          "severity": "blocker",
+          "themes": ["light", "dark"],
+          "check": "stub",
+          "detail": "Both artboards show three buttons labeled Default, Outline, and Secondary. Source InputGroup is an h-8 rounded-lg flex row with border-input, dark:bg-input/30, an inner borderless input, and addons (inline-start, inline-end, block-start, block-end). No group, addon, or input is drawn. Dark button colors follow the dark button tokens, so this is a wrong component rather than a theme mixup."
+        }
+      ],
+      "untested": ["keyboard", "focus-within ring", "disabled", "aria-invalid", "screen reader"]
+    },
+    {
+      "name": "InputOtp",
+      "page": "p-12-1",
+      "light": "ZA-1",
+      "dark": "ZQ-1",
+      "source": "packages/ui/src/components/input-otp.tsx",
+      "paperImport": "baseline",
+      "severity": "blocker",
+      "findings": [
+        {
+          "severity": "blocker",
+          "themes": ["light", "dark"],
+          "check": "stub",
+          "detail": "Both artboards show the same Default / Outline / Secondary button row as InputGroup. Source InputOTP is a row of size-8 slots that share border-input (border-y border-r, first cell rounded-l plus border-l, last cell rounded-r), dark:bg-input/30, an optional minus separator, and an active slot ring. No slots or separator are drawn."
+        }
+      ],
+      "untested": ["keyboard entry", "active slot ring", "aria-invalid", "disabled", "caret", "screen reader"]
+    },
+    {
+      "name": "Item",
+      "page": "p-13-1",
+      "light": "106-1",
+      "dark": "10I-1",
+      "source": "packages/ui/src/components/item.tsx",
+      "paperImport": "baseline",
+      "severity": "major",
+      "findings": [
+        {
+          "severity": "major",
+          "themes": ["light", "dark"],
+          "check": "wrong-shape",
+          "detail": "Both artboards use the shared solid card stub: bg-card, 1px solid border, radius-lg, left-aligned title \"Item\" and import sentence. Source Item is a horizontal wrap row (media, title, description, actions) at text-sm. Variants are default (border-transparent), outline (border-border), and muted (bg-muted/50); sizes are default, sm, and xs. None of those rows are drawn. Dark uses the dark card token on the dark background, so theme assignment is consistent and the structure is still wrong."
+        }
+      ],
+      "untested": ["keyboard", "focus-visible ring", "hover on link items", "screen reader"]
+    }
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "at": "2026-12-05T09:55:49.488Z",
+  "model": "grok-4.7-high",
+  "batches": [
+    "redraw-blockers-a",
+    "redraw-blockers-b",
+    "redraw-blockers-c",
+    "redraw-majors-a",
+    "redraw-majors-b",
+    "redraw-majors-c",
+    "redraw-minors"
+  ],
+  "total": 59,
+  "ok": 59,
+  "failed": [],
+  "components": [
+    {
+      "name": "AspectRatio",
+      "ok": true,
+      "notes": "Replaced the button row with one 16:9 muted frame. Source exports no variants.",
+      "batch": "redraw-blockers-a"
+    },
+    {
+      "name": "Attachment",
+      "ok": true,
+      "notes": "Horizontal default chips for done, dashed idle, and destructive error, with media, title, description, and a ghost remove action. Media uses PanelLeft from the used Lucide set. sm, xs, and vertical stay in source.",
+      "batch": "redraw-blockers-a"
+    },
+    {
+      "name": "Breadcrumb",
+      "ok": true,
+      "notes": "Inline trail: muted links, 14px ChevronRight separators, MoreHorizontal ellipsis, current page in foreground.",
+      "batch": "redraw-blockers-a"
+    },
+    {
+      "name": "Bubble",
+      "ok": true,
+      "notes": "Seven source variants as rounded-xl balloons. Default is end-aligned with a reactions pill. Secondary and muted share one token, so those fills match. Tinted uses a foreground mix because primary is achromatic.",
+      "batch": "redraw-blockers-a"
+    },
+    {
+      "name": "Carousel",
+      "ok": true,
+      "notes": "One horizontal slide with outline icon-sm circular previous and next buttons using ChevronLeft and ChevronRight. Vertical orientation stays in source.",
+      "batch": "redraw-blockers-a"
+    },
+    {
+      "name": "CodeBlock",
+      "ok": true,
+      "notes": "Default block has a header, title, copy icon, numbered lines (plain, highlighted, added, removed), and a footer. Destructive is size sm. No shadow.",
+      "batch": "redraw-blockers-a"
+    },
+    {
+      "name": "Direction",
+      "ok": true,
+      "notes": "LTR sentence on the start edge and RTL Arabic plus a right-aligned Latin sentence. No buttons. DirectionProvider has no chrome.",
+      "batch": "redraw-blockers-a"
+    },
+    {
+      "name": "InputGroup",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-blockers-b"
+    },
+    {
+      "name": "InputOtp",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-blockers-b"
+    },
+    {
+      "name": "Message",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-blockers-b"
+    },
+    {
+      "name": "MessageScroller",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-blockers-b"
+    },
+    {
+      "name": "Questionnaire",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-blockers-b"
+    },
+    {
+      "name": "RadioGroup",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-blockers-b"
+    },
+    {
+      "name": "Resizable",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-blockers-b"
+    },
+    {
+      "name": "ScrollArea",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-blockers-c"
+    },
+    {
+      "name": "Sonner",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-blockers-c"
+    },
+    {
+      "name": "Spinner",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-blockers-c"
+    },
+    {
+      "name": "Switch",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-blockers-c"
+    },
+    {
+      "name": "Textarea",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-blockers-c"
+    },
+    {
+      "name": "Toggle",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-blockers-c"
+    },
+    {
+      "name": "Trace",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-blockers-c"
+    },
+    {
+      "name": "Accordion",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-majors-a"
+    },
+    {
+      "name": "AlertDialog",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-majors-a"
+    },
+    {
+      "name": "Avatar",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-majors-a"
+    },
+    {
+      "name": "ButtonGroup",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-majors-a"
+    },
+    {
+      "name": "Calendar",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-majors-a"
+    },
+    {
+      "name": "Checkbox",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-majors-a"
+    },
+    {
+      "name": "Command",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-majors-a"
+    },
+    {
+      "name": "Dialog",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-majors-a"
+    },
+    {
+      "name": "Drawer",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-majors-b"
+    },
+    {
+      "name": "Empty",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-majors-b"
+    },
+    {
+      "name": "Field",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-majors-b"
+    },
+    {
+      "name": "Item",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-majors-b"
+    },
+    {
+      "name": "Kbd",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-majors-b"
+    },
+    {
+      "name": "Label",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-majors-b"
+    },
+    {
+      "name": "Marker",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-majors-b"
+    },
+    {
+      "name": "NativeSelect",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-majors-b"
+    },
+    {
+      "name": "NavigationMenu",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-majors-c"
+    },
+    {
+      "name": "Pagination",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-majors-c"
+    },
+    {
+      "name": "Progress",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-majors-c"
+    },
+    {
+      "name": "Skeleton",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-majors-c"
+    },
+    {
+      "name": "Slider",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-majors-c"
+    },
+    {
+      "name": "Table",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-majors-c"
+    },
+    {
+      "name": "Tabs",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-majors-c"
+    },
+    {
+      "name": "ToggleGroup",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-majors-c"
+    },
+    {
+      "name": "Badge",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-minors"
+    },
+    {
+      "name": "Button",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-minors"
+    },
+    {
+      "name": "Card",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-minors"
+    },
+    {
+      "name": "Chart",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-minors"
+    },
+    {
+      "name": "Collapsible",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-minors"
+    },
+    {
+      "name": "Combobox",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-minors"
+    },
+    {
+      "name": "DropdownMenu",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-minors"
+    },
+    {
+      "name": "HoverCard",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-minors"
+    },
+    {
+      "name": "Input",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-minors"
+    },
+    {
+      "name": "Menubar",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-minors"
+    },
+    {
+      "name": "Popover",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-minors"
+    },
+    {
+      "name": "Separator",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-minors"
+    },
+    {
+      "name": "Sheet",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-minors"
+    },
+    {
+      "name": "Sidebar",
+      "ok": true,
+      "notes": "",
+      "batch": "redraw-minors"
+    }
+  ]
+}

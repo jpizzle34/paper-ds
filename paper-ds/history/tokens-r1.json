@@ -1,0 +1,548 @@
+{
+  "revision": 1,
+  "source": {
+    "kind": "code",
+    "path": "packages/ui/src/styles/globals.css",
+    "version": "8b6ea2a93f025017d3c7bee143a38ce33f2a55e1"
+  },
+  "contentHash": "c53f4870",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "tokens": [
+    {
+      "name": "--color-background",
+      "type": "color",
+      "value": "oklch(100% 0 0)",
+      "description": ":root --background"
+    },
+    {
+      "name": "--color-foreground",
+      "type": "color",
+      "value": "oklch(14.5% 0 0)",
+      "description": ":root --foreground"
+    },
+    {
+      "name": "--color-card",
+      "type": "color",
+      "value": "oklch(100% 0 0)"
+    },
+    {
+      "name": "--color-card-foreground",
+      "type": "color",
+      "value": "oklch(14.5% 0 0)"
+    },
+    {
+      "name": "--color-popover",
+      "type": "color",
+      "value": "oklch(100% 0 0)"
+    },
+    {
+      "name": "--color-popover-foreground",
+      "type": "color",
+      "value": "oklch(14.5% 0 0)"
+    },
+    {
+      "name": "--color-primary",
+      "type": "color",
+      "value": "oklch(20.5% 0 0)"
+    },
+    {
+      "name": "--color-primary-foreground",
+      "type": "color",
+      "value": "oklch(98.5% 0 0)"
+    },
+    {
+      "name": "--color-secondary",
+      "type": "color",
+      "value": "oklch(97% 0 0)"
+    },
+    {
+      "name": "--color-secondary-foreground",
+      "type": "color",
+      "value": "oklch(20.5% 0 0)"
+    },
+    {
+      "name": "--color-muted",
+      "type": "color",
+      "value": "oklch(97% 0 0)"
+    },
+    {
+      "name": "--color-muted-foreground",
+      "type": "color",
+      "value": "oklch(55.6% 0 0)"
+    },
+    {
+      "name": "--color-accent",
+      "type": "color",
+      "value": "oklch(97% 0 0)"
+    },
+    {
+      "name": "--color-accent-foreground",
+      "type": "color",
+      "value": "oklch(20.5% 0 0)"
+    },
+    {
+      "name": "--color-destructive",
+      "type": "color",
+      "value": "oklch(57.7% 0.245 27.3)"
+    },
+    {
+      "name": "--color-border",
+      "type": "color",
+      "value": "oklch(92.2% 0 0)"
+    },
+    {
+      "name": "--color-input",
+      "type": "color",
+      "value": "oklch(92.2% 0 0)"
+    },
+    {
+      "name": "--color-ring",
+      "type": "color",
+      "value": "oklch(70.8% 0 0)"
+    },
+    {
+      "name": "--color-chart-1",
+      "type": "color",
+      "value": "oklch(87% 0 0)"
+    },
+    {
+      "name": "--color-chart-2",
+      "type": "color",
+      "value": "oklch(55.6% 0 0)"
+    },
+    {
+      "name": "--color-chart-3",
+      "type": "color",
+      "value": "oklch(43.9% 0 0)"
+    },
+    {
+      "name": "--color-chart-4",
+      "type": "color",
+      "value": "oklch(37.1% 0 0)"
+    },
+    {
+      "name": "--color-chart-5",
+      "type": "color",
+      "value": "oklch(26.9% 0 0)"
+    },
+    {
+      "name": "--color-sidebar",
+      "type": "color",
+      "value": "oklch(98.5% 0 0)"
+    },
+    {
+      "name": "--color-sidebar-foreground",
+      "type": "color",
+      "value": "oklch(14.5% 0 0)"
+    },
+    {
+      "name": "--color-sidebar-primary",
+      "type": "color",
+      "value": "oklch(20.5% 0 0)"
+    },
+    {
+      "name": "--color-sidebar-primary-foreground",
+      "type": "color",
+      "value": "oklch(98.5% 0 0)"
+    },
+    {
+      "name": "--color-sidebar-accent",
+      "type": "color",
+      "value": "oklch(97% 0 0)"
+    },
+    {
+      "name": "--color-sidebar-accent-foreground",
+      "type": "color",
+      "value": "oklch(20.5% 0 0)"
+    },
+    {
+      "name": "--color-sidebar-border",
+      "type": "color",
+      "value": "oklch(92.2% 0 0)"
+    },
+    {
+      "name": "--color-sidebar-ring",
+      "type": "color",
+      "value": "oklch(70.8% 0 0)"
+    },
+    {
+      "name": "--color-dark-background",
+      "type": "color",
+      "value": "oklch(14.5% 0 0)",
+      "description": ".dark --background"
+    },
+    {
+      "name": "--color-dark-foreground",
+      "type": "color",
+      "value": "oklch(98.5% 0 0)"
+    },
+    {
+      "name": "--color-dark-card",
+      "type": "color",
+      "value": "oklch(20.5% 0 0)"
+    },
+    {
+      "name": "--color-dark-card-foreground",
+      "type": "color",
+      "value": "oklch(98.5% 0 0)"
+    },
+    {
+      "name": "--color-dark-popover",
+      "type": "color",
+      "value": "oklch(20.5% 0 0)"
+    },
+    {
+      "name": "--color-dark-popover-foreground",
+      "type": "color",
+      "value": "oklch(98.5% 0 0)"
+    },
+    {
+      "name": "--color-dark-primary",
+      "type": "color",
+      "value": "oklch(92.2% 0 0)"
+    },
+    {
+      "name": "--color-dark-primary-foreground",
+      "type": "color",
+      "value": "oklch(20.5% 0 0)"
+    },
+    {
+      "name": "--color-dark-secondary",
+      "type": "color",
+      "value": "oklch(26.9% 0 0)"
+    },
+    {
+      "name": "--color-dark-secondary-foreground",
+      "type": "color",
+      "value": "oklch(98.5% 0 0)"
+    },
+    {
+      "name": "--color-dark-muted",
+      "type": "color",
+      "value": "oklch(26.9% 0 0)"
+    },
+    {
+      "name": "--color-dark-muted-foreground",
+      "type": "color",
+      "value": "oklch(70.8% 0 0)"
+    },
+    {
+      "name": "--color-dark-accent",
+      "type": "color",
+      "value": "oklch(26.9% 0 0)"
+    },
+    {
+      "name": "--color-dark-accent-foreground",
+      "type": "color",
+      "value": "oklch(98.5% 0 0)"
+    },
+    {
+      "name": "--color-dark-destructive",
+      "type": "color",
+      "value": "oklch(70.4% 0.191 22.2)"
+    },
+    {
+      "name": "--color-dark-border",
+      "type": "color",
+      "value": "oklch(100% 0 0 / 10%)"
+    },
+    {
+      "name": "--color-dark-input",
+      "type": "color",
+      "value": "oklch(100% 0 0 / 15%)"
+    },
+    {
+      "name": "--color-dark-ring",
+      "type": "color",
+      "value": "oklch(55.6% 0 0)"
+    },
+    {
+      "name": "--color-dark-chart-1",
+      "type": "color",
+      "value": "oklch(87% 0 0)"
+    },
+    {
+      "name": "--color-dark-chart-2",
+      "type": "color",
+      "value": "oklch(55.6% 0 0)"
+    },
+    {
+      "name": "--color-dark-chart-3",
+      "type": "color",
+      "value": "oklch(43.9% 0 0)"
+    },
+    {
+      "name": "--color-dark-chart-4",
+      "type": "color",
+      "value": "oklch(37.1% 0 0)"
+    },
+    {
+      "name": "--color-dark-chart-5",
+      "type": "color",
+      "value": "oklch(26.9% 0 0)"
+    },
+    {
+      "name": "--color-dark-sidebar",
+      "type": "color",
+      "value": "oklch(20.5% 0 0)"
+    },
+    {
+      "name": "--color-dark-sidebar-foreground",
+      "type": "color",
+      "value": "oklch(98.5% 0 0)"
+    },
+    {
+      "name": "--color-dark-sidebar-primary",
+      "type": "color",
+      "value": "oklch(48.8% 0.243 264.4)"
+    },
+    {
+      "name": "--color-dark-sidebar-primary-foreground",
+      "type": "color",
+      "value": "oklch(98.5% 0 0)"
+    },
+    {
+      "name": "--color-dark-sidebar-accent",
+      "type": "color",
+      "value": "oklch(26.9% 0 0)"
+    },
+    {
+      "name": "--color-dark-sidebar-accent-foreground",
+      "type": "color",
+      "value": "oklch(98.5% 0 0)"
+    },
+    {
+      "name": "--color-dark-sidebar-border",
+      "type": "color",
+      "value": "oklch(100% 0 0 / 10%)"
+    },
+    {
+      "name": "--color-dark-sidebar-ring",
+      "type": "color",
+      "value": "oklch(55.6% 0 0)"
+    },
+    {
+      "name": "--color-ground",
+      "type": "color",
+      "value": "var(--color-background)",
+      "description": "Paper sheet ground alias"
+    },
+    {
+      "name": "--color-ink",
+      "type": "color",
+      "value": "var(--color-foreground)"
+    },
+    {
+      "name": "--color-surface",
+      "type": "color",
+      "value": "var(--color-card)"
+    },
+    {
+      "name": "--color-dark-ground",
+      "type": "color",
+      "value": "var(--color-dark-background)"
+    },
+    {
+      "name": "--color-dark-ink",
+      "type": "color",
+      "value": "var(--color-dark-foreground)"
+    },
+    {
+      "name": "--color-dark-surface",
+      "type": "color",
+      "value": "var(--color-dark-card)"
+    },
+    {
+      "name": "--color-canvas-text",
+      "type": "color",
+      "value": "oklch(92% 0 0)",
+      "description": "Text on dark Paper canvas outside product frames"
+    },
+    {
+      "name": "--color-canvas-muted",
+      "type": "color",
+      "value": "oklch(70% 0 0)"
+    },
+    {
+      "name": "--color-comment",
+      "type": "color",
+      "value": "oklch(72% 0.280 350)",
+      "description": "Reserved neon-pink review role (light)"
+    },
+    {
+      "name": "--color-comment-subtle",
+      "type": "color",
+      "value": "oklch(92% 0.060 350)"
+    },
+    {
+      "name": "--color-dark-comment",
+      "type": "color",
+      "value": "oklch(78% 0.260 350)"
+    },
+    {
+      "name": "--color-dark-comment-subtle",
+      "type": "color",
+      "value": "oklch(35% 0.080 350)"
+    },
+    {
+      "name": "--font-sans",
+      "type": "fontFamily",
+      "value": "\"Geist\"",
+      "description": "Body and UI sans from next/font Geist"
+    },
+    {
+      "name": "--font-mono",
+      "type": "fontFamily",
+      "value": "\"Geist Mono\"",
+      "description": "Monospace from next/font Geist_Mono"
+    },
+    {
+      "name": "--font-heading",
+      "type": "fontFamily",
+      "value": "var(--font-sans)"
+    },
+    {
+      "name": "--text-xs",
+      "type": "fontSize",
+      "value": "12px"
+    },
+    {
+      "name": "--text-sm",
+      "type": "fontSize",
+      "value": "14px"
+    },
+    {
+      "name": "--text-base",
+      "type": "fontSize",
+      "value": "16px"
+    },
+    {
+      "name": "--text-lg",
+      "type": "fontSize",
+      "value": "18px"
+    },
+    {
+      "name": "--text-xl",
+      "type": "fontSize",
+      "value": "20px"
+    },
+    {
+      "name": "--font-weight-normal",
+      "type": "fontWeight",
+      "value": "400"
+    },
+    {
+      "name": "--font-weight-medium",
+      "type": "fontWeight",
+      "value": "500"
+    },
+    {
+      "name": "--font-weight-semibold",
+      "type": "fontWeight",
+      "value": "600"
+    },
+    {
+      "name": "--font-weight-bold",
+      "type": "fontWeight",
+      "value": "700"
+    },
+    {
+      "name": "--leading-xs",
+      "type": "lineHeight",
+      "value": "16px"
+    },
+    {
+      "name": "--leading-sm",
+      "type": "lineHeight",
+      "value": "20px"
+    },
+    {
+      "name": "--leading-base",
+      "type": "lineHeight",
+      "value": "24px"
+    },
+    {
+      "name": "--leading-lg",
+      "type": "lineHeight",
+      "value": "28px"
+    },
+    {
+      "name": "--leading-xl",
+      "type": "lineHeight",
+      "value": "28px"
+    },
+    {
+      "name": "--spacing-1",
+      "type": "spacing",
+      "value": "4px",
+      "description": "Tailwind default used by components"
+    },
+    {
+      "name": "--spacing-1_5",
+      "type": "spacing",
+      "value": "6px"
+    },
+    {
+      "name": "--spacing-2",
+      "type": "spacing",
+      "value": "8px"
+    },
+    {
+      "name": "--spacing-2_5",
+      "type": "spacing",
+      "value": "10px"
+    },
+    {
+      "name": "--spacing-3",
+      "type": "spacing",
+      "value": "12px"
+    },
+    {
+      "name": "--spacing-4",
+      "type": "spacing",
+      "value": "16px"
+    },
+    {
+      "name": "--spacing-6",
+      "type": "spacing",
+      "value": "24px"
+    },
+    {
+      "name": "--spacing-8",
+      "type": "spacing",
+      "value": "32px"
+    },
+    {
+      "name": "--radius-sm",
+      "type": "radius",
+      "value": "6px",
+      "description": "calc(var(--radius)*0.6) from globals.css with --radius 0.625rem"
+    },
+    {
+      "name": "--radius-md",
+      "type": "radius",
+      "value": "8px",
+      "description": "calc(var(--radius)*0.8)"
+    },
+    {
+      "name": "--radius-lg",
+      "type": "radius",
+      "value": "10px",
+      "description": "var(--radius) 0.625rem"
+    },
+    {
+      "name": "--radius-xl",
+      "type": "radius",
+      "value": "14px",
+      "description": "calc(var(--radius)*1.4)"
+    },
+    {
+      "name": "--radius-2xl",
+      "type": "radius",
+      "value": "18px"
+    }
+  ]
+}

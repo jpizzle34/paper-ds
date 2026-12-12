@@ -1,0 +1,71 @@
+{
+  "job": "message-chat",
+  "fileId": "01M928JBPQQ80D10PRN3PRFE4C",
+  "reviewedAt": "2026-12-05",
+  "model": "grok-4.7",
+  "sourceExamples": [
+    "apps/v4/registry/bases/radix/examples/message-example.tsx MessageDefault and MessageWithAvatar",
+    "apps/v4/registry/bases/radix/examples/message-scroller-example.tsx MessageScrollerDemo"
+  ],
+  "shadow": "No shadow-md. The chat card uses a 1px foreground/10 ring only. No foreground glow.",
+  "icons": {
+    "ArrowDownIcon": "MessageScrollerButton, lucide paths M12 5v14 / m19 12-7 7-7-7, 16px, stroke foreground. Button is 28px, radius 8, border-border, bg-background, bottom 16, horizontally centered.",
+    "ArrowUp": "Send control. The example uses ArrowUpIcon, which is not in lucide-used.json. Drawn as the catalog ArrowDown glyph rotated 180 degrees, 16px, stroke primary-foreground, on a 32px primary icon button."
+  },
+  "components": [
+    {
+      "name": "Message",
+      "page": "p-18-1",
+      "light": "140-1",
+      "dark": "14G-1",
+      "source": "packages/ui/src/components/message.tsx",
+      "composedWith": "packages/ui/src/components/bubble.tsx",
+      "status": "redrawn",
+      "verdict": "MessageDefault column plus an Avatar section. End rows are primary bubbles. Start rows are muted bubbles. One BubbleGroup holds two muted bubbles. Avatars are 32px initials.",
+      "drew": [
+        "section Message: max-w-md column, gap 40px",
+        "align end + Bubble default: Deploying to prod real quick.",
+        "align start + Bubble muted: It's 4:55 PM. On a Friday.",
+        "align end + Bubble default: It's a one-line change.",
+        "BubbleGroup of two muted bubbles, gap 8px",
+        "section Avatar: CN start, ER start, ER end, all muted, 32px fallbacks"
+      ],
+      "remaining": [
+        "MessageHeader and MessageFooter are not in MessageDefault and are not drawn",
+        "avatar images from the example are initials only",
+        "the destructive avatar row is not drawn",
+        "light muted fill is 97% on white, so the disk is faint; the text still reads"
+      ]
+    },
+    {
+      "name": "MessageScroller",
+      "page": "p-19-1",
+      "light": "14W-1",
+      "dark": "15C-1",
+      "source": "packages/ui/src/components/message-scroller.tsx",
+      "composedWith": [
+        "packages/ui/src/components/message.tsx",
+        "packages/ui/src/components/bubble.tsx",
+        "packages/ui/src/components/card.tsx",
+        "packages/ui/src/components/input-group.tsx"
+      ],
+      "status": "redrawn",
+      "verdict": "560px card chat. Title and status, four Message plus Bubble turns, a centered ArrowDown jump button, and an InputGroup composer with send.",
+      "drew": [
+        "Card h 560, radius 14, ring foreground/10, gap 16, padding-top 16, footer cancels bottom padding",
+        "CardTitle How can I help you today? and CardDescription Status: ready",
+        "user primary align end, assistant muted align start, content gap 24",
+        "turns: Hello there! / Hey, how's it going? / the docs-prototype prompt / the three-layer reply",
+        "the fourth turn is padded so it clips below the fold and the button does not cut a line",
+        "MessageScrollerButton ArrowDown, 28px, bottom 16, centered",
+        "CardFooter border-top, muted/50, InputGroup textarea placeholder Ask me anything..., primary send"
+      ],
+      "remaining": [
+        "scroll, auto-scroll, and data-active opacity stay in code",
+        "the example's markdown table in the long assistant reply is not drawn; the visible reply is the opening prose",
+        "Thinking marker and stop button are the busy state and are not shown",
+        "dark InputGroup fill is input at 30%"
+      ]
+    }
+  ]
+}

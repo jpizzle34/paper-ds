@@ -1,0 +1,146 @@
+{
+  "batch": 6,
+  "reviewedAt": "2026-12-05T16:52:46+11:00",
+  "fileId": "01M928JBPQQ80D10PRN3PRFE4C",
+  "staticLimit": "Screenshots cannot prove keyboard, focus, ARIA, or animation. Severity is visual fidelity of the light and dark artboards against the component source.",
+  "components": [
+    {
+      "name": "Separator",
+      "source": "packages/ui/src/components/separator.tsx",
+      "paperImport": "baseline",
+      "light": "1E8-1",
+      "dark": "1EL-1",
+      "severity": "minor",
+      "summary": "Horizontal rule matches source: 1px, full width, border token in both themes. Vertical orientation is not drawn.",
+      "findings": [
+        {
+          "severity": "minor",
+          "area": "variants",
+          "detail": "Source paints bg-border at h-px for horizontal and w-px self-stretch for vertical. Both artboards show only the horizontal rule (light 1EE-1 uses --color-border, dark 1ER-1 uses --color-dark-border) between Above and Below. Hairline contrast follows the border token; no theme mixup and no clipping."
+        }
+      ]
+    },
+    {
+      "name": "Sheet",
+      "source": "packages/ui/src/components/sheet.tsx",
+      "paperImport": "redrawn-open-state",
+      "light": "1EY-1",
+      "dark": "1FF-1",
+      "severity": "minor",
+      "summary": "Right-edge open sheet is recognizable in both themes: popover panel, left border, title, description, fields, Save, close icon. Page well, shadow, and close control drift from source. Dark shadow is black, not a light glow.",
+      "findings": [
+        {
+          "severity": "minor",
+          "area": "theme",
+          "detail": "Source overlay is bg-black/10 over the page, and the panel is bg-popover (dark L 0.205) so it sits lighter than the page (dark background L 0.145). The specimen page well is muted (dark L 0.269), so the dark panel is the darker of the two surfaces and reads recessed. Light is closer: white popover on muted."
+        },
+        {
+          "severity": "minor",
+          "area": "shape",
+          "detail": "Source panel is shadow-lg plus border-l, title font-medium, and a ghost icon-sm close button absolute at top-3 right-3. Drawn panel is 240px (source is w-3/4, sm:max-w-sm) with a left black drop shadow (#00000026 light, #00000040 dark), a semibold title, and a bare 16px X in the header row. Only side=right is shown. No text clipping."
+        }
+      ]
+    },
+    {
+      "name": "Sidebar",
+      "source": "packages/ui/src/components/sidebar.tsx",
+      "paperImport": "redrawn-open-state",
+      "light": "1FW-1",
+      "dark": "1GD-1",
+      "severity": "minor",
+      "summary": "Open left sidebar plus content well uses sidebar, sidebar-border, and sidebar-accent tokens in both themes. Inactive item color and width do not match the menu button. No dark glow; the default variant has no shadow in source either.",
+      "findings": [
+        {
+          "severity": "minor",
+          "area": "contrast",
+          "detail": "Menu buttons are text-sidebar-foreground, with data-active:bg-sidebar-accent, data-active:font-medium, and data-active:text-sidebar-accent-foreground. Dashboard uses the accent fill, which matches, but it is not medium weight. Projects and Settings are muted-foreground, so in dark they sit at L 0.708 instead of sidebar-foreground L 0.985 and look disabled. They remain readable."
+        },
+        {
+          "severity": "minor",
+          "area": "variants",
+          "detail": "Drawn column is 220px. Source width is 16rem (mobile 18rem, icon 3rem). Icons, group labels, trigger, rail, and floating/inset chrome (floating uses shadow-sm and a sidebar-border ring) are not on the artboard. Default open state is the one that is drawn."
+        }
+      ]
+    },
+    {
+      "name": "Skeleton",
+      "source": "packages/ui/src/components/skeleton.tsx",
+      "paperImport": "baseline",
+      "light": "1GU-1",
+      "dark": "1H7-1",
+      "severity": "major",
+      "summary": "Source is only a rounded-md bg-muted pulse block. Both themes add a primary progress track that Skeleton does not render.",
+      "findings": [
+        {
+          "severity": "major",
+          "area": "shape",
+          "detail": "Each specimen is a 12px muted bar at 70% width plus an 8px full-width pill with a primary fill (same stub as Progress and Spinner). Skeleton has no track, range, or primary fill. The bar also uses radius-sm; source is rounded-md. Muted versus primary tokens do follow the theme. Pulse cannot be judged from a still."
+        }
+      ]
+    },
+    {
+      "name": "Slider",
+      "source": "packages/ui/src/components/slider.tsx",
+      "paperImport": "baseline",
+      "light": "1HK-1",
+      "dark": "1HW-1",
+      "severity": "major",
+      "summary": "Track and range colors match (muted track, primary range) in light and dark. The thumb is missing and the track is thicker than source.",
+      "findings": [
+        {
+          "severity": "major",
+          "area": "shape",
+          "detail": "Source track is h-1 (4px), rounded-full, bg-muted, with an absolute bg-primary range and a 12px thumb (rounded-full, border-ring, bg-white, including in dark). Both artboards are a 6px pill, range about 40% wide, and no thumb. Vertical orientation is not shown. Range color flips with primary in dark, which matches source; the always-white thumb is simply absent, so that dark detail is not mis-drawn."
+        }
+      ]
+    },
+    {
+      "name": "Sonner",
+      "source": "packages/ui/src/components/sonner.tsx",
+      "paperImport": "baseline",
+      "light": "1I8-1",
+      "dark": "1IO-1",
+      "severity": "blocker",
+      "summary": "Both artboards are Default, Outline, and Secondary button chips. Source is a themed toaster, not button variants.",
+      "findings": [
+        {
+          "severity": "blocker",
+          "area": "stub",
+          "detail": "sonner.tsx renders Sonner with success, info, warning, error, and loading icons (16px) and toast colors --normal-bg popover, --normal-text popover-foreground, --normal-border border, --border-radius radius. The light and dark specimens are three 32px pills labeled Default, Outline, and Secondary (primary, bordered, and secondary fills). Those labels are not in the source. No toast surface, icon, border, or shadow is drawn, so the dark shadow-glow check does not apply. Theme swap of the chips themselves is consistent, and it is still the wrong component."
+        }
+      ]
+    },
+    {
+      "name": "Spinner",
+      "source": "packages/ui/src/components/spinner.tsx",
+      "paperImport": "baseline",
+      "light": "1J4-1",
+      "dark": "1JH-1",
+      "severity": "blocker",
+      "summary": "Source is a 16px Loader2 icon. Both artboards show the skeleton/progress stub and no spinner glyph.",
+      "findings": [
+        {
+          "severity": "blocker",
+          "area": "wrong-shape",
+          "detail": "Spinner is Loader2Icon at size-4 with role=status. Light (1J4-1) and dark (1JH-1) repeat Skeleton: a 12px muted bar and an 8px primary progress fill. No loader icon in either theme. Spin cannot be judged from a still; the missing glyph can."
+        }
+      ]
+    },
+    {
+      "name": "Switch",
+      "source": "packages/ui/src/components/switch.tsx",
+      "paperImport": "baseline",
+      "light": "1JU-1",
+      "dark": "1K6-1",
+      "severity": "blocker",
+      "summary": "Both themes show a 16px filled circle labeled Enabled. Source is a pill track with a separate thumb.",
+      "findings": [
+        {
+          "severity": "blocker",
+          "area": "wrong-shape",
+          "detail": "Default track is 32×18.4px (sm is 24×14), rounded-full, checked bg-primary, unchecked bg-input (dark unchecked bg-input/80). Thumb is 16px (sm 12px), bg-background, and in dark it is primary-foreground when checked and foreground when unchecked. Drawn control is a 16×16 disc, radius 999px, filled with primary and stroked with border (1JZ-1 light, 1KB-1 dark). There is no track, no thumb, no unchecked state, and no sm size. Checked color happens to be primary; the geometry is a radio dot."
+        }
+      ]
+    }
+  ]
+}

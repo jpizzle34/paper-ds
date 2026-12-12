@@ -1,0 +1,43 @@
+{
+  "subject": "login-01",
+  "revision": 1,
+  "at": "2026-12-12T04:45:00.000Z",
+  "method": "paper-to-code",
+  "verified": true,
+  "paper": {
+    "page": "p-20-1",
+    "light": "4DA-1",
+    "dark": "4DZ-1"
+  },
+  "code": {
+    "component": "apps/web/components/login-form.tsx",
+    "demo": "apps/web/app/login/page.tsx"
+  },
+  "composedFrom": ["Card", "Field", "FieldGroup", "FieldLabel", "FieldDescription", "Input", "Button"],
+  "spacingMap": [
+    {
+      "region": "Card",
+      "paperPadding": "stage centered; card uses ring + rounded-xl",
+      "stockOwner": "Card py + gap",
+      "replacement": "none — no Body wrapper, no py-0/gap-0",
+      "verified": "stock Card ownership preserved"
+    },
+    {
+      "region": "CardHeader",
+      "stockOwner": "Card py + Header px",
+      "replacement": "none",
+      "verified": "default slots"
+    },
+    {
+      "region": "CardContent / FieldGroup",
+      "stockOwner": "Content px; FieldGroup gap-5",
+      "replacement": "none",
+      "verified": "matches @shadcn/login-01 structure; Paper minor tight rhythm accepted as Card/Field defaults win"
+    }
+  ],
+  "divergences": [
+    "Paper artboard bottom empty band is stage padding, not part of the form",
+    "Implemented against Paper light copy + registry LoginForm structure; dark Paper not pixel-gated this pass"
+  ],
+  "checks": ["typecheck web", "spacing map (no Card gap override)"]
+}
