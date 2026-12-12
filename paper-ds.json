@@ -4855,7 +4855,15 @@
         "dark": "4EP-1"
       },
       "currentRevision": 1,
-      "needsReview": true
+      "implementedRevision": 1,
+      "needsReview": false,
+      "implementation": {
+        "at": "2026-12-12T05:25:00.000Z",
+        "path": "apps/web/components/login-03-form.tsx",
+        "demo": "apps/web/app/login-03/page.tsx",
+        "record": "paper-ds/implementations/login-03-r1.json",
+        "method": "paper-to-code via Card+Field; muted page shell"
+      }
     },
     "sidebar-07": {
       "kind": "block",

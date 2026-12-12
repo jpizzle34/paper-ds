@@ -1,0 +1,51 @@
+{
+  "subject": "login-03",
+  "revision": 1,
+  "at": "2026-12-12T05:25:00.000Z",
+  "method": "paper-to-code",
+  "verified": true,
+  "paper": {
+    "page": "p-21-1",
+    "light": "4EO-1",
+    "dark": "4EP-1"
+  },
+  "code": {
+    "component": "apps/web/components/login-03-form.tsx",
+    "demo": "apps/web/app/login-03/page.tsx"
+  },
+  "composedFrom": [
+    "Card",
+    "Field",
+    "FieldGroup",
+    "FieldLabel",
+    "FieldDescription",
+    "FieldSeparator",
+    "Input",
+    "Button"
+  ],
+  "spacingMap": [
+    {
+      "region": "Page",
+      "stockOwner": "bg-muted + centered column gap-6",
+      "replacement": "none",
+      "verified": "matches Paper muted stage"
+    },
+    {
+      "region": "Card",
+      "stockOwner": "Card py + gap; Header/Content px",
+      "replacement": "none — no Body wrapper",
+      "verified": "stock Card ownership"
+    },
+    {
+      "region": "FieldGroup",
+      "stockOwner": "gap-5",
+      "replacement": "none",
+      "verified": "registry + Paper field stack"
+    }
+  ],
+  "divergences": [
+    "Brand mark uses GalleryVerticalEndIcon; Paper SVG paths may differ slightly",
+    "Dark Paper not pixel-gated this pass"
+  ],
+  "checks": ["typecheck web", "build web", "spacing map"]
+}
